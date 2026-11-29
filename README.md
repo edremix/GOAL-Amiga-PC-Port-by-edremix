@@ -1,6 +1,6 @@
 # GOAL! Amiga PC-Port by edremix
 
-Windows and Android port of Goal! v1.1 (1993). **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
+Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Series. **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
 
 ## Download
 
