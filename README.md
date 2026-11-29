@@ -1,0 +1,39 @@
+# GOAL! Amiga PC-Port by edremix
+
+Windows and Android port of Goal! v1.1 (1993). **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
+
+## Download
+
+Download version **1.0.5** from [Releases](../../releases/latest):
+
+| Platform | File | Requirements |
+| --- | --- | --- |
+| Windows | `GOAL-1.0.5-Windows-Without-ROM-Setup.exe` | Windows 10/11, x64 |
+| Android | `GOAL-1.0.5-Android-Without-ROM.apk` | Android 7.0+, ARM64 |
+
+## Your original game data
+
+Both unmodified **Goal! v1.1 (1993), SPS 1817** IPF disk images are required:
+
+- `Goal_Disk1of2.ipf`
+- `Goal_Disk2of2.ipf`
+
+Windows Setup asks you to select both images during installation. Android asks during first-launch setup. The files are verified and imported locally. No Amiga Kickstart ROM is required. No disk images, decoded original game files or prepared game-memory snapshots are supplied as release assets.
+
+## Features
+
+- Original gameplay through statically recompiled game code; no Amiga emulator required.
+- Keyboard and compatible USB/Bluetooth gamepad support; configurable Android touch controls.
+- Original / HD presentation, optional larger scoreboard, fill-display and 4:3, 16:9, 21:9 and 32:9 modes. These scale the original image rather than extend the game camera.
+- European team/player data, updated referees and editable data packs.
+- Five save slots per edition, previous-save backups, and automatic Windows user-data copying when changing the installation directory.
+- Windows and Android participant-name entry dialogs.
+
+## Setup guides
+
+- [Windows installation](Documentation/Windows-Without-ROM-Installation.md) and [setup](Documentation/Windows-Without-ROM-Setup.md)
+- [Android installation](Documentation/Android-Without-ROM-Installation.md) and [setup](Documentation/Android-Without-ROM-Setup.md)
+
+Windows installers are not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
+
+This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the installers. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.

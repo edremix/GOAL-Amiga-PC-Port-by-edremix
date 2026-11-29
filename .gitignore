@@ -1,0 +1,7 @@
+*.ipf
+*.adf
+*.goal
+*.bak
+*.keystore
+*.idsig
+With-ROM/
