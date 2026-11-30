@@ -37,3 +37,14 @@ Windows Setup asks you to select both images during installation. Android asks d
 Windows installers are not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
 
 This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the installers. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.
+
+
+## HD improvements and screenshots
+
+[Detailed HD improvements](HD-Features.md) · [Screenshot gallery](Screenshots/README.md)
+
+The gallery includes 4:3, 16:9, 21:9 and 32:9 output plus an original-graphics comparison. Wide modes stretch the original camera view; they do not reveal additional pitch area.
+
+![GOAL! HD in 16:9](Screenshots/Match-HD-16x9.png)
+
+![GOAL! HD in 32:9](Screenshots/Action-HD-32x9.png)
