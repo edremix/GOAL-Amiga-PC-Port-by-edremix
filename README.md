@@ -2,6 +2,8 @@
 
 Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Series. **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
 
+<a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+
 ## Download
 
 Download version **1.0.5** from [Releases](../../releases/latest):
