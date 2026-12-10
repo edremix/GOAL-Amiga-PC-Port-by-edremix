@@ -4,6 +4,8 @@ Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Se
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
+
 ## Download
 
 Download version **1.0.5** from [Releases](../../releases/latest):
