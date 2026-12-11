@@ -1,34 +1,29 @@
 # GOAL! Amiga PC-Port by edremix
 
-Release 1.0.5 · Windows Without ROM Installation
+Release 1.0.6 — portable Windows edition
 
-## Installation — Windows, Without-ROM
+# RecompLauncher and portable setup
 
-Installer: `GOAL-1.0.5-Windows-Without-ROM-Setup.exe`. In these filenames, “ROM” means the original **game disk data**, not an Amiga Kickstart ROM. No Kickstart ROM or emulator is required.
+## Windows x64
 
-Requirements: Windows 10 or 11, 64-bit x64. Allow approximately 150 MB free space for installation and temporary extraction; saves need about 17 MB per slot plus its previous backup.
+Download GOAL-v1.0.6-windows-x64.zip and extract it, or let RecompLauncher install it. No administrator rights or setup installer is needed. The executable and recomplauncher.json are at the archive root.
 
-1. Close any running copy of the game.
-2. Run the installer. It installs for the current Windows user and normally needs no administrator rights.
-3. Choose the installation folder. The default is `%LOCALAPPDATA%\Programs\GOAL-PC-Port`. Use a writable folder.
-4. On **Original game disk images**, browse to both original IPF files listed below. Setup verifies the files and decodes the required game data before installing it.
-5. Click Install. If validation fails, select the supported, unmodified images and retry. No application files are installed before this check succeeds.
-6. Finish Setup and start the game from its Start menu shortcut.
+In RecompLauncher, Easy Setup asks for Disc 1 and Disc 2: both unmodified Goal! v1.1 SPS 1817 .ipf images. Each file has its own row. The importer validates their exact SHA-256 values before using them. No Kickstart ROM or CD image is needed. The original IPFs are not modified or distributed. See Supported-Images.md for verified file sizes and hashes.
 
-Setup adds Start menu shortcuts, an optional desktop shortcut, and an uninstall entry. Uninstall from Windows Settings > Apps. Save files, backups and settings created while playing are not intentionally deleted by the uninstaller. Back up edited `Datenpaket.csv` before uninstalling.
+Preparation runs the same game executable with --prepare, prints progress, and exits without opening a window. Once the seven imported files are current it prints progress 1 Already built, including after an update when the original IPFs have been moved. Interrupted staging data is cleaned on the next preparation; retained decoded original data can refresh the European edition without asking for the IPFs again. Play starts the game directly. Wrong disc inputs are identified by their input ID.
 
-For an existing portable version, copy your `.goal` and `.goal.bak` files into the new application folder after installation. Do not copy old executable files over Release 1.0.5. Existing CSV changes are retained during an upgrade. Both installer variants install the same application and can replace each other.
+RecompLauncher writes settings to recompdata/Anzeige.ini. Its settings page offers aspect, HD, scoreboard, volume, deadzone, save slot and team edition. All imported data, saves, optional edited data pack and logs remain under recompdata/. Saves use the same format as earlier builds. The manifest lists only the new managed paths; it does not migrate files from an older standalone installation on first start. Restore/import your existing save through the launcher where applicable, or keep using the earlier standalone installation.
 
-## Supported original disk images
+To play the portable build without RecompLauncher, run Goal-Original-Spiel.exe. On an unprepared portable copy, choose the two IPFs in its own file pickers. Its own folder holds its game-data/ and user files. An existing standalone installation using the original layout retains its old behavior. Explicit --data=PATH or RECOMPLAUNCHER_DATA relocates the imported files, saves, settings and logs together; --data wins when both are supplied.
 
-Only the exact Goal! v1.1 (1993), SPS 1817 edition used by this port is supported. Both images are required; names may differ because validation uses content hashes. Swapped selection order is accepted. A ZIP archive, a different release, an ADF conversion, or a Kickstart ROM is not an accepted substitute.
+The original in-game menus remain available through existing startup choices. The command --quick-start starts a match automatically, --classic selects original teams, --resume loads the selected save, and --headless --frames N --mute supports an offscreen check. Big Picture starts fullscreen; controller input remains gated by foreground focus.
 
-- `Goal_Disk1of2.ipf` — SHA-256 `d62f7df4b99c1cdde03d58ec48d5cc4cb26466347334f29f75e9ff3e8746ab77`
-- `Goal_Disk2of2.ipf` — SHA-256 `59fa58f762ad0a6c3b1e02d53aa36be66997d655ed9cca2f0735f198cc434ed0`
+## Android ARM64
 
-The installer/app contains the recompiled game program and edition replacement patches, but no bundled original IPF images, decoded original game files or preloaded game-memory snapshots. Original data is generated solely from the selected IPFs. The importer does not invent missing disk sectors; the original edition's established sector-validity map is retained.
+Download GOAL-v1.0.6-android-arm64.apk and update the existing de.edremix.goal app. It keeps the project's existing signing certificate and uses versionCode 106. RecompLauncher can install/open the APK. Select the same two IPFs with the app's Android document pickers on first launch. The APK contains no game data and does not download any at first start. Android stores saves privately; its existing import/export continues to work. A RecompLauncher save-door provider is not added, so automatic Android/cloud save synchronization is not claimed.
 
-Next: read `Windows-Without-ROM-Setup.html`. For verification scope, read `Validation.html`.
+## Scope and compatibility
 
+There is no self-updater, update check or network download/repair path in the game or preparation step, so none can replace launcher-managed files. GDI rendering is not compatible with ReShade Looks; the profile disables them with an explanation. No mods folder is declared: Datenpaket.csv is an existing single-file data override, not a mod loader.
 
-Release 1.0.5 uses a shared version for both platforms, the Windows executable and all installers. The Windows destination folder page remains visible during upgrades. When its destination changes, Setup copies all ten save slots and their previous backups, Anzeige.ini and Datenpaket.csv from the registered previous installation. The original files stay in place. Existing destination files are retained: different source files are stored under Previous-installation-data, with numeric suffixes for further conflicts. Repeating migration skips identical copies. Migrated saves and settings are user files and are not removed by uninstall. Portable installations can specify /PREVIOUSDIR= followed by the previous folder. Points 1 and 2 (installation and Android UI checks) were confirmed OK by the user before this release; complete competition coverage remains ongoing.
+Windows preparation, retained-data setup, interrupted setup recovery, named input errors, managed headless startup and legacy-argument startup were tested with the production frontend. Schema validation and package audits are recorded with the release. Native Linux/macOS, Proton, Steam Deck, a physical Android device and the live RecompLauncher UI were not tested in this integration run. No native Linux or Mac build is shipped. The two PC programs named by the manifest are the same Windows executable, so no unsupported Linux-only helper is involved.

@@ -1,10 +1,10 @@
 # GOAL! Amiga PC-Port by edremix
 
-Release 1.0.5 · Android Without ROM Installation
+Release 1.0.6 · Android Without ROM Installation
 
 ## Installation — Android, Without-ROM
 
-Installer: `GOAL-1.0.5-Android-Without-ROM.apk`. In these filenames, “ROM” means the original **game disk data**, not an Amiga Kickstart ROM. No Kickstart ROM or emulator is required.
+Installer: `GOAL-v1.0.6-android-arm64.apk`. In these filenames, “ROM” means the original **game disk data**, not an Amiga Kickstart ROM. No Kickstart ROM or emulator is required.
 
 Requirements: Android 7.0 / API 24 or newer on an ARM64 device. This APK contains ARM64 native libraries; 32-bit-only Android devices are not supported.
 
