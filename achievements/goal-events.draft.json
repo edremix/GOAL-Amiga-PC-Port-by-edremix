@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "game": "",
+  "source": "events",
+  "console": "",
+  "versions": "1.0.7",
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Off the Mark",
+      "description": "Score a goal with your team in a fresh regular match against the computer.",
+      "points": 5,
+      "event": "score_first_goal"
+    },
+    {
+      "id": 2,
+      "title": "First Victory",
+      "description": "Win a fresh regular match against the computer after playing both halves.",
+      "points": 10,
+      "event": "win_first_match"
+    },
+    {
+      "id": 3,
+      "title": "Clean Sheet",
+      "description": "Win a fresh regular match against the computer without conceding a goal.",
+      "points": 10,
+      "event": "win_clean_sheet"
+    }
+  ]
+}
