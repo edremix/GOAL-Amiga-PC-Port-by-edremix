@@ -1,0 +1,104 @@
+--- a/startup/video_main.cpp
++++ b/startup/video_main.cpp
+@@ -19,6 +19,7 @@
+ #include "data_overrides.hpp"
+ #include "readable_hud.hpp"
+ #include "localization_fix.hpp"
++#include "launcher_support.hpp"
+ #include "../android/native/human_name_input.hpp"
+ #include "name_entry_windows.hpp"
+ #include <functional>
+@@ -142,6 +143,8 @@
+ }
+ int wmain(int argc,wchar_t** argv){
+  try{
++  auto launcher=GoalLauncher::options(argc,argv);
++  if(launcher.prepare)return GoalLauncher::prepare(launcher);
+   fs::path exe_dir=fs::absolute(argv[0]).parent_path();
+   fs::path root=fs::exists(exe_dir/L"original/disk1/master.dex")?exe_dir:exe_dir.parent_path(),output,input_script,wav_path;
+   std::map<uint32_t,std::array<uint32_t,3>> scripted_input;
+@@ -165,14 +168,24 @@
+   if(menu_mode&&!fire_frame&&!resume_saved)fire_frame=100;
+   if(!headless&&!max_frames&&!menu_mode)max_frames=1500;
+   bool classic=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--classic")classic=true;
++  fs::path user_root=launcher.explicit_data?launcher.data:root;
++  if(launcher.explicit_data||fs::exists(launcher.data/L"game-data/original/disk1/master.dex")){root=launcher.data/L"game-data";user_root=launcher.data;}
++  if(!fs::exists(root/L"original/disk1/master.dex")&&!headless){
++   if(launcher.managed)throw std::runtime_error("Game data is missing. Run Easy Setup in RecompLauncher.");
++   if(!GoalLauncher::pick(launcher.disc1,L"Goal! v1.1 SPS 1817 - select Disc 1 IPF")||!GoalLauncher::pick(launcher.disc2,L"Goal! v1.1 SPS 1817 - select Disc 2 IPF"))return 0;
++   if(GoalLauncher::prepare(launcher))throw std::runtime_error("The game images could not be imported. Select both supported SPS 1817 discs.");
++   root=launcher.data/L"game-data";user_root=launcher.data;
++  }
++  if(launcher.explicit_data)fs::create_directories(user_root);
++  std::ofstream launcher_log;if(launcher.explicit_data){fs::create_directories(user_root/L"logs");std::error_code ec;fs::remove(user_root/L"logs/goal.previous.log",ec);if(fs::exists(user_root/L"logs/goal.log"))fs::rename(user_root/L"logs/goal.log",user_root/L"logs/goal.previous.log");launcher_log.open(user_root/L"logs/goal.log");launcher_log<<"GOAL! 1.0.6 session started\n";launcher_log.flush();}
+   bool use_modern=!classic&&fs::exists(root/L"modern/disk1.adf");
+-  display_config=fs::absolute(root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
++  display_config=fs::absolute(user_root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
+   active_slot=GetPrivateProfileIntW(L"Anzeige",L"Slot",0,display_config.c_str())%5;volume=std::min(100u,GetPrivateProfileIntW(L"Anzeige",L"Volume",100,display_config.c_str()));stick_deadzone=std::clamp(GetPrivateProfileIntW(L"Anzeige",L"Deadzone",24,display_config.c_str()),15u,40u);readable_hud=GetPrivateProfileIntW(L"Anzeige",L"HUD",1,display_config.c_str())!=0;
+-  auto save_path=[&](){return root/save_slot_name(use_modern,active_slot);};
++  auto save_path=[&](){return user_root/save_slot_name(use_modern,active_slot);};
+   auto original=read_file(use_modern&&fs::exists(root/L"modern/master.dex")?root/L"modern/master.dex":root/L"original/disk1/master.dex"),disk1=read_file(use_modern?root/L"modern/disk1.adf":root/L"original/sector-images/disk1.adf"),disk2=read_file(root/L"original/sector-images/disk2.partial.bin"),valid1=read_file(root/L"original/sector-images/disk1.valid"),valid2=read_file(root/L"original/sector-images/disk2.valid");
+   if(original.size()!=161654||disk1.size()!=901120||disk2.size()!=901120||valid1.size()!=1760||valid2.size()!=1760)throw std::runtime_error("unsupported input geometry/version");
+   GoalLocale::disk(disk1);
+-  bool custom_data=false;if(use_modern&&fs::exists(root/L"Datenpaket.csv"))custom_data=GoalData::apply(read_file(root/L"Datenpaket.csv"),original,disk1);
++  bool custom_data=false;if(use_modern&&fs::exists(user_root/L"Datenpaket.csv"))custom_data=GoalData::apply(read_file(user_root/L"Datenpaket.csv"),original,disk1);
+   if((custom_data||!fs::exists(use_modern?root/L"modern/Anstoss.goal":root/L"start/Anstoss.goal"))&&quick_start){quick_start=false;fire_frame=100;const uint32_t events[][3]={{950,768,255},{986,0,255},{990,0,127},{994,0,255},{1120,1,255},{1140,0,255},{1145,0,127},{1149,0,255},{1320,3,255},{1338,0,255},{1340,1,255},{1370,0,255},{1375,0,127},{1379,0,255},{1480,3,255},{1511,0,255},{1515,0,127},{1519,0,255},{1675,0,127},{1700,0,255}};for(auto& e:events)scripted_input[e[0]]={0,e[1],e[2]};}
+   std::vector<uint8_t> memory(0x1000000,0),pixels(320*256*3,0);std::copy(original.begin()+0x22,original.begin()+0x22+0x25b80,memory.begin()+0x5900);
+   CPU cpu{};cpu.pc=0x5900;cpu.sr=0x2700;cpu.a[7]=0x7f000;Devices d{};d.profile=2;d.dma=0x650;d.ciaa[0]=255;d.ciaa[2]=3;
+@@ -198,7 +211,7 @@
+   };apply_input(initial_frame);
+   HINSTANCE instance=GetModuleHandleW(nullptr);
+   if(!headless){WNDCLASSW cls{};cls.lpfnWndProc=procedure;cls.hInstance=instance;cls.lpszClassName=L"GoalOriginalVideo";cls.hIcon=LoadIconW(instance,MAKEINTRESOURCEW(101));cls.hCursor=LoadCursor(nullptr,IDC_ARROW);RegisterClassW(&cls);
+-   window=CreateWindowW(cls.lpszClassName,L"Goal! - Windows (Gamepad)",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,672,570,nullptr,nullptr,instance,nullptr);gamepads=std::make_unique<WindowsGamepads>(window);gamepads->set_deadzone(stick_deadzone);SetWindowLongPtrW(window,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(gamepads.get()));ShowWindow(window,SW_SHOW);SetForegroundWindow(window);SetFocus(window);
++   window=CreateWindowW(cls.lpszClassName,L"Goal! - Windows (Gamepad)",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,672,570,nullptr,nullptr,instance,nullptr);gamepads=std::make_unique<WindowsGamepads>(window);gamepads->set_deadzone(stick_deadzone);SetWindowLongPtrW(window,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(gamepads.get()));ShowWindow(window,SW_SHOW);if(launcher.managed&&GoalLauncher::environment(L"RECOMPLAUNCHER_MODE")==L"bigpicture")fullscreen.toggle(window);SetForegroundWindow(window);SetFocus(window);
+   }
+   uint64_t instructions=0,adapters=0;uint32_t frame=initial_frame;std::unique_ptr<FramePacer> pacing;if(window)pacing=std::make_unique<FramePacer>();int stop=0;
+   using Clock=std::chrono::steady_clock;auto field_begin=Clock::now(),last_submit=field_begin;FrameStats performance;
+@@ -268,8 +281,8 @@
+      pacing=std::make_unique<FramePacer>();initial_frame=frame;last_submit=Clock::now();performance=FrameStats{};
+     }
+     if(window&&report_requested){
+-     report_requested=false;fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");
+-     if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");}
++     report_requested=false;fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.6");
++     if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.6");}
+      if(saved)speaker.write_metrics(report/L"audio.json");
+      if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
+      std::wstring message=saved?L"Zustandsbericht gespeichert:\n"+report.wstring():L"Der Bericht konnte nicht gespeichert werden.";
+@@ -303,8 +316,8 @@
+   }
+   std::cout<<"Frames="<<video.frames<<" Original instructions="<<instructions<<" adapters="<<adapters<<"\n";
+   if(window&&stop){
+-   fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");
+-   if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");}
++   fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.6");
++   if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.6");}
+    if(saved)speaker.write_metrics(report/L"audio.json");
+    if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
+    auto detail=halt_description(stop,cpu.pc);std::wstring code(detail.begin(),detail.end());
+@@ -313,6 +326,7 @@
+    MessageBoxW(window,message.c_str(),L"Goal! - Fehlerbericht",MB_OK|MB_ICONINFORMATION);
+   }
+   if(window&&!closed){MSG message;while(GetMessageW(&message,nullptr,0,0)>0){TranslateMessage(&message);DispatchMessageW(&message);}}
++  if(launcher_log){launcher_log<<"Session ended: status="<<stop<<" frame="<<video.frames<<"\n";launcher_log.flush();}
+   return stop?1:0;
+- }catch(const std::exception& e){std::cerr<<e.what()<<"\n";bool headless=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--headless")headless=true;if(!headless)MessageBoxA(nullptr,e.what(),"Goal! - Start nicht moeglich",MB_OK|MB_ICONINFORMATION);return 1;}
+-}
++ }catch(const std::exception& e){std::cerr<<e.what()<<"\n";bool headless=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--headless"||std::wstring(argv[i])==L"--prepare")headless=true;if(!headless)MessageBoxA(nullptr,e.what(),"Goal! - Start nicht moeglich",MB_OK|MB_ICONINFORMATION);return 1;}
++}
+--- a/startup/video_window.cpp
++++ b/startup/video_window.cpp
+@@ -1,8 +1,12 @@
+ #define NOMINMAX
+ #include <windows.h>
+ #include <shellapi.h>
++#include <iostream>
++#include <streambuf>
++struct HostOutput : std::streambuf {HANDLE handle; explicit HostOutput(DWORD id):handle(GetStdHandle(id)){} std::streamsize xsputn(const char* p,std::streamsize n)override{DWORD written=0;if(handle&&handle!=INVALID_HANDLE_VALUE)WriteFile(handle,p,DWORD(n),&written,nullptr);return n;} int overflow(int c)override{if(c!=traits_type::eof()){char ch=char(c);xsputn(&ch,1);}return c;} };
+ int wmain(int,wchar_t**);
+ int WINAPI wWinMain(HINSTANCE,HINSTANCE,PWSTR,int){
++ HostOutput output(STD_OUTPUT_HANDLE),errors(STD_ERROR_HANDLE);auto oldOut=std::cout.rdbuf(&output),oldErr=std::cerr.rdbuf(&errors);
+  int argc=0;wchar_t** argv=CommandLineToArgvW(GetCommandLineW(),&argc);
+- if(!argv)return 1;int result=wmain(argc,argv);LocalFree(argv);return result;
++ if(!argv)return 1;int result=wmain(argc,argv);LocalFree(argv);std::cout.rdbuf(oldOut);std::cerr.rdbuf(oldErr);return result;
+ }

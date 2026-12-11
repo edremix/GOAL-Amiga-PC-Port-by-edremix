@@ -1,6 +1,6 @@
 # GOAL! Amiga PC-Port by edremix
 
-Release 1.0.5 · Android Without ROM Setup
+Release 1.0.6 · Android Without ROM Setup
 
 ## Setup and first game — Android, Without-ROM
 
@@ -35,4 +35,4 @@ This variant has no preloaded kickoff snapshot. Its direct-play command runs the
 
 If controls appear unresponsive at kickoff, briefly hold and release fire, then try movement. When a competition asks for multiple teams, select the required number before “Fertig” (Done). If a stick drifts, raise its deadzone. If HD causes visual or performance problems, compare with original graphics and the default aspect ratio.
 
-Windows: F12 records a report. Android: Pause > Fehlerbericht records one and offers sharing. Keep the report when reporting a reproducible halt. Audio/device-specific behavior and the remaining test limits are listed in `Validation.html`; Release 1.0.5 is a version label, not a claim of exhaustive hardware certification.
+Windows: F12 records a report. Android: Pause > Fehlerbericht records one and offers sharing. Keep the report when reporting a reproducible halt. Audio/device-specific behavior and the remaining test limits are listed in `Validation.html`; Release 1.0.6 is a version label, not a claim of exhaustive hardware certification.

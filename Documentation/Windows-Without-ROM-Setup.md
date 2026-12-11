@@ -1,51 +1,29 @@
 # GOAL! Amiga PC-Port by edremix
 
-Release 1.0.5 · Windows Without ROM Setup
+Release 1.0.6 — portable Windows edition
 
-## Setup and first game — Windows, Without-ROM
+# RecompLauncher and portable setup
 
-1. Start **GOAL! Amiga PC-Port** from the Start menu. This selects the European-club edition.
-2. Use the arrow keys to move and Space or Enter for fire/confirm. In the original menus, move the pointer to an item and press fire.
-3. At kickoff, hold fire briefly to put the ball into play.
-4. Press P, or Back/Select on a connected gamepad, to pause.
+## Windows x64
 
-| Key | Action |
-| --- | --- |
-| F6 / F9 | Save / load the selected slot |
-| F7 | Toggle prepared HD / original graphics |
-| F8 | Cycle aspect ratio |
-| F11 or Alt+Enter | Toggle fullscreen |
-| F12 | Create a state report in `Fehlerbericht` |
-| F5 | Rescan connected controllers |
-| P / Back / Select | Pause |
+Download GOAL-v1.0.6-windows-x64.zip and extract it, or let RecompLauncher install it. No administrator rights or setup installer is needed. The executable and recomplauncher.json are at the archive root.
 
-The original 1993 edition, original menus, automatic start and saved-game resume are available as additional Start menu shortcuts. Bluetooth controllers must first be paired through Windows. XInput and compatible DirectInput devices are supported.
+In RecompLauncher, Easy Setup asks for Disc 1 and Disc 2: both unmodified Goal! v1.1 SPS 1817 .ipf images. Each file has its own row. The importer validates their exact SHA-256 values before using them. No Kickstart ROM or CD image is needed. The original IPFs are not modified or distributed. See Supported-Images.md for verified file sizes and hashes.
 
-## Display and sound
+Preparation runs the same game executable with --prepare, prints progress, and exits without opening a window. Once the seven imported files are current it prints progress 1 Already built, including after an update when the original IPFs have been moved. Interrupted staging data is cleaned on the next preparation; retained decoded original data can refresh the European edition without asking for the IPFs again. Play starts the game directly. Wrong disc inputs are identified by their input ID.
 
-Supported presentation modes: original, 4:3, 16:9, 21:9, 32:9, and fill display. Fill may stretch the original image. These settings rescale the original playfield; they do not extend the camera or reveal additional game-world area. HD is a 4× preparation of original pixels, not a native high-resolution remake. The larger scoreboard is optional.
+RecompLauncher writes settings to recompdata/Anzeige.ini. Its settings page offers aspect, HD, scoreboard, volume, deadzone, save slot and team edition. All imported data, saves, optional edited data pack and logs remain under recompdata/. Saves use the same format as earlier builds. The manifest lists only the new managed paths; it does not migrate files from an older standalone installation on first start. Restore/import your existing save through the launcher where applicable, or keep using the earlier standalone installation.
 
-Pause > Einstellungen (Settings) provides graphics, aspect ratio, volume, stick deadzone and scoreboard readability. Windows also provides fullscreen. Windows volume cycles in 25% steps. Raise the stick deadzone if an analog stick drifts. The original game runs at 50 game fields per second; display refresh timing can still differ by device.
+To play the portable build without RecompLauncher, run Goal-Original-Spiel.exe. On an unprepared portable copy, choose the two IPFs in its own file pickers. Its own folder holds its game-data/ and user files. An existing standalone installation using the original layout retains its old behavior. Explicit --data=PATH or RECOMPLAUNCHER_DATA relocates the imported files, saves, settings and logs together; --data wins when both are supplied.
 
-## Save slots and backups
+The original in-game menus remain available through existing startup choices. The command --quick-start starts a match automatically, --classic selects original teams, --resume loads the selected save, and --headless --frames N --mute supports an offscreen check. Big Picture starts fullscreen; controller input remains gated by foreground focus.
 
-There are five slots for the European edition and five for the original edition. Slot 1 keeps the existing filename: `Spielstand-2026.goal` or `Spielstand.goal`. Slots 2–5 append `-2` through `-5` before `.goal`. Saving over a slot preserves its previous contents as `.goal.bak`. “Vorherige Sicherung laden” loads that previous backup. This is one previous version per slot, not an unlimited history.
+## Android ARM64
 
-Switching slots does not load them automatically. Choose Load after selecting the desired slot. On Windows, saves and `Anzeige.ini` are in the application folder. On Android, saves are private: use the launcher's import/export buttons to transfer them. An import affects the selected slot. Saves from 0.24 onward retain the same format; older saves with unsafe player values are not repaired.
+Download GOAL-v1.0.6-android-arm64.apk and update the existing de.edremix.goal app. It keeps the project's existing signing certificate and uses versionCode 106. RecompLauncher can install/open the APK. Select the same two IPFs with the app's Android document pickers on first launch. The APK contains no game data and does not download any at first start. Android stores saves privately; its existing import/export continues to work. A RecompLauncher save-door provider is not added, so automatic Android/cloud save synchronization is not claimed.
 
-## Data packs
+## Scope and compatibility
 
-Edit `Datenpaket.csv` on Windows, or export/import it on Android. Read `Data-Pack.html` for the format. New data applies to new games; existing saved matches keep their loaded data.
+There is no self-updater, update check or network download/repair path in the game or preparation step, so none can replace launcher-managed files. GDI rendering is not compatible with ReShade Looks; the profile disables them with an explanation. No mods folder is declared: Datenpaket.csv is an existing single-file data override, not a mod loader.
 
-## Startup after importing images
-
-This variant has no preloaded kickoff snapshot. Its direct-play command runs the regular automatic original-menu startup, which takes longer. Wait for the pitch before using movement or saving.
-
-## Troubleshooting
-
-If controls appear unresponsive at kickoff, briefly hold and release fire, then try movement. When a competition asks for multiple teams, select the required number before “Fertig” (Done). If a stick drifts, raise its deadzone. If HD causes visual or performance problems, compare with original graphics and the default aspect ratio.
-
-Windows: F12 records a report. Android: Pause > Fehlerbericht records one and offers sharing. Keep the report when reporting a reproducible halt. Audio/device-specific behavior and the remaining test limits are listed in `Validation.html`; Release 1.0.5 is a version label, not a claim of exhaustive hardware certification.
-
-
-Release 1.0.5 uses a shared version for both platforms, the Windows executable and all installers. The Windows destination folder page remains visible during upgrades. When its destination changes, Setup copies all ten save slots and their previous backups, Anzeige.ini and Datenpaket.csv from the registered previous installation. The original files stay in place. Existing destination files are retained: different source files are stored under Previous-installation-data, with numeric suffixes for further conflicts. Repeating migration skips identical copies. Migrated saves and settings are user files and are not removed by uninstall. Portable installations can specify /PREVIOUSDIR= followed by the previous folder. Points 1 and 2 (installation and Android UI checks) were confirmed OK by the user before this release; complete competition coverage remains ongoing.
+Windows preparation, retained-data setup, interrupted setup recovery, named input errors, managed headless startup and legacy-argument startup were tested with the production frontend. Schema validation and package audits are recorded with the release. Native Linux/macOS, Proton, Steam Deck, a physical Android device and the live RecompLauncher UI were not tested in this integration run. No native Linux or Mac build is shipped. The two PC programs named by the manifest are the same Windows executable, so no unsupported Linux-only helper is involved.

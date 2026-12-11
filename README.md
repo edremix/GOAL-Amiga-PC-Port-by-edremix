@@ -1,5 +1,9 @@
 # GOAL! Amiga PC-Port by edremix
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+**How to play:** use RecompLauncher Easy Setup or extract the portable Windows ZIP and run the game. Supply both original Goal! v1.1 SPS 1817 IPFs; Android asks for them on first launch. [Launcher / portable setup](Documentation/RecompLauncher.md).
+
 Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Series. **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
 
 <a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
@@ -8,12 +12,12 @@ Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Se
 
 ## Download
 
-Download version **1.0.5** from [Releases](../../releases/latest):
+Download version **1.0.6** from [Releases](../../releases/latest):
 
 | Platform | File | Requirements |
 | --- | --- | --- |
-| Windows | `GOAL-1.0.5-Windows-Without-ROM-Setup.exe` | Windows 10/11, x64 |
-| Android | `GOAL-1.0.5-Android-Without-ROM.apk` | Android 7.0+, ARM64 |
+| Windows | `GOAL-v1.0.6-windows-x64.zip` | Windows 10/11, x64 |
+| Android | `GOAL-v1.0.6-android-arm64.apk` | Android 7.0+, ARM64 |
 
 ## Your original game data
 
@@ -22,7 +26,7 @@ Both unmodified **Goal! v1.1 (1993), SPS 1817** IPF disk images are required:
 - `Goal_Disk1of2.ipf`
 - `Goal_Disk2of2.ipf`
 
-Windows Setup asks you to select both images during installation. Android asks during first-launch setup. The files are verified and imported locally. No Amiga Kickstart ROM is required. No disk images, decoded original game files or prepared game-memory snapshots are supplied as release assets.
+RecompLauncher Easy Setup asks for each IPF separately; standalone portable Windows starts offer their own image pickers. Android asks during first-launch setup. The files are verified and imported locally. No Amiga Kickstart ROM is required. No disk images, decoded original game files or prepared game-memory snapshots are supplied as release assets.
 
 ## Features
 
@@ -30,7 +34,7 @@ Windows Setup asks you to select both images during installation. Android asks d
 - Keyboard and compatible USB/Bluetooth gamepad support; configurable Android touch controls.
 - Original / HD presentation, optional larger scoreboard, fill-display and 4:3, 16:9, 21:9 and 32:9 modes. These scale the original image rather than extend the game camera.
 - European team/player data, updated referees and editable data packs.
-- Five save slots per edition, previous-save backups, and automatic Windows user-data copying when changing the installation directory.
+- Five save slots per edition, previous-save backups, and launcher-managed save backups and an optional managed data directory.
 - Windows and Android participant-name entry dialogs.
 
 ## Setup guides
@@ -38,9 +42,9 @@ Windows Setup asks you to select both images during installation. Android asks d
 - [Windows installation](Documentation/Windows-Without-ROM-Installation.md) and [setup](Documentation/Windows-Without-ROM-Setup.md)
 - [Android installation](Documentation/Android-Without-ROM-Installation.md) and [setup](Documentation/Android-Without-ROM-Setup.md)
 
-Windows installers are not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
+The portable Windows executable is not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
 
-This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the installers. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.
+This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the downloads. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.
 
 
 ## HD improvements and screenshots

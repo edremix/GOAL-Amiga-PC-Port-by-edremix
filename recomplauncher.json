@@ -1,0 +1,333 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "GOAL! Amiga PC-Port by edremix",
+  "repo": "edremix/GOAL-Amiga-PC-Port-by-edremix",
+  "inputs": [
+    {
+      "id": "disc1",
+      "role": "disc",
+      "label": "Disc 1 — Goal! v1.1 SPS 1817 (.ipf)",
+      "help": "Use your own unmodified original IPF. The preparation step verifies the exact SHA-256.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "ipf"
+          ]
+        }
+      ],
+      "dumps": [
+        {
+          "name": "Goal! v1.1 SPS 1817 Disc 1",
+          "size": 1049612,
+          "crc32": "da3b2a0e"
+        }
+      ]
+    },
+    {
+      "id": "disc2",
+      "role": "disc",
+      "label": "Disc 2 — Goal! v1.1 SPS 1817 (.ipf)",
+      "help": "Use your own unmodified original IPF. The preparation step verifies the exact SHA-256.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "ipf"
+          ]
+        }
+      ],
+      "dumps": [
+        {
+          "name": "Goal! v1.1 SPS 1817 Disc 2",
+          "size": 1049304,
+          "crc32": "cf0a23a0"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "Goal-Original-Spiel.exe"
+    ],
+    "args": [
+      "--quick-start",
+      "--data={data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "Goal-Original-Spiel.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--data={data}",
+      "--disc1={input:disc1}",
+      "--disc2={input:disc2}"
+    ],
+    "label": "Importing your two original Goal! IPF discs",
+    "done": [
+      "{data}/prepared-v1.txt",
+      "{data}/game-data/original/disk1/master.dex",
+      "{data}/game-data/modern/disk1.adf"
+    ],
+    "keeps_copy": true
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{data}/Anzeige.ini"
+        }
+      ],
+      "new": {
+        "Anzeige/Format": "1",
+        "Anzeige/HD": "1",
+        "Anzeige/HUD": "1",
+        "Anzeige/Volume": "100",
+        "Anzeige/Deadzone": "24",
+        "Anzeige/Slot": "0"
+      }
+    }
+  ],
+  "settings": [
+    {
+      "id": "aspect",
+      "label": "Aspect ratio",
+      "group": "Display",
+      "help": "Wide modes stretch the original view; they do not extend the camera.",
+      "choices": [
+        {
+          "label": "4:3",
+          "set": {
+            "Anzeige/Format": "1"
+          }
+        },
+        {
+          "label": "16:9",
+          "set": {
+            "Anzeige/Format": "2"
+          }
+        },
+        {
+          "label": "21:9",
+          "set": {
+            "Anzeige/Format": "5"
+          }
+        },
+        {
+          "label": "32:9",
+          "set": {
+            "Anzeige/Format": "3"
+          }
+        },
+        {
+          "label": "Original",
+          "set": {
+            "Anzeige/Format": "0"
+          }
+        },
+        {
+          "label": "Fill display",
+          "set": {
+            "Anzeige/Format": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "Anzeige/Format": "1"
+      }
+    },
+    {
+      "id": "hd",
+      "label": "Graphics",
+      "group": "Display",
+      "help": "Prepare the original pixel artwork at four times its original dimensions.",
+      "choices": [
+        {
+          "label": "Original",
+          "set": {
+            "Anzeige/HD": "0"
+          }
+        },
+        {
+          "label": "HD filter",
+          "set": {
+            "Anzeige/HD": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "Anzeige/HD": "1"
+      }
+    },
+    {
+      "id": "hud",
+      "label": "Scoreboard",
+      "group": "Display",
+      "help": "Increase the scoreboard size where the original scoreboard is detected.",
+      "choices": [
+        {
+          "label": "Original",
+          "set": {
+            "Anzeige/HUD": "0"
+          }
+        },
+        {
+          "label": "Larger",
+          "set": {
+            "Anzeige/HUD": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "Anzeige/HUD": "1"
+      }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "group": "Audio",
+      "slider": {
+        "key": "Anzeige/Volume",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "format": "%d"
+      },
+      "defaults": {
+        "Anzeige/Volume": "100"
+      }
+    },
+    {
+      "id": "deadzone",
+      "label": "Stick deadzone",
+      "group": "Controls",
+      "slider": {
+        "key": "Anzeige/Deadzone",
+        "min": 15,
+        "max": 40,
+        "step": 1,
+        "format": "%d"
+      },
+      "defaults": {
+        "Anzeige/Deadzone": "24"
+      }
+    },
+    {
+      "id": "slot",
+      "label": "Save slot",
+      "group": "Saves",
+      "help": "Select a save slot; load it from the in-game pause menu.",
+      "choices": [
+        {
+          "label": "1",
+          "set": {
+            "Anzeige/Slot": "0"
+          }
+        },
+        {
+          "label": "2",
+          "set": {
+            "Anzeige/Slot": "1"
+          }
+        },
+        {
+          "label": "3",
+          "set": {
+            "Anzeige/Slot": "2"
+          }
+        },
+        {
+          "label": "4",
+          "set": {
+            "Anzeige/Slot": "3"
+          }
+        },
+        {
+          "label": "5",
+          "set": {
+            "Anzeige/Slot": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "Anzeige/Slot": "0"
+      }
+    },
+    {
+      "id": "edition",
+      "label": "Team edition",
+      "group": "Game",
+      "in": "args",
+      "choices": [
+        {
+          "label": "European clubs",
+          "args": []
+        },
+        {
+          "label": "Original 1993",
+          "args": [
+            "--classic"
+          ]
+        }
+      ]
+    }
+  ],
+  "saves": [
+    "{data}/Spielstand*.goal",
+    "{data}/Spielstand*.goal.bak",
+    "{data}/Anzeige.ini",
+    "{data}/Datenpaket.csv"
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/game-data"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "reports": [
+      {
+        "path": "{data}/Fehlerbericht"
+      }
+    ],
+    "data": [
+      {
+        "path": "{data}"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "open-data",
+      "label": "Open data folder",
+      "open": "data"
+    },
+    {
+      "id": "open-reports",
+      "label": "Open diagnostic reports",
+      "open": "reports"
+    }
+  ],
+  "looks": {
+    "allowed": false,
+    "reason": "The Windows renderer uses GDI and already provides its own optional HD filter."
+  },
+  "system": {
+    "windows": {
+      "version": "10"
+    }
+  },
+  "exit_codes": {
+    "2": "Select both unmodified Goal! v1.1 SPS 1817 IPF discs. See the disc row marked wrong.",
+    "3": "Game data preparation failed. Check the setup log and available storage."
+  }
+}
