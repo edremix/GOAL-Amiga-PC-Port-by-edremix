@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "run": {
+      "frames": 3500,
+      "instructions": 123940943,
+      "adapters": 1057,
+      "pc": 138130,
+      "status": 0,
+      "copper_moves": 170810,
+      "blits": 41189,
+      "interrupts": 3500
+    },
+    "last_frame_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18",
+    "seconds": 7.0
+  },
+  "achievements": {
+    "run": {
+      "frames": 3500,
+      "instructions": 123940943,
+      "adapters": 1057,
+      "pc": 138130,
+      "status": 0,
+      "copper_moves": 170810,
+      "blits": 41189,
+      "interrupts": 3500
+    },
+    "last_frame_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18",
+    "seconds": 7.187
+  },
+  "headless_production_executable_does_not_initialize_achievements": true,
+  "prepare_unchanged": true,
+  "legacy_start_unchanged": true,
+  "observer_unit_checks": 22,
+  "original_code_match_trace": {
+    "frames": 16696,
+    "score": [
+      0,
+      4
+    ],
+    "period": 1,
+    "regular_finish_reason": 1,
+    "events": []
+  },
+  "live_launcher_account_toasts_tested": false,
+  "public_hosted_set_enabled": false,
+  "android_modified": false
+}
