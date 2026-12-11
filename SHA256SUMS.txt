@@ -1,3 +1,2 @@
-694ddde3519649b3060ddccf69da34d23703fc8e25488750d57c1137d4ef4f14  GOAL-1.0.5-Android-Without-ROM.apk
-b9c5d35448d057b04f72e180debb34766f7a43b5be6e4221faa41fd58b5eeaf9  GOAL-1.0.5-Windows-Without-ROM-Setup.exe
-e830fbadf1c4b8f3ea5d817289248092bf08fd68c6c429dfbdae0cb498c39102  GOAL-1.0.5-Without-ROM-Documentation.zip
+38070a49ef75c9ae912038f999e95d8c19f29e9e712d700caecaf92f16824463  GOAL-v1.0.6-windows-x64.zip
+4e33b1f366efd9d2ac5018f661395613e6bb0d4fd8a3d2ad531f5f9c38d6ad99  GOAL-v1.0.6-android-arm64.apk
