@@ -3,7 +3,7 @@
 #include <string>
 #include <stdexcept>
 #include <iostream>
-struct Cpu{uint32_t pc=0;std::array<uint32_t,8>a{};};
+struct Cpu{uint32_t pc=0;std::array<uint32_t,8>a{},d{};};
 struct Sink{std::vector<std::string> events;unsigned loads=0;void frame(){}void loaded(){++loads;}void event(const char* x){events.push_back(x);}};
 struct Fixture{
  std::vector<uint8_t> m=std::vector<uint8_t>(0x1000000);Cpu c;Sink sink;GoalAchievements::Observer<Sink> a{sink};

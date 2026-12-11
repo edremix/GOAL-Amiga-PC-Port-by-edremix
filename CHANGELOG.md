@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.9 — Cup and league achievements preview
+
+- Add Cup Champion and League Champion events on Windows and Android using the original final winner, ranking and completed schedule.
+- Require a personally played deciding final / last league fixture; reject historical loaded results, simulated completion and multiple human entrants.
+- Clear championship proof and mark Casual when loading original competition files. Keep original gameplay and save formats unchanged.
+- Extend the submission draft to five events, proposing standard win-type championship achievements. Public set activation is still pending.
+- Verify controlled original-code tournament fixtures, shared observer rules, SDK transport and ROM-free Windows/Android packages. No physical Android or public account-sync test is claimed.
+
+
 ## 1.0.8 preview — Android Recomp Achievements
 
 - Android ARM64 uses the same three read-only match event rules as Windows. RL_SESSION is validated and passed through JNI; no session token is persisted or logged. INTERNET permission serves the local launcher connection.

@@ -1,0 +1,48 @@
+{
+  "sdk_commit": "e4646fba61fe46442ccbc87c1690a74dd9b73de5",
+  "sdk_test_mode_all_five_names": true,
+  "disabled_session_sends_nothing": true,
+  "real_windows_named_pipe_handshake_events_and_save_signals": true,
+  "pipe_messages": [
+    {
+      "t": "hello",
+      "sdk": 1,
+      "console": "",
+      "memory": false,
+      "version": "1.0.9"
+    },
+    {
+      "t": "event",
+      "name": "score_first_goal",
+      "frame": 1
+    },
+    {
+      "t": "event",
+      "name": "win_first_match",
+      "frame": 1
+    },
+    {
+      "t": "event",
+      "name": "win_clean_sheet",
+      "frame": 1
+    },
+    {
+      "t": "event",
+      "name": "win_cup",
+      "frame": 1
+    },
+    {
+      "t": "event",
+      "name": "win_league",
+      "frame": 1
+    },
+    {
+      "t": "save_loaded",
+      "frame": 1
+    },
+    {
+      "t": "casual",
+      "reason": "save_state"
+    }
+  ]
+}

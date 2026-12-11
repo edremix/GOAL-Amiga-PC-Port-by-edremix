@@ -14,7 +14,7 @@ public:
   if(enabled){
    // The catalog ID is assigned by RecompLauncher; do not invent one.
    if(explicit_session)rl_ach_set_session(explicit_session);
-   rl_ach_set_info(nullptr,"1.0.8");rl_ach_init("",nullptr,nullptr);
+   rl_ach_set_info(nullptr,"1.0.9");rl_ach_init("",nullptr,nullptr);
    if(custom_data)rl_ach_casual("custom_data");
   }
  }

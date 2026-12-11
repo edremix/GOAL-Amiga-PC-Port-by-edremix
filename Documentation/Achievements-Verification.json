@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "windows_3500_frames_identical_to_107": {
     "previous": {
       "run": {
@@ -32,6 +32,7 @@
   "windows_prepare_and_legacy_start": true,
   "android_session_policy_checks": 17,
   "shared_observer_checks": 22,
+  "controlled_original_code_competition_checks": 35,
   "android_native_owner_with_real_sdk_on_windows_host": {
     "frames": 3500,
     "pcm_samples_per_field": 1764,
@@ -43,8 +44,8 @@
   "android_arm64_build": true,
   "android_manifest": {
     "package": "de.edremix.goal",
-    "versionCode": 108,
-    "versionName": "1.0.8",
+    "versionCode": 109,
+    "versionName": "1.0.9",
     "new_permission": "android.permission.INTERNET (SDK local loopback connection)"
   },
   "previous_android_signer_retained": true,
