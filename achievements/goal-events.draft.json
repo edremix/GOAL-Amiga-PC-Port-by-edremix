@@ -3,7 +3,7 @@
   "game": "",
   "source": "events",
   "console": "",
-  "versions": "1.0.7, 1.0.8",
+  "versions": "1.0.9",
   "achievements": [
     {
       "id": 1,
@@ -25,6 +25,22 @@
       "description": "Win a fresh regular match against the computer without conceding a goal.",
       "points": 10,
       "event": "win_clean_sheet"
+    },
+    {
+      "id": 4,
+      "title": "Cup Champion",
+      "description": "Win a cup against the computer with one human entrant after personally playing both halves of the deciding final match.",
+      "points": 25,
+      "type": "win",
+      "event": "win_cup"
+    },
+    {
+      "id": 5,
+      "title": "League Champion",
+      "description": "Finish an entire league in first place with one human entrant after personally playing both halves of your last fixture.",
+      "points": 50,
+      "type": "win",
+      "event": "win_league"
     }
   ]
 }
