@@ -12,6 +12,8 @@ Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Se
 
 ## Download
 
+Windows Recomp Achievements integration is being tested separately in the [1.0.7 preview](achievements/README.md). Its three-event list still needs a catalog ID and public approval; the stable downloads below do not include achievements. Android integration is pending.
+
 Download version **1.0.6** from [Releases](../../releases/latest):
 
 | Platform | File | Requirements |
