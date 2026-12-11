@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.8 preview — Android Recomp Achievements
+
+- Android ARM64 uses the same three read-only match event rules as Windows. RL_SESSION is validated and passed through JNI; no session token is persisted or logged. INTERNET permission serves the local launcher connection.
+- A new launcher intent rebinds the SDK with the game thread stopped, preserves the current match and excludes that already-running match from awards. Save-state/Casual and custom-data signals are shared with Windows.
+- Preserves the separate Android audio/display pipeline, package ID and signing certificate; versionCode is 108. SDK source and licence notices ship in the APK.
+- Windows preview metadata/SDK handshake is 1.0.8. Stable 1.0.6 is unchanged. Public set activation is still pending; physical Android and live account/toast checks are not claimed. Cup/league awards and leaderboards are not included.
+
 ## 1.0.7 Windows preview — Recomp Achievements integration
 
 - Links the official Recomp Achievements SDK for three proposed events: first team goal, first full-match win and a win without conceding, against the computer with one human team.

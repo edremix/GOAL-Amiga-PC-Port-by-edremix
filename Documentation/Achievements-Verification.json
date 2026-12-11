@@ -1,0 +1,59 @@
+{
+  "version": "1.0.8",
+  "windows_3500_frames_identical_to_107": {
+    "previous": {
+      "run": {
+        "frames": 3500,
+        "instructions": 123940943,
+        "adapters": 1057,
+        "pc": 138130,
+        "status": 0,
+        "copper_moves": 170810,
+        "blits": 41189,
+        "interrupts": 3500
+      },
+      "image_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18"
+    },
+    "current": {
+      "run": {
+        "frames": 3500,
+        "instructions": 123940943,
+        "adapters": 1057,
+        "pc": 138130,
+        "status": 0,
+        "copper_moves": 170810,
+        "blits": 41189,
+        "interrupts": 3500
+      },
+      "image_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18"
+    }
+  },
+  "windows_headless_achievement_protection": true,
+  "windows_prepare_and_legacy_start": true,
+  "android_session_policy_checks": 17,
+  "shared_observer_checks": 22,
+  "android_native_owner_with_real_sdk_on_windows_host": {
+    "frames": 3500,
+    "pcm_samples_per_field": 1764,
+    "deterministic_save_resume_memory_pixels_pcm": true,
+    "automated_awards": false,
+    "disconnect_preserves_game_state": true
+  },
+  "android_audio_pipeline_regression": true,
+  "android_arm64_build": true,
+  "android_manifest": {
+    "package": "de.edremix.goal",
+    "versionCode": 108,
+    "versionName": "1.0.8",
+    "new_permission": "android.permission.INTERNET (SDK local loopback connection)"
+  },
+  "previous_android_signer_retained": true,
+  "android_certificate_sha256": "b393d1c49342c6ead8f5d27915849b71830815cf4354996b8b8f483b4b7ae5ea",
+  "native_16kb_alignment": true,
+  "apk_rom_free_audit": true,
+  "sdk_commit": "e4646fba61fe46442ccbc87c1690a74dd9b73de5",
+  "physical_android_device_tested": false,
+  "android_launcher_tcp_toasts_tested": false,
+  "live_account_sync_tested": false,
+  "public_set_enabled": false
+}

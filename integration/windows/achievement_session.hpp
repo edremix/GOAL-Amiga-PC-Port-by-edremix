@@ -8,12 +8,13 @@ class Session {
  bool enabled;
 public:
  Observer<Session> observer;
- explicit Session(bool live,bool custom_data):enabled(false),observer(*this){
-  const char* channel=std::getenv("RL_SESSION");const char* test=std::getenv("RL_ACH_TEST");
+ explicit Session(bool live,bool custom_data,const char* explicit_session=nullptr):enabled(false),observer(*this){
+  const char* channel=explicit_session?explicit_session:std::getenv("RL_SESSION");const char* test=explicit_session?nullptr:std::getenv("RL_ACH_TEST");
   enabled=live&&((channel&&*channel)||(test&&*test&&std::strcmp(test,"0")!=0));
   if(enabled){
    // The catalog ID is assigned by RecompLauncher; do not invent one.
-   rl_ach_set_info(nullptr,"1.0.7");rl_ach_init("",nullptr,nullptr);
+   if(explicit_session)rl_ach_set_session(explicit_session);
+   rl_ach_set_info(nullptr,"1.0.8");rl_ach_init("",nullptr,nullptr);
    if(custom_data)rl_ach_casual("custom_data");
   }
  }

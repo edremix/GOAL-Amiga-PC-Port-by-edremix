@@ -31,7 +31,7 @@
 +   root=launcher.data/L"game-data";user_root=launcher.data;
 +  }
 +  if(launcher.explicit_data)fs::create_directories(user_root);
-+  std::ofstream launcher_log;if(launcher.explicit_data){fs::create_directories(user_root/L"logs");std::error_code ec;fs::remove(user_root/L"logs/goal.previous.log",ec);if(fs::exists(user_root/L"logs/goal.log"))fs::rename(user_root/L"logs/goal.log",user_root/L"logs/goal.previous.log");launcher_log.open(user_root/L"logs/goal.log");launcher_log<<"GOAL! 1.0.7 session started\n";launcher_log.flush();}
++  std::ofstream launcher_log;if(launcher.explicit_data){fs::create_directories(user_root/L"logs");std::error_code ec;fs::remove(user_root/L"logs/goal.previous.log",ec);if(fs::exists(user_root/L"logs/goal.log"))fs::rename(user_root/L"logs/goal.log",user_root/L"logs/goal.previous.log");launcher_log.open(user_root/L"logs/goal.log");launcher_log<<"GOAL! 1.0.8 session started\n";launcher_log.flush();}
    bool use_modern=!classic&&fs::exists(root/L"modern/disk1.adf");
 -  display_config=fs::absolute(root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
 +  display_config=fs::absolute(user_root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
@@ -106,8 +106,8 @@
      if(window&&report_requested){
 -     report_requested=false;fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");
 -     if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");}
-+     report_requested=false;fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.7");
-+     if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.7");}
++     report_requested=false;fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.8");
++     if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.8");}
       if(saved)speaker.write_metrics(report/L"audio.json");
       if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
       std::wstring message=saved?L"Zustandsbericht gespeichert:\n"+report.wstring():L"Der Bericht konnte nicht gespeichert werden.";
@@ -117,8 +117,8 @@
    if(window&&stop){
 -   fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");
 -   if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");}
-+   fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.7");
-+   if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.7");}
++   fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.8");
++   if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.8");}
     if(saved)speaker.write_metrics(report/L"audio.json");
     if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
     auto detail=halt_description(stop,cpu.pc);std::wstring code(detail.begin(),detail.end());

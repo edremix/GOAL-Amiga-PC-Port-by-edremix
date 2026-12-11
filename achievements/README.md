@@ -1,6 +1,6 @@
-# GOAL! Recomp Achievements — Windows preview
+# GOAL! Recomp Achievements — Windows and Android preview
 
-The 1.0.7 Windows executable links the official SDK and reports three stable events:
+The 1.0.8 Windows executable and Android ARM64 app link the official SDK and report three stable events (Windows 1.0.7 was the first preview):
 
 | Event | Proposed achievement | Points |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Loading or resuming a saved match invalidates that match for all three awards an
 
 `goal-events.draft.json` is a submission/test draft, **not an approved public set**. Its `game` field is deliberately empty: the catalog query did not find this repository and an ID must not be invented. Claim/submit the recomp at https://recomplauncher.com/dev, then use its assigned ID in the list and the Achievements/List Builder page. The SDK may omit the optional game ID in its handshake and uses the launcher's session identity. The hosted list must be assigned, reviewed and enabled before public unlocks can be promised. No custom leaderboard or Beaten award is claimed in this first three-achievement set.
 
-Keep the event names and numeric achievement IDs stable after approval. Descriptions/points are a proposed original set, not copied from another achievement service. Versions are limited to 1.0.7; extend that only after checking future builds. No `retroachievements` flag is added to the launcher manifest: this is Recomp Achievements, not RetroAchievements.
+Keep the event names and numeric achievement IDs stable after approval. Descriptions/points are a proposed original set, not copied from another achievement service. Versions are limited to 1.0.7 and 1.0.8; extend that only after checking future builds. No `retroachievements` flag is added to the launcher manifest: this is Recomp Achievements, not RetroAchievements.
 
 ## Test locally without an account
 
@@ -30,4 +30,10 @@ Goal-Original-Spiel.exe --quick-start
 
 The SDK writes events with their achievement titles to the test log. They do not upload, give account points or create public unlocks. Start a fresh match, score, and finish a winning match; read the log afterward. Unset both variables for normal play. RecompLauncher sessions take precedence over SDK Test Mode. No windowless debug flag can override the production headless/input-script protection.
 
-Android integration and cup/league awards are subsequent work. Android 1.0.6 remains unchanged. Windows live-launcher toasts/account synchronization and real controller gameplay still need an end-to-end check after the hosted set is enabled.
+## Android ARM64
+
+Android 1.0.8 uses the same three rules and excludes loaded matches in the same way. Update the existing de.edremix.goal app; versionCode is 108 and the existing update signing certificate is retained. The app reads the RecompLauncher RL_SESSION intent extra, validates its local TCP port/key form and passes it through JNI to the SDK. It requires a RecompLauncher Android build with achievements support. INTERNET permission is needed for this loopback connection; the game does not contact an achievement server itself.
+
+The key is never written to preferences, saves, reports or logs. A new launcher intent is delivered to the existing activity. Changing session stops the game thread while rebinding the SDK, preserves the current game memory and invalidates that already-running match for achievements. Pause/focus behavior and the separate audio/display threads are retained. Ordinary app starts without a launcher session do not initialize achievement tracking. After leaving a game, start it again through RecompLauncher for a new session.
+
+Physical Android gameplay, Android launcher TCP/toasts and live account synchronization have not been tested. The Java session validator, shared native owner with the real SDK, deterministic save/resume, per-field PCM and independent audio/render pipeline have been tested on the development host; these are not device tests. Cup/league awards, leaderboards and Beaten status remain subsequent work.
