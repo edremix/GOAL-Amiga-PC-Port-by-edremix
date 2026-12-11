@@ -1,0 +1,31 @@
+{
+  "production_frontend_dll": true,
+  "two_disc_import_exact_seven_file_hashes": true,
+  "cached_setup_without_discs": true,
+  "interrupted_pending_cleanup": true,
+  "retained_data_edition_repair": true,
+  "interrupted_directory_commit_recovery": true,
+  "wrong_disc_and_missing_disc_rejected": true,
+  "unicode_and_spaces_in_paths": true,
+  "managed_headless_start_3500_frames": true,
+  "legacy_arguments_headless_start": true,
+  "standalone_process_checks": {
+    "prepare": {
+      "pass": true,
+      "stdout": "progress 0.05 Checking game data\nprogress 1 Already built\n"
+    },
+    "legacy-start": {
+      "pass": true,
+      "stdout": "Frames=5 Original instructions=177022 adapters=38\n"
+    }
+  },
+  "linux_proton_steamdeck_tested": false,
+  "android_device_tested": false,
+  "schema_draft7_validated": true,
+  "final_windows_zip_exact_manifest": true,
+  "final_windows_zip_real_executable_import": true,
+  "windows_zip_and_android_apk_rom_free_audit": true,
+  "android_arm64_build_and_v2_v3_signature_verified": true,
+  "android_package_and_existing_signer_retained": true,
+  "live_launcher_ui_tested": false
+}
