@@ -14,12 +14,12 @@ Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Se
 
 Windows and Android Recomp Achievements integration is available separately in the [1.0.9 preview](achievements/README.md), adding Cup Champion and League Champion to the initial three events. Its five-event list still needs a catalog ID and public approval; the stable downloads below do not include achievements.
 
-Download version **1.0.6** from [Releases](../../releases/latest):
+Download the latest release from [Releases](../../releases/latest):
 
 | Platform | File | Requirements |
 | --- | --- | --- |
-| Windows | `GOAL-v1.0.6-windows-x64.zip` | Windows 10/11, x64 |
-| Android | `GOAL-v1.0.6-android-arm64.apk` | Android 7.0+, ARM64 |
+| Windows | `GOAL-v1.0.10-windows-x64.zip` | Windows 10/11, x64 |
+| Android | `GOAL-v1.0.9-android-arm64.apk` | Android 7.0+, ARM64 |
 
 ## Your original game data
 
@@ -34,7 +34,8 @@ RecompLauncher Easy Setup asks for each IPF separately; standalone portable Wind
 
 - Original gameplay through statically recompiled game code; no Amiga emulator required.
 - Keyboard and compatible USB/Bluetooth gamepad support; configurable Android touch controls.
-- Original / HD presentation, optional larger scoreboard, fill-display and 4:3, 16:9, 21:9 and 32:9 modes. These scale the original image rather than extend the game camera.
+- Original / HD presentation, Clear/Vivid/CRT styles, optional larger scoreboard, fill-display and 4:3, 16:9, 21:9 and 32:9 modes. Menus fill the display; gameplay uses the selected aspect, without extending the game camera.
+- Windows borderless fullscreen by default. RecompLauncher display settings can be changed while the game is running.
 - European team/player data, updated referees and editable data packs.
 - Five save slots per edition, previous-save backups, and launcher-managed save backups and an optional managed data directory.
 - Windows and Android participant-name entry dialogs.
