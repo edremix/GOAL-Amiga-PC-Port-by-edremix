@@ -5,11 +5,11 @@
 ## Graphics and display
 
 - Optional HD presentation: two Scale2x passes prepare the original 320 × 256 image at 1280 × 1024, smoothing suitable pixel contours while retaining the original style.
-- Revised grass colours and a fine grass texture in HD mode.
+- Clear, Vivid and CRT image styles. Vivid retains the revised grass colours and fine grass texture; CRT adds a subtle scanline treatment.
 - Switchable original/HD graphics and an optional larger scoreboard.
-- Original aspect, 4:3, 16:9, 21:9, 32:9 and fill-display modes, plus Windows fullscreen.
+- Original aspect, 4:3, 16:9, 21:9, 32:9 and fill-display modes, plus Windows borderless fullscreen by default.
 
-**Wide modes stretch the existing game image. They do not widen the camera or reveal more of the pitch.** This is image processing of original pixel artwork, rather than a complete redraw or a native HD game world. Output screenshots can be larger than the internal HD canvas.
+Wide modes scale the original view; they do not widen the camera or reveal more of the pitch. This is image processing of original pixel artwork, rather than a complete redraw or a native HD game world. Output screenshots can be larger than the internal HD canvas.
 
 ## Teams, players and kits
 
@@ -48,7 +48,7 @@ Full competition testing, including all extra-time and penalty-shootout paths, r
 
 [Open the screenshot gallery](Screenshots/README.md).
 
-These captures come from actual game execution using the production HD renderer and Windows GDI display composition, captured offscreen. They are not AI mockups. Window borders and Android touch overlays are not included.
+These captures come from actual game execution using the HD renderer and Windows display composition, captured offscreen. They are not AI mockups. Window borders and Android touch overlays are not included.
 
 ### 16:9 — 1920 × 1080
 
