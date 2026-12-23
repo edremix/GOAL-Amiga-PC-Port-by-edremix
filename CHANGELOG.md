@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.10 — Windows display and launcher settings
+
+- Read and write the managed display INI as UTF-8/UTF-16, and reload changes made in RecompLauncher while the game is open.
+- Add Clear, Vivid and CRT image styles while retaining the existing GDI back-buffer presentation and widescreen behavior.
+- Start Windows borderless fullscreen by default, with F11/Alt+Enter to toggle and `--windowed` as an override.
+- Fill the display for menu screens regardless of the aspect ratio selected for gameplay.
+
 ## 1.0.9 — Cup and league achievements preview
 
 - Add Cup Champion and League Champion events on Windows and Android using the original final winner, ranking and completed schedule.
