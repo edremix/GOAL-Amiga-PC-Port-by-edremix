@@ -86,6 +86,7 @@
       "new": {
         "Anzeige/Format": "1",
         "Anzeige/HD": "1",
+        "Anzeige/Filter": "1",
         "Anzeige/HUD": "1",
         "Anzeige/Volume": "100",
         "Anzeige/Deadzone": "24",
@@ -98,7 +99,7 @@
       "id": "aspect",
       "label": "Aspect ratio",
       "group": "Display",
-      "help": "Wide modes stretch the original view; they do not extend the camera.",
+      "help": "Wide modes stretch the gameplay view; menus fill the display. They do not extend the camera.",
       "choices": [
         {
           "label": "4:3",
@@ -185,6 +186,35 @@
       ],
       "defaults": {
         "Anzeige/HUD": "1"
+      }
+    },
+    {
+      "id": "filter",
+      "label": "Image style",
+      "group": "Display",
+      "help": "Choose clear pixel edges, vivid grass, or a subtle scanline effect.",
+      "choices": [
+        {
+          "label": "Clear",
+          "set": {
+            "Anzeige/Filter": "0"
+          }
+        },
+        {
+          "label": "Vivid",
+          "set": {
+            "Anzeige/Filter": "1"
+          }
+        },
+        {
+          "label": "CRT",
+          "set": {
+            "Anzeige/Filter": "2"
+          }
+        }
+      ],
+      "defaults": {
+        "Anzeige/Filter": "1"
       }
     },
     {
@@ -319,7 +349,7 @@
   ],
   "looks": {
     "allowed": false,
-    "reason": "The Windows renderer uses GDI and already provides its own optional HD filter."
+    "reason": "The game has its own HD and image-style controls for consistent results."
   },
   "system": {
     "windows": {
