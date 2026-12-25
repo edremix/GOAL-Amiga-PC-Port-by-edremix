@@ -1,6 +1,6 @@
 # GOAL! Amiga PC-Port by edremix
 
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<a href="https://recomplauncher.com/game/goal-amiga-pc-port-by-edremix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
 **How to play:** use RecompLauncher Easy Setup or extract the portable Windows ZIP and run the game. Supply both original Goal! v1.1 SPS 1817 IPFs; Android asks for them on first launch. [Launcher / portable setup](Documentation/RecompLauncher.md).
 
@@ -12,14 +12,14 @@ Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Se
 
 ## Download
 
-Windows and Android Recomp Achievements integration is available separately in the [1.0.9 preview](achievements/README.md), adding Cup Champion and League Champion to the initial three events. Its five-event list still needs a catalog ID and public approval; the stable downloads below do not include achievements.
+The published [v1.0.9 Windows and Android release](https://github.com/edremix/GOAL-Amiga-PC-Port-by-edremix/releases/tag/v1.0.9) includes Recomp Achievements integration with five proposed events, including Cup Champion and League Champion. Public activation remains unconfirmed; see [rules and test limits](achievements/README.md). Windows v1.0.10 is a display/launcher update; no new achievement functionality is claimed in its release notes.
 
-Download the latest release from [Releases](../../releases/latest):
+Select the current package for your platform. The latest Windows-only release does not contain the Android APK:
 
 | Platform | File | Requirements |
 | --- | --- | --- |
-| Windows | `GOAL-v1.0.10-windows-x64.zip` | Windows 10/11, x64 |
-| Android | `GOAL-v1.0.9-android-arm64.apk` | Android 7.0+, ARM64 |
+| Windows | [`GOAL-v1.0.10-windows-x64.zip`](https://github.com/edremix/GOAL-Amiga-PC-Port-by-edremix/releases/tag/v1.0.10) | Windows 10/11, x64 |
+| Android | [`GOAL-v1.0.9-android-arm64.apk`](https://github.com/edremix/GOAL-Amiga-PC-Port-by-edremix/releases/tag/v1.0.9) | Android 7.0+, ARM64 |
 
 ## Your original game data
 
@@ -45,7 +45,7 @@ RecompLauncher Easy Setup asks for each IPF separately; standalone portable Wind
 - [Windows installation](Documentation/Windows-Without-ROM-Installation.md) and [setup](Documentation/Windows-Without-ROM-Setup.md)
 - [Android installation](Documentation/Android-Without-ROM-Installation.md) and [setup](Documentation/Android-Without-ROM-Setup.md)
 
-The portable Windows executable is not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
+The portable Windows executable is not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt` from the corresponding release. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
 
 This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the downloads. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.
 
