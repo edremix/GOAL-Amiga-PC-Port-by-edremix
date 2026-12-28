@@ -1,0 +1,76 @@
+# Rebuilding the Windows 1.0.10 and Android 1.0.9 ports
+
+This repository now includes the project-owned frontend, IPF import wrapper, host runtime/device models, Android Java/JNI integration, and the generic static code generator. Generated Goal! instruction code is not included. It must be generated locally from the builder's own unmodified Goal! v1.1 SPS 1817 images. Do not copy game images, decoded `master.dex` files, sector images, generated C++/objects, save states, PC/trace maps or RAM snapshots into this repository.
+
+## Release scope
+
+- Windows 1.0.10: borderless fullscreen by default, configurable aspect ratio and the matching RecompLauncher settings.
+- Android 1.0.9: ARM64 build with the five proposed Recomp Achievements events and save/resume eligibility rules.
+- The Windows and Android frontends use separate host integrations. Android's SDK session handoff and 16 KiB native library alignment are Android-only.
+
+## Pinned components and licensing
+
+| Component | Pin / source | Evidence and limits |
+| --- | --- | --- |
+| Recomp Achievements SDK | `e4646fba61fe46442ccbc87c1690a74dd9b73de5` | This is the verified local SDK checkout and the value in `Documentation/SDK-Verification-109.json`. Retain its LICENSE and the bundled rcheevos/cJSON notices. The SDK license permits use with a Game under its terms and separately restricts launcher use. |
+| CAPSImg for Android | `FrodeSolheim/capsimg` commit `ed4cb0912fb1a2a0d5203111c6f6abd50d411b56` | The source tree pin is recorded in `work/recomp/downloads/caps-tree.json`; the release's decoder notice says Android was built from this unmodified snapshot. Keep the complete SPS Decoder Library licence. It bars sale and commercial-product/activity use. |
+| CAPSImg for Windows | Existing x64 `capsimg.dll` in the Windows package | The current repo records a DLL but no verifiable build log, source hash or compiler recipe tying that binary to the Android source pin. Do not claim that mapping. A locally built replacement must be made from a permitted source checkout and validated against the importer before use. |
+
+The CAPSImg source pin does not itself prove the provenance of the Windows DLL. The project is distributed privately/non-commercially under the decoder's stated terms. The source and full notice must accompany any modified decoder build.
+
+## Local input preparation
+
+1. Keep the two original files `Goal_Disk1of2.ipf` and `Goal_Disk2of2.ipf` in a private working folder. They are never downloaded by these build scripts.
+2. Build or provide the CAPSImg decoder for the target platform. For Android, check out the exact pin above and retain the complete source archive and `LICENCE.txt`. For Windows, use a local x64 DLL. The original source-to-binary mapping is presently unverified.
+3. Use `integration/shared/import_images_main.cpp` and `integration/shared/ipf_import.hpp` to verify/import the two local images. Keep the seven generated game-data files in a private local directory. Do not copy game-derived files into the repository.
+4. Install `tools/codegen/requirements.txt`, create the local missing-sector report with `tools/codegen/missing_sector_report.py`, then run `tools/codegen/discover_startup.py` against your private imported program and disk payloads. Review the candidate PCs and repeat discovery with the local input scenarios required by your intended build. Generate `full.cpp` with `tools/generate_local_kernel.py`. Keep the PC map, instruction snapshots, generated C++, all intermediate RAM images, and compiled kernel objects outside the checkout. The generator is deterministic for the supplied local program, map, snapshots and pinned Capstone version; a short startup trace is not a full-game code coverage claim.
+
+## Windows frontend build
+
+Use an x64 Visual Studio Developer PowerShell, Python 3, the pinned Recomp Achievements SDK checkout, its Release x64 `/MT` static library, the local generated `full.cpp`, and a local x64 decoder DLL:
+
+```powershell
+python tools/build_windows.py `
+  --kernel-source D:\goal-private\kernel\full.cpp `
+  --sdk D:\deps\RecompAchievements `
+  --sdk-lib D:\deps\RecompAchievements\build\Release\rl_achievements.lib `
+  --capsimg D:\goal-private\decoder\capsimg.dll `
+  --out D:\goal-private\build\windows
+```
+
+The script compiles the public Windows frontend and host models, links the local generated translation and pinned SDK, and writes a build report with input hashes. The decoder is copied beside the executable. Package locally imported user data only into a private test/install folder; do not commit it.
+
+## Android ARM64 build
+
+Supply Android command-line tools (build-tools 35), API 35, NDK r30, JDK 17, the same local generated `full.cpp`, the exact SDK checkout, a local ARM64 CAPSImg library/source archive/license, and the locally generated modern-edition inputs. Build the ARM64 decoder from the exact CAPSImg pin with `tools/build_capsimg_android.py`:
+
+```powershell
+python tools/build_capsimg_android.py `
+  --source D:\deps\capsimg `
+  --ndk D:\Android\ndk\30.0.1492268 `
+  --out D:\goal-private\decoder
+```
+
+The decoder script checks the exact source commit and emits a source archive, licence copy and hash report. Then build Android:
+
+```powershell
+python integration/android/build.py `
+  --jdk D:\Android\jdk-17 `
+  --build-tools D:\Android\build-tools\35.0.0 `
+  --platform D:\Android\platforms\android-35 `
+  --ndk D:\Android\ndk\30.0.1492268 `
+  --kernel-source D:\goal-private\kernel\full.cpp `
+  --modern-data-dir D:\goal-private\modern `
+  --capsimg D:\goal-private\decoder\libcapsimage.so `
+  --capsimg-source-archive D:\goal-private\decoder\capsimg-source.zip `
+  --capsimg-license D:\goal-private\decoder\LICENCE.txt `
+  --achievements-sdk D:\deps\RecompAchievements `
+  --work-dir D:\goal-private\build\android `
+  --output D:\goal-private\build\GOAL-v1.0.9-android-arm64.apk
+```
+
+Set `GOAL_KEYSTORE`, `GOAL_KEYSTORE_ALIAS`, `GOAL_KEYSTORE_PASSWORD` and `GOAL_KEY_PASSWORD` in the local build environment. The signing key and credentials are not stored in the repository. This script makes an APK without original game files; first launch imports the user's own copies. It checks the APK archive, 16 KiB alignment, signature and game-data absence, then records SHA-256 in `build-report-arm64-v8a.json`.
+
+## Verification boundary
+
+The repository contains host-level observer tests and the release manifests. A clean-room, end-to-end rebuild is only confirmed after a maintainer runs both commands with private local inputs and compares the output behavior and checksums. The current public Windows DLL cannot yet be attributed to the pinned CAPSImg source. No claim is made here that the public repo alone can regenerate the private game translation without the builder's own code-path captures.

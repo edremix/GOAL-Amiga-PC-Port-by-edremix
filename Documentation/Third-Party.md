@@ -4,7 +4,7 @@ Release 1.0.5 · Third Party
 
 ## IPF decoder
 
-IPF importing uses CAPSImg / the SPS Decoder Library. The Android library is built from the unmodified source snapshot `ed4cb0912fb1a2a0d5203111c6f6abd50d411b56` of [FrodeSolheim/capsimg](https://github.com/FrodeSolheim/capsimg). Windows uses the supplied x64 decoder binary. The source archive and complete licence are included with the release. The library licence restricts commercial redistribution/use; it is not a general commercial-use licence for this package.
+IPF importing uses CAPSImg / the SPS Decoder Library. The Android library is built from the unmodified source snapshot `ed4cb0912fb1a2a0d5203111c6f6abd50d411b56` of [FrodeSolheim/capsimg]; `tools/build_capsimg_android.py` checks this exact commit before compiling. Windows uses a supplied x64 decoder binary. No verified build record, binary hash mapping, or compiler recipe ties that Windows binary to this source pin, so its provenance remains unverified. The source archive and complete licence are included with the release. The library licence restricts commercial redistribution/use; it is not a general commercial-use licence for this package.
 
 ## Installer builder
 

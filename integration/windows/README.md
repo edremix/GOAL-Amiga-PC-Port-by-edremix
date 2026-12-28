@@ -1,8 +1,10 @@
 # Windows frontend integration
 
-This repository distributes binaries and documentation, not the generated original-game kernel. The support implementation and frontend patch are provided here for review and reuse in the existing development workspace.
+The repository now includes the project-owned Windows frontend, host models, importer, achievement integration and a build entry. The generated original-game kernel and all source captures remain local. See ../../Documentation/Build-from-source.md for the reproducible source-build instructions.
 
 Copy launcher_support.hpp beside video_main.cpp in the development startup directory, apply frontend.patch from the Goal-Recomp directory, and relink the existing frontend with comdlg32.lib added to its existing link libraries. The header reuses the established ipf_import.hpp, sha256.hpp and import_expected.hpp validation/import routines. No interpreter, ROM, generated game data or keys are added to this repository.
+
+For the newer Windows display frontend, also copy `display_config.hpp`, `modern_video.hpp`, `pause_menu.hpp` and `pause_menu_windows.hpp` beside `video_main.cpp`. The frontend reads launcher INI settings as UTF-8/UTF-16, watches the managed `Anzeige.ini` for live changes, and writes settings back in UTF-8. Wide modes retain the original presentation behavior. The built-in image styles are Clear, Vivid and CRT.
 
 For the 1.0.9 Windows achievements preview, also copy goal_achievements.hpp and achievement_session.hpp beside video_main.cpp. frontend.patch is the combined patch against the same pre-launcher frontend as before; do not apply it a second time to an already patched file. Build the official RecompAchievements SDK pinned at e4646fba61fe46442ccbc87c1690a74dd9b73de5 with `RL_ACH_RETROACHIEVEMENTS=OFF`, add sdk/include to the frontend include paths, and link rl_achievements.lib. Use a Release x64 static-runtime build (`CMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded`) with the existing /MT frontend. SDK source and all licence notices are included in the preview ZIP. Nothing downloads at first game start.
 
