@@ -7,7 +7,7 @@
 - Start Windows borderless fullscreen by default, with F11/Alt+Enter to toggle and `--windowed` as an override.
 - Fill the display for menu screens regardless of the aspect ratio selected for gameplay.
 
-## 1.0.9 — Cup and league achievements preview
+## 1.0.9 — Cup and league achievements (preview promoted unchanged to public release)
 
 - Add Cup Champion and League Champion events on Windows and Android using the original final winner, ranking and completed schedule.
 - Require a personally played deciding final / last league fixture; reject historical loaded results, simulated completion and multiple human entrants.
