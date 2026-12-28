@@ -1,26 +1,1 @@
-101 ICON "outputs/Goal-Recomp/artwork/Goal-App-Icon.ico"
-
-#include <winver.h>
-1 VERSIONINFO
- FILEVERSION 1,0,8,0
- PRODUCTVERSION 1,0,8,0
- FILEFLAGSMASK 0x3fL
- FILEOS 0x40004L
- FILETYPE 0x1L
-BEGIN
- BLOCK "StringFileInfo"
- BEGIN
-  BLOCK "040904B0"
-  BEGIN
-   VALUE "CompanyName", "edremix\0"
-   VALUE "FileDescription", "GOAL! Amiga PC-Port by edremix\0"
-   VALUE "FileVersion", "1.0.8.0\0"
-   VALUE "ProductName", "GOAL! Amiga PC-Port by edremix\0"
-   VALUE "ProductVersion", "1.0.8\0"
-  END
- END
- BLOCK "VarFileInfo"
- BEGIN
-  VALUE "Translation", 0x409, 1200
- END
-END
+Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çLLHPÓÓˆ›Ý]]ËÑÛØ[T™XÛÛ\Ø\ÛÜšËÑÛØ[P\RXÛÛ‹šXÛÈƒBƒBˆÚ[˜ÛYHÚ[™\‹šƒBŒH‘T”ÒSÓ’S‘“ÃBˆ’SU‘T”ÒSÓˆKKBˆ“ÑPÕ‘T”ÒSÓˆKKBˆ’SQ“QÔÓPTÒÈÙ“Bˆ’SSÔÈBˆ’SUTHSB‘QÒSƒBˆ“ÐÒÈ”Ýš[™Ñš[R[™›ÈƒBˆ‘QÒSƒBˆ“ÐÒÈŒLŒƒBˆ‘QÒSƒBˆSQHÛÛ\[žS˜[YH‹™Y™[Z^ƒBˆSQH‘š[Q\ØÜš\[Ûˆ‹‘ÓÐSH[ZYØHËTÜžHY™[Z^ƒBˆSQH‘š[U™\œÚ[Ûˆ‹ŒKŒŽKŒƒBˆSQH”›ÙXÝ˜[YH‹‘ÓÐSH[ZYØHËTÜžHY™[Z^ƒBˆSQH”›ÙXÝ™\œÚ[Ûˆ‹ŒKŒŽWƒBˆS‘BˆS‘Bˆ“ÐÒÈ•˜\‘š[R[™›ÈƒBˆ‘QÒSƒBˆSQH•˜[œÛ][Ûˆ‹KLŒBˆS‘B‘S‘B

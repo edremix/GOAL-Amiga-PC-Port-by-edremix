@@ -1,60 +1,16 @@
-# GOAL! Amiga PC-Port by edremix
-
-<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
-
-**How to play:** use RecompLauncher Easy Setup or extract the portable Windows ZIP and run the game. Supply both original Goal! v1.1 SPS 1817 IPFs; Android asks for them on first launch. [Launcher / portable setup](Documentation/RecompLauncher.md).
-
-Windows and Android port of Goal! v1.1 (1993) - the successor of the Kick Off Series. **This repository distributes only the Without-ROM editions. Original game disk data is not included.**
-
-<a href="https://www.buymeacoffee.com/edremix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J3J51IXR7B)
-
-## Download
-
-Windows and Android Recomp Achievements integration is available separately in the [1.0.8 preview](achievements/README.md). Its three-event list still needs a catalog ID and public approval; the stable downloads below do not include achievements.
-
-Download version **1.0.6** from [Releases](../../releases/latest):
-
-| Platform | File | Requirements |
-| --- | --- | --- |
-| Windows | `GOAL-v1.0.6-windows-x64.zip` | Windows 10/11, x64 |
-| Android | `GOAL-v1.0.6-android-arm64.apk` | Android 7.0+, ARM64 |
-
-## Your original game data
-
-Both unmodified **Goal! v1.1 (1993), SPS 1817** IPF disk images are required:
-
-- `Goal_Disk1of2.ipf`
-- `Goal_Disk2of2.ipf`
-
-RecompLauncher Easy Setup asks for each IPF separately; standalone portable Windows starts offer their own image pickers. Android asks during first-launch setup. The files are verified and imported locally. No Amiga Kickstart ROM is required. No disk images, decoded original game files or prepared game-memory snapshots are supplied as release assets.
-
-## Features
-
-- Original gameplay through statically recompiled game code; no Amiga emulator required.
-- Keyboard and compatible USB/Bluetooth gamepad support; configurable Android touch controls.
-- Original / HD presentation, optional larger scoreboard, fill-display and 4:3, 16:9, 21:9 and 32:9 modes. These scale the original image rather than extend the game camera.
-- European team/player data, updated referees and editable data packs.
-- Five save slots per edition, previous-save backups, and launcher-managed save backups and an optional managed data directory.
-- Windows and Android participant-name entry dialogs.
-
-## Setup guides
-
-- [Windows installation](Documentation/Windows-Without-ROM-Installation.md) and [setup](Documentation/Windows-Without-ROM-Setup.md)
-- [Android installation](Documentation/Android-Without-ROM-Installation.md) and [setup](Documentation/Android-Without-ROM-Setup.md)
-
-The portable Windows executable is not Authenticode signed. Android uses the existing local update signing certificate. Verify downloads with `SHA256SUMS.txt`. Full competition testing remains ongoing. Report bugs with your platform, version, reproduction steps and a diagnostic report; exclude your game images and private save files.
-
-This is a binary-distribution and documentation repository. It does not publish the full development workspace. Third-party decoder source and licence notices are included in the downloads. Original game rights and third-party components remain with their respective owners; no blanket open-source licence is claimed for the game.
-
-
-## HD improvements and screenshots
-
-[Detailed HD improvements](HD-Features.md) Â· [Screenshot gallery](Screenshots/README.md)
-
-The gallery includes 4:3, 16:9, 21:9 and 32:9 output plus an original-graphics comparison. Wide modes stretch the original camera view; they do not reveal additional pitch area.
-
-![GOAL! HD in 16:9](Screenshots/Match-HD-16x9.png)
-
-![GOAL! HD in 32:9](Screenshots/Action-HD-32x9.png)
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÓĞSH[ZYØHËTÜHY™[Z^BƒBH™YHšÎ‹ËÜ™XÛÛ\][˜Ú\‹˜ÛÛHXİ\™OÛİ\˜ÙHYYXOHŠ™Y™\œËXÛÛÜ‹\ØÚ[YNˆ\šÊHˆÜ˜ÜÙ]HšÎ‹ËÜ™XÛÛ\][˜Ú\‹˜ÛÛKØ\ÜÙ]ËÜ™\ÜËÛ][˜Ú\‹Ø˜YÙK[YÚœİ™È[YÈ[H‘Ù]]Ûˆ™XÛÛ\][˜Ú\ˆˆÜ˜ÏHšÎ‹ËÜ™XÛÛ\][˜Ú\‹˜ÛÛKØ\ÜÙ]ËÜ™\ÜËÛ][˜Ú\‹Ø˜YÙKY\šËœİ™ÈˆZYÚHÜXİ\™OØOƒBƒBŠŠ’İÈÈ^NŠŠˆ\ÙH™XÛÛ\][˜Ú\ˆX\ŞHÙ]\Üˆ^˜XİHÜX›HÚ[™İÜÈ’T[™[ˆHØ[YKˆİ\H›İÜšYÚ[˜[ÛØ[HŒKŒHÔÈNMÈTœÎÈ[™›ÚY\ÚÜÈ›Üˆ[HÛˆš\œİ][˜ÚˆÓ][˜Ú\ˆÈÜX›HÙ]\JØİ[Y[][Û‹Ô™XÛÛ\][˜Ú\‹›Y
+KƒBƒB•Ú[™İÜÈ[™[™›ÚYÜÙˆÛØ[HŒKŒH
+NNLÊHHHİXØÙ\ÜÛÜˆÙˆHÚXÚÈÙ™ˆÙ\šY\Ëˆ
+Š•\È™\ÜÚ]ÜH\İšX]\ÈÛ›HHÚ]İ]T“ÓHY][ÛœËˆÜšYÚ[˜[Ø[YH\ÚÈ]H\È›İ[˜ÛYYŠŠƒBƒBH™YHšÎ‹ËİİİË˜^[YXXÛÙ™™YK˜ÛÛKÙY™[Z^ˆ\™Ù]H—Ø›[šÈ[YÈÜ˜ÏHšÎ‹ËØÙ‹˜^[YXXÛÙ™™YK˜ÛÛKØ]ÛœËİŒ‹ÙY˜][^Y[İËœ™Èˆ[H^HYHHÛÙ™™YHˆİ[OHšZYÚˆŒZ[\Ü[İÚYˆŒMÜZ[\Ü[ÈˆØOƒBƒB–ÈVÚÛËYšWJÎ‹ËÚÛËYšK˜ÛÛKÚ[YËÙÚ]X˜]Û—ÜÛKœİ™ÊWJÎ‹ËÚÛËYšK˜ÛÛKÒŒÒLRVĞŠCBƒBˆÈÈİÛ›ØYBƒB•Ú[™İÜÈKŒŒL[™[™›ÚYKŒH[˜ÛYHHš]™KY]™[™XÛÛ\XÚY]™[Y[È[YÜ˜][Ûˆ[™Ø]™KÜ™\İ[YH[YÚXš[]HÚXÚÜËˆÙYHİHXÚY]™[Y[›İ\×JXÚY]™[Y[ËÔ‘PQQK›Y
+H›Üˆ]™[ÛÛ™][ÛœÈ[™™\šYšXØ][Ûˆ[Z]ËƒBƒB‘İÛ›ØYH]\İ™[X\ÙHœ›ÛHÔ™[X\Ù\×J‹‹Ë‹‹Ü™[X\Ù\ËÛ]\İ
+NƒBƒBŸ]›Ü›Hš[H™\]Z\™[Y[ÈBŸKKHKKHKKHBŸÚ[™İÜÈÓĞS]ŒKŒŒL]Ú[™İÜË^š\Ú[™İÜÈLÌLKBŸ[™›ÚYÓĞS]ŒKŒKX[™›ÚYX\›M˜\Ø[™›ÚYËŒ
+ËT“MBƒBˆÈÈ[İ\ˆÜšYÚ[˜[Ø[YH]CBƒB›İ[›[ÙYšYY
+Š‘ÛØ[HŒKŒH
+NNLÊKÔÈNMÊŠˆTˆ\ÚÈ[XYÙ\È\™H™\]Z\™YƒBƒB‹HÛØ[Ñ\ÚÌ[ÙŒ‹š\˜B‹HÛØ[Ñ\ÚÌ›ÙŒ‹š\˜BƒB”™XÛÛ\][˜Ú\ˆX\ŞHÙ]\\ÚÜÈ›ÜˆXXÚTˆÙ\\˜][NÈİ[™[Û™HÜX›HÚ[™İÜÈİ\ÈÙ™™\ˆZ\ˆİÛˆ[XYÙHXÚÙ\œËˆ[™›ÚY\ÚÜÈ\š[™Èš\œİ[][˜ÚÙ]\ˆHš[\È\™H™\šYšYY[™[\ÜYØØ[Kˆ›È[ZYØHÚXÚÜİ\“ÓH\È™\]Z\™Yˆ›È\ÚÈ[XYÙ\ËXÛÙYÜšYÚ[˜[Ø[YHš[\ÈÜˆ™\\™YØ[YK[Y[[ÜHÛ˜\ÚİÈ\™Hİ\YY\È™[X\ÙH\ÜÙ]ËƒBƒBˆÈÈ™X]\™\ÃBƒB‹HÜšYÚ[˜[Ø[Y\^H›İYÚİ]XØ[H™XÛÛ\[YØ[YHÛÙNÈ›È[ZYØH[][]Üˆ™\]Z\™YƒB‹HÙ^X›Ø\™[™ÛÛ\]X›HTĞ‹Ğ›Y]ÛİØ[Y\Yİ\ÜÈÛÛ™šYİ\˜X›H[™›ÚYİXÚÛÛ›ÛËƒB‹HÜšYÚ[˜[È™\Ù[][Û‹ÛX\‹Õš]šYĞÔ•İ[\ËÜ[Û˜[\™Ù\ˆØÛÜ™X›Ø\™š[Y\Ü^H[™ŒËMKŒNH[™ÌH[Ù\ËˆY[\Èš[H\Ü^NÈØ[Y\^H\Ù\ÈHÙ[XİY\ÜXİÚ]İ]^[™[™ÈHØ[YHØ[Y\˜KƒB‹HÚ[™İÜÈ›Ü™\›\ÜÈ[ØÜ™Y[ˆHY˜][ˆ™XÛÛ\][˜Ú\ˆ\Ü^HÙ][™ÜÈØ[ˆ™HÚ[™ÙYÚ[HHØ[YH\È[›š[™ËƒB‹H]\›ÜX[ˆX[KÜ^Y\ˆ]K\]Y™Y™\™Y\È[™Y]X›H]HXÚÜËƒB‹Hš]™HØ]™HÛİÈ\ˆY][Û‹™]š[İ\Ë\Ø]™H˜XÚİ\Ë[™][˜Ú\‹[X[˜YÙYØ]™H˜XÚİ\È[™[ˆÜ[Û˜[X[˜YÙY]H\™XİÜKƒB‹HÚ[™İÜÈ[™[™›ÚY\XÚ\[[˜[YH[HX[ÙÜËƒBƒBˆÈÈÙ]\İZY\ÃBƒB‹HÕÚ[™İÜÈ[œİ[][Û—JØİ[Y[][Û‹ÕÚ[™İÜËUÚ]İ]T“ÓKR[œİ[][Û‹›Y
+H[™ÜÙ]\JØİ[Y[][Û‹ÕÚ[™İÜËUÚ]İ]T“ÓKTÙ]\›Y
+CB‹HĞ[™›ÚY[œİ[][Û—JØİ[Y[][Û‹Ğ[™›ÚYUÚ]İ]T“ÓKR[œİ[][Û‹›Y
+H[™ÜÙ]\JØİ[Y[][Û‹Ğ[™›ÚYUÚ]İ]T“ÓKTÙ]\›Y
+CBƒB•HÜX›HÚ[™İÜÈ^Xİ]X›H\È›İ]][XÛÙHÚYÛ™Yˆ[™›ÚY\Ù\ÈH^\İ[™ÈØØ[\]HÚYÛš[™ÈÙ\YšXØ]Kˆ™\šYHİÛ›ØYÈÚ]ÒLM”ÕSTËˆ[ÛÛ\]][Ûˆ\İ[™È™[XZ[œÈÛ™ÛÚ[™Ëˆ™\ÜYÜÈÚ][İ\ˆ]›Ü›K™\œÚ[Û‹™\›ÙXİ[Ûˆİ\È[™HXYÛ›ÜİXÈ™\ÜÈ^ÛYH[İ\ˆØ[YH[XYÙ\È[™š]˜]HØ]™Hš[\ËƒBƒB•\È™\ÜÚ]ÜHX›\Ú\ÈH›Ú™Xİ[İÛ™YÜİœ›Û[™[\Ü\ˆ[™Z[ØÛÙKYÙ[™\˜][ÛˆÛÛ[™È™YYYÈ™\›ÙXÙHHÜÈ\›İ[™HØØ[HÙ[™\˜]YØ[YHÙ\›™[ˆHÜšYÚ[˜[Ø[YH[XYÙ\ËXÛÙYØ[YH]KSHØ\\™\ËÈX\È[™Ù[™\˜]YØ[YHÛÙH\™H›İX›\ÚYˆÙYHĞZ[œ›ÛHÛİ\˜ÙWJØİ[Y[][Û‹ĞZ[Yœ›ÛK\Ûİ\˜ÙK›Y
+H›ÜˆHÚ[™İÜÈKŒŒL[™[™›ÚYKŒHÛİ\˜ÙKXZ[›İ[™\šY\È[™[›™Y[œ]Ëˆ\™\\HXÛÙ\ˆÛİ\˜ÙH[™XÙ[˜ÙH›İXÙ\È\™H[˜ÛYYÚ]HİÛ›ØYËˆÜšYÚ[˜[Ø[YHšYÚÈ[™\™\\HÛÛ\Û™[È™[XZ[ˆÚ]Z\ˆ™\ÜXİ]™HİÛ™\œÎÈ›È›[šÙ]Ü[‹\Ûİ\˜ÙHXÙ[˜ÙH\ÈÛZ[YY›ÜˆHØ[YKƒBƒBƒBˆÈÈ[\›İ™[Y[È[™ØÜ™Y[œÚİÃBƒB–Ñ]Z[Y[\›İ™[Y[×JQ™X]\™\Ë›Y
+H0­ÈÔØÜ™Y[œÚİØ[\WJØÜ™Y[œÚİËÔ‘PQQK›Y
+CBƒB•HØ[\H[˜ÛY\ÈŒËMKŒNH[™ÌHİ]]\È[ˆÜšYÚ[˜[YÜ˜\XÜÈÛÛ\\š\ÛÛ‹ˆÚYH[Ù\Èİ™]ÚHÜšYÚ[˜[Ø[Y\˜HšY]ÎÈ^HÈ›İ™]™X[Y][Û˜[]Ú\™XKƒBƒBˆVÑÓĞSH[ˆMWJØÜ™Y[œÚİËÓX]ÚRLMKœ™ÊCBƒBˆVÑÓĞSH[ˆÌWJØÜ™Y[œÚİËĞXİ[Û‹RLÌKœ™ÊCB

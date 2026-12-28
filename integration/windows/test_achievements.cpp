@@ -1,45 +1,127 @@
-#include "goal_achievements.hpp"
-#include <array>
-#include <string>
-#include <stdexcept>
-#include <iostream>
-struct Cpu{uint32_t pc=0;std::array<uint32_t,8>a{};};
-struct Sink{std::vector<std::string> events;unsigned loads=0;void frame(){}void loaded(){++loads;}void event(const char* x){events.push_back(x);}};
-struct Fixture{
- std::vector<uint8_t> m=std::vector<uint8_t>(0x1000000);Cpu c;Sink sink;GoalAchievements::Observer<Sink> a{sink};
- void w(unsigned p,unsigned n){m[p]=uint8_t(n>>8);m[p+1]=uint8_t(n);}void l(unsigned p,unsigned n){w(p,n>>16);w(p+2,n);}
- void at(unsigned pc){c.pc=pc;a.before(c,m);}
- Fixture(bool away=false,bool computer=false,bool two=false,unsigned flags=0,bool manual=true){
-  c.a[5]=0x2ccd8;l(0x2906e,0x50000);l(0x29072,0x50100);l(0x5002c,!computer&&(!away||two)?0x60000:0);l(0x5012c,!computer&&(away||two)?0x60100:0);
-  w(0x2ca50,0xffff);w(0x29ff2,flags);
-  const unsigned pcs[]={0x16b9a,0x1a976,0x16f7a};const char* sigs[]={"\x52\x6d\xfd\x78","\x2b\x48\xff\x4c","\x3b\x7c\xff\xf6"};for(unsigned i=0;i<3;i++)std::memcpy(m.data()+pcs[i],sigs[i],4);
-  at(0x16b9a);w(0x2ca50,0);a.frame(m);a.input(manual);
- }
- void goal(unsigned team,unsigned score){w(team?0x2ca8a:0x2ca88,score);c.a[0]=team?0x50100:0x50000;at(0x1a976);}
- void second(){w(0x2ca50,1);a.frame(m);}
- void finish(){second();w(0x2ca56,1);at(0x16f7a);}
-};
-static unsigned checks=0;
-static void check(bool b,const char* why){++checks;if(!b)throw std::runtime_error(why);}
-int main(){try{
- {Fixture f;f.goal(0,1);f.finish();check(f.sink.events==std::vector<std::string>{"score_first_goal","win_first_match","win_clean_sheet"},"home win/clean sheet");f.at(0x16f7a);check(f.sink.events.size()==3,"duplicate finish");}
- {Fixture f(true);f.goal(1,1);f.finish();check(f.sink.events.size()==3,"away win/clean sheet");}
- {Fixture f;f.goal(1,1);f.finish();check(f.sink.events.empty(),"conceded goal/loss");}
- {Fixture f;f.goal(0,1);f.goal(1,1);f.finish();check(f.sink.events.size()==1,"draw");}
- {Fixture f;f.goal(1,1);f.goal(0,1);f.goal(0,2);f.finish();check(f.sink.events==std::vector<std::string>{"score_first_goal","win_first_match"},"win with conceded goal");}
- {Fixture f;f.goal(0,1);f.w(0x2ca56,1);f.at(0x16f7a);check(f.sink.events.size()==1,"halftime cannot win");}
- {Fixture f;f.goal(0,1);f.at(0x16f86);f.finish();check(f.sink.events.size()==1,"surrender cannot win");}
- {Fixture f;f.a.loaded();f.goal(0,1);f.finish();check(f.sink.loads==1&&f.sink.events.empty(),"save load cannot unlock");}
- {Fixture f;f.at(0x16ad2);f.goal(0,1);f.finish();check(f.sink.events.empty(),"old match cannot leak");}
- {Fixture f(false,true);f.goal(0,1);f.finish();check(f.sink.events.empty(),"CPU versus CPU");}
- {Fixture f(false,false,false,0,false);f.goal(0,1);f.finish();check(f.sink.events.empty(),"no manual participation");}
- {Fixture f(false,false,true);f.goal(0,1);f.finish();check(f.sink.events.empty(),"two human teams");}
- for(unsigned flags:{0x8000,0x4000,0x10}){Fixture f(false,false,false,flags);f.goal(0,1);f.finish();check(f.sink.events.empty(),"non-regular mode");}
- {Fixture f;f.goal(0,2);f.finish();check(f.sink.events.empty(),"score jump cannot unlock");}
- {Fixture f;f.l(0x5002c,0);f.goal(0,1);f.finish();check(f.sink.events.empty(),"controller assignment changed");}
- {Fixture f;f.c.a[5]=0;f.goal(0,1);f.finish();check(f.sink.events.empty(),"wrong game base");}
- {Fixture f;f.m[0x1a976]=0;f.goal(0,1);f.finish();check(f.sink.events.empty(),"wrong code signature");}
- {Fixture f;f.w(0x2ca88,5);f.finish();check(f.sink.events.empty(),"unobserved score cannot win");}
- {Fixture f;f.goal(0,1);f.second();f.w(0x2ca56,0);f.at(0x16f7a);check(f.sink.events.size()==1,"non-clock ending");}
- std::cout<<"PASS "<<checks<<" observer checks\n";
-}catch(const std::exception& e){std::cerr<<"FAIL "<<e.what();return 1;}}
+Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÚ[˜ÛYH™ÛØ[ØXÚY]™[Y[ËšƒBˆÚ[˜ÛYH\œ˜^OƒBˆÚ[˜ÛYHÝš[™ÏƒBˆÚ[˜ÛYHÝ^Ù\ƒBˆÚ[˜ÛYH[ÜÝ™X[OƒBœÝXÝÜ^ÝZ[Ì—ÝÏLÜÝŽ˜\œ˜^OZ[Ì—Ý˜^ßKßNßNÃBœÝXÝÚ[šÞÜÝŽ™XÝÜÝŽœÝš[™Ïˆ]™[ÎÝ[œÚYÛ™YØYÏLÝ›ÚYœ˜[YJ
+^ß]›ÚYØYY
+
+^ÊÊÛØYÎß]›ÚY]™[
+ÛÛœÝÚ\Šˆ
+^Ù]™[Ëœ\ÚØ˜XÚÊ
+Nß_NÃBœÝXÝš^\™^ÃBˆÝŽ™XÝÜZ[ÝˆO\ÝŽ™XÝÜZ[ÝŠL
+NÐÜHÎÔÚ[šÈÚ[šÎÑÛØ[XÚY]™[Y[ÎŽ“ØœÙ\™\Ú[šÏˆ^ÜÚ[šßNÃBˆ›ÚYÊ[œÚYÛ™Y[œÚYÛ™YŠ^ÛVÜO]Z[Ý
+Ž
+NÛVÜ
+ÌWO]Z[Ý
+ŠNß]›ÚY
+[œÚYÛ™Y[œÚYÛ™YŠ^ÝÊŒMŠNÝÊ
+Ì‹ŠNßCBˆ›ÚY]
+[œÚYÛ™YÊ^ØËœÏ\ÎØK˜™Y›Ü™JËJNßCBˆš^\™J›ÛÛ]Ø^OY˜[ÙK›ÛÛÛÛ\]\Y˜[ÙK›ÛÛÛÏY˜[ÙK[œÚYÛ™Y›YÜÏL›ÛÛX[X[]YJ^ÃBˆË˜VÍWOL˜ØÙÛ
+ŽL™KL
+NÛ
+ŽLÌ‹LL
+NÛ
+L˜ËXÛÛ\]\‰‰ŠX]Ø^_ÛÊOÌŒŒ
+NÛ
+LL˜ËXÛÛ\]\‰‰Š]Ø^_ÛÊOÌŒLŒ
+NÃBˆÊ˜ØML™™™ŠNÝÊŽY™Œ‹›YÜÊNÃBˆÛÛœÝ[œÚYÛ™YÜÖ×O^ÌM˜ŽXKXNMÍ‹M™Ø_NØÛÛœÝÚ\ŠˆÚYÜÖ×O^È—L—™™Î‹—˜—™—È‹—Ø—Ø×™—ˆŸNÙ›ÜŠ[œÚYÛ™YOLÚOÎÚJÊÊ\ÝŽ›Y[XÜJK™]J
+JÜÜÖÚWKÚYÜÖÚWK
+NÃBˆ]
+M˜ŽXJNÝÊ˜ØML
+NØK™œ˜[YJJNØKš[œ]
+X[X[
+NÃBˆCBˆ›ÚYÛØ[
+[œÚYÛ™YX[K[œÚYÛ™YØÛÜ™J^ÝÊX[OÌ˜ØNNŒ˜ØNØÛÜ™JNØË˜VÌO]X[OÌLLŒLØ]
+XNMÍŠNßCBˆ›ÚYÙXÛÛ™
+
+^ÝÊ˜ØMLJNØK™œ˜[YJJNßCBˆ›ÚYš[š\Ú
+
+^ÜÙXÛÛ™
+
+NÝÊ˜ØMM‹JNØ]
+M™ØJNßCBŸNÃBœÝ]XÈ[œÚYÛ™YÚXÚÜÏLÃBœÝ]XÈ›ÚYÚXÚÊ›ÛÛ‹ÛÛœÝÚ\ŠˆÚJ^ÊÊØÚXÚÜÎÚYŠXŠ]›ÝÈÝŽœ[[YWÙ\œ›ÜŠÚJNßCBš[XZ[Š
+^Ýž^ÃBˆÑš^\™HŽÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[ÏO\ÝŽ™XÝÜÝŽœÝš[™ÏžÈœØÛÜ™WÙš\œÝÙÛØ[‹Ú[—Ùš\œÝÛX]Ú‹Ú[—ØÛX[—ÜÚY]ŸKšÛYHÚ[‹ØÛX[ˆÚY]ŠNÙ‹˜]
+M™ØJNØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLË™\XØ]Hš[š\ÚŠNßCBˆÑš^\™HŠYJNÙ‹™ÛØ[
+KJNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLË˜]Ø^HÚ[‹ØÛX[ˆÚY]ŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+KJNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K˜ÛÛ˜ÙYYÛØ[ÛÜÜÈŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+JNÙ‹™ÛØ[
+KJNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLK™˜]ÈŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+KJNÙ‹™ÛØ[
+JNÙ‹™ÛØ[
+ŠNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[ÏO\ÝŽ™XÝÜÝŽœÝš[™ÏžÈœØÛÜ™WÙš\œÝÙÛØ[‹Ú[—Ùš\œÝÛX]ÚŸKÚ[ˆÚ]ÛÛ˜ÙYYÛØ[ŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+JNÙ‹Ê˜ØMM‹JNÙ‹˜]
+M™ØJNØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLKš[[YHØ[››ÝÚ[ˆŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+JNÙ‹˜]
+M™ŽŠNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLKœÝ\œ™[™\ˆØ[››ÝÚ[ˆŠNßCBˆÑš^\™HŽÙ‹˜K›ØYY
+
+NÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË›ØYÏOLI‰™‹œÚ[šË™]™[Ë™[\J
+KœØ]™HØYØ[››Ý[›ØÚÈŠNßCBˆÑš^\™HŽÙ‹˜]
+M˜YŠNÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K›ÛX]ÚØ[››ÝXZÈŠNßCBˆÑš^\™HŠ˜[ÙKYJNÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+KÔH™\œÝ\ÈÔHŠNßCBˆÑš^\™HŠ˜[ÙK˜[ÙK˜[ÙK˜[ÙJNÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K››ÈX[X[\XÚ\][ÛˆŠNßCBˆÑš^\™HŠ˜[ÙK˜[ÙKYJNÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+KÛÈ[X[ˆX[\ÈŠNßCBˆ›ÜŠ[œÚYÛ™Y›YÜÎžÌLJ^Ñš^\™HŠ˜[ÙK˜[ÙK˜[ÙK›YÜÊNÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K››Û‹\™YÝ[\ˆ[ÙHŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+ŠNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+KœØÛÜ™H[\Ø[››Ý[›ØÚÈŠNßCBˆÑš^\™HŽÙ‹›
+L˜Ë
+NÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K˜ÛÛ›Û\ˆ\ÜÚYÛ›Y[Ú[™ÙYŠNßCBˆÑš^\™HŽÙ‹˜Ë˜VÍWOLÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+KÜ›Û™ÈØ[YH˜\ÙHŠNßCBˆÑš^\™HŽÙ‹›VÌXNMÍ—OLÙ‹™ÛØ[
+JNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+KÜ›Û™ÈÛÙHÚYÛ˜]\™HŠNßCBˆÑš^\™HŽÙ‹Ê˜ØNJNÙ‹™š[š\Ú
+
+NØÚXÚÊ‹œÚ[šË™]™[Ë™[\J
+K[›ØœÙ\™YØÛÜ™HØ[››ÝÚ[ˆŠNßCBˆÑš^\™HŽÙ‹™ÛØ[
+JNÙ‹œÙXÛÛ™
+
+NÙ‹Ê˜ØMM‹
+NÙ‹˜]
+M™ØJNØÚXÚÊ‹œÚ[šË™]™[ËœÚ^™J
+OOLK››Û‹XÛØÚÈ[™[™ÈŠNßCBˆÝŽ˜ÛÝ]”TÔÈÚXÚÜÏˆØœÙ\™\ˆÚXÚÜ×ˆŽÃBŸXØ]Ú
+ÛÛœÝÝŽ™^Ù\[Û‰ˆJ^ÜÝŽ˜Ù\œ‘RSKÚ]
+
+NÜ™]\›ˆNß_CB

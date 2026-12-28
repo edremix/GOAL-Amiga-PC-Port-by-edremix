@@ -1,113 +1,110 @@
-"""Manual, dependency-free APK build; tool paths can be supplied explicitly."""
-from pathlib import Path
-import argparse, subprocess, zipfile, shutil, json, hashlib, os
-import xml.etree.ElementTree as ET
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ“X[X[\[™[˜ŞKYœ™YHTÈZ[ÈÛÛ]ÈØ[ˆ™Hİ\YY^XÚ]KˆˆˆƒB™œ›ÛH]Xˆ[\Ü]Bš[\Ü\™Ü\œÙKİXœ›ØÙ\ÜËš\š[KÚ][œÛÛ‹\ÚX‹ÜÃBš[\Ü[™]™YK‘[[Y[™YH\ÈUBƒBš\™OT]
+×Ùš[W×ÊKœ™\ÛÛ™J
+Kœ\™[Bœ›ÛİZ\™Kœ\™[ÖÌWCBœ\œÙ\X\™Ü\œÙK\™İ[Y[\œÙ\Š
+CBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKZ™ÉË\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXZ[]ÛÛÉË\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËK\]›Ü›IË\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËK[™ÉË\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKZÙ\›™[\Ûİ\˜ÙIË\OT]™\]Z\™YUYK[IÜš]˜]H[˜ÜÙ[™\˜]Yœ›ÛHH\Ù\‹[İÛ™Y\ØÈ[XYÙ\ÉÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXXšIËÚÚXÙ\ÏVÉØ\›M]I×KY˜][IØ\›M]IÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËK]ÛÜšËY\‰Ë\OT]™\]Z\™YUYK[IÜš]˜]HØÜ˜]Ú\™XİÜHİ]ÚYHH™\ÜÚ]ÜIÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXØ\Ú[YÉË\OT]™\]Z\™YUYK[IÛØØ[HZ[T“MX˜Ø\Ú[XYÙKœÛÉÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXØ\Ú[YË\Ûİ\˜ÙKX\˜Ú]™IË\OT]™\]Z\™YUYK[IØ\˜Ú]™HÙˆH^Xİ[›™YĞTÒ[YÈÚXÚÛİ]	ÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXØ\Ú[YË[XÙ[œÙIË\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËK[[Ù\›‹Y]KY\‰Ë\OT]™\]Z\™YUYK[IÜš]˜]KÛØØ[Ù[™\˜]Y[Ù\›ˆY][Ûˆš[\ÉÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËK[İ]]	Ë\OT]™\]Z\™YUYJCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKYØİ[Y[][Û‹Y\‰Ë\OT]Y˜][\›ÛİÉÑØİ[Y[][Û‰ÊCBœ\œÙ\‹˜YØ\™İ[Y[
+	ËKXXÚY]™[Y[Ë\ÙÉË\OT]™\]Z\™YUYJCB˜\™ÜÏ\\œÙ\‹œ\œÙWØ\™ÜÊ
+CB˜Z[X\™ÜËÛÜš×Ù\‹œ™\ÛÛ™J
+CB˜\ÜÙ]Ü›ÛİJZ[ÉØ\ÜÙ]ÉÊKœ™\ÛÛ™J
+NØ\ÜÙ\\ÜÙ]Ü›Ûİš\×Ü™[]]™WİÊZ[
+CBšYˆ\ÜÙ]Ü›Ûİ™^\İÊ
+NœÚ][œ›]™YJ\ÜÙ]Ü›Ûİ
+CB™›ÜˆİXˆ[ˆÉÛØš™XİÉÈ	ØÛ\ÜÙ\ÉË	Ù^	Ë	Ø\ÜÙ]ËÛÜšYÚ[˜[Ù\ÚÌIË	Ø\ÜÙ]ËÛÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\É×NƒBˆ
+Z[ÜİXŠK›ZÙ\Š\™[ÏUYK^\İÛÚÏUYJCB™Yˆ[ŠÛÛ[X[™
+NƒBˆš[
+	Ô•S‰ËİŠÛÛ[X[™ÌJK	È	Ëš›Ú[ŠX\
+İ‹ÛÛ[X[™ÌNJJK›\ÚUYJCBˆİXœ›ØÙ\ÜËœ[ŠÜİŠÊH›ÜˆÈ[ˆÛÛ[X[™KÚXÚÏUYJCBÛÛÚZ[X\™ÜË›™ËÉİÛÛÚZ[œËÛ›KÜ™XZ[İÚ[™İÜË^—Í	ÃB˜ÛÛ\[\]ÛÛÚZ[‹ÉØš[‹ØÛ[™ÊÊË™^IÃB˜ÛÜ™O\›ÛİÉÚ[YÜ˜][Û‹ÜÚ\™Y	ÃBœÙÏX\™ÜË˜XÚY]™[Y[×ÜÙËÉÜÙÉÃBšYˆ›İ
+ÙËÉÚ[˜ÛYKÜ›ØXÚY]™[Y[Ëš	ÊKš\×Ùš[J
+Nœ\œÙ\‹™\œ›ÜŠ	Ô›İšYHH[›™Y™XÛÛ\XÚY]™[Y[ÈÛİ\˜ÙHÚXÚÛİ]Ú]KXXÚY]™[Y[Ë\ÙÉÊCBœ™]š\Ú[Û\İXœ›ØÙ\ÜËœ[ŠÉÙÚ]	Ë	ËPÉËİŠ\™ÜË˜XÚY]™[Y[×ÜÙÊK	Ü™]‹\\œÙIË	ÒPQ	×KÚXÚÏUYKØ\\™WÛİ]]UYK^UYJKœİİ]œİš\
 
-here=Path(__file__).resolve().parent
-root=here.parents[2]
-parser=argparse.ArgumentParser()
-parser.add_argument('--jdk',type=Path,default=root/'work/tools/jdk/jdk-17.0.21+9')
-parser.add_argument('--build-tools',type=Path,default=root/'work/tools/android-sdk/build-tools/35.0.0')
-parser.add_argument('--platform',type=Path,default=root/'work/recomp/tools/android-35')
-parser.add_argument('--ndk',type=Path,default=root/'work/recomp/tools/android-ndk-r30')
-parser.add_argument('--abi',choices=['arm64-v8a','x86_64'],default='arm64-v8a')
-parser.add_argument('--without-rom',action='store_true')
-parser.add_argument('--output',type=Path)
-parser.add_argument('--documentation-dir',type=Path,default=root/'outputs/Goal-1.0/Documentation')
-parser.add_argument('--achievements-sdk',type=Path,default=root/'work/recomp-achievements/sdk-repo')
-args=parser.parse_args()
-build=root/'work/recomp/android-build'/args.abi
-asset_root=(build/'assets').resolve();assert asset_root.is_relative_to((root/'work/recomp/android-build').resolve())
-if asset_root.exists():shutil.rmtree(asset_root)
-for sub in ['objects' ,'classes','dex','assets/original/disk1','assets/original/sector-images']:
-    (build/sub).mkdir(parents=True,exist_ok=True)
-def run(command):
-    print('RUN',str(command[0]),' '.join(map(str,command[1:4])),flush=True)
-    subprocess.run([str(c) for c in command],check=True)
-toolchain=args.ndk/'toolchains/llvm/prebuilt/windows-x86_64'
-compiler=toolchain/'bin/clang++.exe'
-core=here.parent/'startup'
-sdk=args.achievements_sdk/'sdk'
-if not (sdk/'include/rl_achievements.h').is_file():parser.error('Provide the pinned RecompAchievements source checkout with --achievements-sdk')
-target={'arm64-v8a':'aarch64-linux-android24','x86_64':'x86_64-linux-android24'}[args.abi]
-common=[compiler,'--target='+target,'--sysroot='+str(toolchain/'sysroot'),'-std=c++17','-O2','-fPIC','-fvisibility=hidden','-fexceptions','-frtti','-I'+str(core),'-I'+str(here/'native')]
-objects=[]
-headers=[core/name for name in ['runtime.hpp','video.hpp','audio.hpp']]
-for source in [core/'full.cpp',core/'video.cpp',core/'audio.cpp',here/'native/jni_bridge.cpp']:
-    obj=build/'objects'/(source.stem+'.o')
-    stamp=obj.with_suffix('.sha256')
-    dependencies=headers+([core/'native_state.hpp',core/'save_game.hpp',core/'data_overrides.hpp',core/'data_schema.hpp',core/'localization_fix.hpp',core/'ipf_import.hpp',core/'sha256.hpp',core/'import_expected.hpp',core/'modern_video.hpp',core/'diagnostic.hpp',core/'goal_achievements.hpp',core/'achievement_session.hpp',sdk/'include/rl_achievements.h',here/'native/game_session.hpp',here/'native/human_name_input.hpp'] if source.name=='jni_bridge.cpp' else [])
-    source_flags=common+(['-I'+str(sdk/'include')]if source.name=='jni_bridge.cpp'else [])
-    digest=hashlib.sha256(b''.join(p.read_bytes() for p in [source]+dependencies)+json.dumps([str(c) for c in source_flags]).encode()).hexdigest()
-    if not obj.exists() or not stamp.exists() or stamp.read_text()!=digest:
-        run(source_flags+['-c',source,'-o',obj]);stamp.write_text(digest)
-    objects.append(obj)
-rc=sdk/'third_party/rcheevos'
-cflags=[toolchain/'bin/clang.exe','--target='+target,'--sysroot='+str(toolchain/'sysroot'),'-O2','-fPIC','-fvisibility=hidden','-DRC_DISABLE_LUA','-I'+str(sdk/'include'),'-I'+str(rc/'include'),'-I'+str(rc/'src'),'-I'+str(sdk/'third_party/cjson')]
-sdk_headers=b''.join(p.read_bytes()for p in sorted(sdk.rglob('*.h')))
-for source in [sdk/'src/rl_achievements.c',sdk/'src/rl_ra.c',sdk/'src/rl_ra_http.c',sdk/'third_party/cjson/cJSON.c']+sorted((rc/'src/runtime').glob('*.c'))+sorted((rc/'src/util').glob('*.c')):
-    obj=build/'objects'/('ach_'+source.stem+'.o');stamp=obj.with_suffix('.sha256')
-    digest=hashlib.sha256(source.read_bytes()+sdk_headers+json.dumps([str(c)for c in cflags]).encode()).hexdigest()
-    if not obj.exists()or not stamp.exists()or stamp.read_text()!=digest:
-        run(cflags+['-c',source,'-o',obj]);stamp.write_text(digest)
-    objects.append(obj)
-library=build/'libgoal.so'
-run(common+['-shared','-static-libstdc++']+objects+['-o',library,'-Wl,--no-undefined','-Wl,-z,max-page-size=16384','-Wl,-z,common-page-size=16384','-landroid','-llog','-ldl','-lm'])
-run([toolchain/'bin/llvm-strip.exe','--strip-unneeded',library])
-java=args.jdk/'bin/java.exe'
-android_jar=args.platform/'android.jar'
-run([args.jdk/'bin/javac.exe','-encoding','UTF-8','--release','8','-classpath',android_jar,'-d',build/'classes']+list((here/'src').rglob('*.java')))
-run([java,'-cp',args.build_tools/'lib/d8.jar','com.android.tools.r8.D8','--lib',android_jar,'--min-api','24','--output',build/'dex']+list((build/'classes').rglob('*.class')))
-if not args.without_rom:
-    for name in ['disk1/master.dex','sector-images/disk1.adf','sector-images/disk2.partial.bin','sector-images/disk1.valid','sector-images/disk2.valid']:
-        shutil.copy2(here.parent/'original'/name,build/'assets/original'/name)
-    (build/'assets/start').mkdir(exist_ok=True)
-    shutil.copy2(here.parent/'start/Anstoss.goal',build/'assets/start/Anstoss.goal')
-(build/'assets/modern').mkdir(exist_ok=True)
-for name in (['master.dex','disk1.adf','Anstoss.goal'] if not args.without_rom else [])+['Datenpaket.csv','edition.patch']:
-    shutil.copy2(here.parent/'modern'/name,build/'assets/modern'/name)
-(build/'assets/third-party').mkdir(exist_ok=True)
-shutil.copy2(root/'work/recomp/downloads/capsimg-source.zip',build/'assets/third-party/capsimg-source.zip')
-license_file=next((root/'work/recomp/tools/capsimg-source').glob('*/LICENCE.txt'))
-shutil.copy2(license_file,build/'assets/third-party/CAPSImg-LICENCE.txt')
-for source,name in [(args.achievements_sdk/'LICENSE','RecompAchievements-LICENSE.txt'),(rc/'LICENSE','rcheevos-LICENSE.txt'),(sdk/'third_party/cjson/LICENSE','cJSON-LICENSE.txt')]:shutil.copy2(source,build/'assets/third-party'/name)
-with zipfile.ZipFile(build/'assets/third-party/RecompAchievements-source.zip','w',zipfile.ZIP_DEFLATED)as z:
-    for source in args.achievements_sdk.rglob('*'):
-        if source.is_file()and '.git'not in source.relative_to(args.achievements_sdk).parts:z.write(source,source.relative_to(args.achievements_sdk))
-(build/'assets/documentation').mkdir(exist_ok=True)
-for doc in args.documentation_dir.iterdir():
-    if doc.suffix in ['.md','.html','.txt']:shutil.copy2(doc,build/'assets/documentation'/doc.name)
-achievement_list=args.documentation_dir.parent/'achievements/goal-events.draft.json'
-if achievement_list.is_file():
-    (build/'assets/achievements').mkdir(exist_ok=True);shutil.copy2(achievement_list,build/'assets/achievements/goal-events.draft.json')
-resources=build/'icon-resources.zip'
-run([args.build_tools/'aapt2.exe','compile','--dir',here/'res','-o',resources])
-unsigned=build/'unsigned.apk'
-run([args.build_tools/'aapt2.exe','link','-I',android_jar,'--manifest',here/'AndroidManifest.xml','-A',build/'assets',resources,'-o',unsigned])
-normalized=build/'normalized.apk'
-with zipfile.ZipFile(unsigned) as original, zipfile.ZipFile(normalized,'w') as z:
-    for entry in original.infolist():
-        z.writestr(entry.filename,original.read(entry.filename),compress_type=entry.compress_type)
-    z.write(build/'dex/classes.dex','classes.dex',compress_type=zipfile.ZIP_DEFLATED)
-    z.write(library,'lib/'+args.abi+'/libgoal.so',compress_type=zipfile.ZIP_STORED)
-    assert args.abi=='arm64-v8a','Release IPF decoder is built for ARM64'
-    z.write(root/'work/recomp/release10/caps-arm64/libcapsimage.so','lib/'+args.abi+'/libcapsimage.so',compress_type=zipfile.ZIP_STORED)
-aligned=build/'aligned.apk'
-run([args.build_tools/'zipalign.exe','-P','16','-f','4',normalized,aligned])
-# Signing identity belongs to the builder and is never shipped with the sources.
-key=Path(os.environ['GOAL_KEYSTORE'])
-key_alias=os.environ.get('GOAL_KEYSTORE_ALIAS','release')
-if not key.is_file():raise RuntimeError('GOAL_KEYSTORE must name your existing signing key')
-for name in ['GOAL_KEYSTORE_PASSWORD','GOAL_KEY_PASSWORD']:
-    if not os.environ.get(name):raise RuntimeError('Set '+name+' for signing')
-apk=root/'outputs'/('Goal-Original-Android.apk' if args.abi=='arm64-v8a' else 'Goal-Original-Android-x86_64.apk')
-if args.output:apk=args.output
-apk.parent.mkdir(parents=True,exist_ok=True)
-run([java,'-jar',args.build_tools/'lib/apksigner.jar','sign','--ks',key,'--ks-key-alias',key_alias,'--ks-pass','env:GOAL_KEYSTORE_PASSWORD','--key-pass','env:GOAL_KEY_PASSWORD','--out',apk,aligned])
-run([java,'-jar',args.build_tools/'lib/apksigner.jar','verify','--verbose',apk])
-run([args.build_tools/'zipalign.exe','-c','-P','16','4',apk])
-with zipfile.ZipFile(apk) as z:assert z.testzip() is None
-report={'apk':apk.name,'sha256':hashlib.sha256(apk.read_bytes()).hexdigest(),'bytes':apk.stat().st_size,'abi':args.abi,'minimum_android_api':24,'target_android_api':35,'native_page_alignment':16384,'signing':'local development certificate','device_tested':False,'version':ET.parse(here/'AndroidManifest.xml').getroot().get('{http://schemas.android.com/apk/res/android}versionName'),'bundled_game_data':not args.without_rom}
-(build/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
-shutil.copy2(build/'build-report.json',here/('build-report-'+args.abi+'.json'))
-print(json.dumps(report,indent=2))
+CBšYˆ™]š\Ú[ÛˆOIÙM™˜˜MŒY™M˜ØØ˜ÎØÌMLMÍXÌÙMIÎœ\œÙ\‹™\œ›ÜŠ	Ô™XÛÛ\XÚY]™[Y[ÈÚXÚÛİ]]\İ™HM™˜˜MŒY™M˜ØØ˜ÎØÌMLMÍXÌÙMIÊCBšYˆ›İ\™ÜËšÙ\›™[ÜÛİ\˜ÙKš\×Ùš[J
+[Üˆ›İ\™ÜË˜Ø\Ú[YËš\×Ùš[J
+[Üˆ›İ\™ÜË˜Ø\Ú[Y×ÜÛİ\˜ÙWØ\˜Ú]™Kš\×Ùš[J
+[Üˆ›İ\™ÜË˜Ø\Ú[Y×ÛXÙ[œÙKš\×Ùš[J
+[Üˆ›İ\™ÜË›[Ù\›—Ù]WÙ\‹š\×Ù\Š
+Nœ\œÙ\‹™\œ›ÜŠ	Ôš]˜]HÙ\›™[ØØ[XÛÙ\‹ÜÛİ\˜ÙKÛXÙ[œÙH[™[Ù\›ˆY][Ûˆ[œ]È]\İ^\İ	ÊCB\™Ù]^ÉØ\›M]IÎ‰ØX\˜Ú[[^X[™›ÚY	Ë	Ş—Í	Î‰Ş—Í[[^X[™›ÚY	ßVØ\™ÜË˜XšWCB˜ÛÛ[[ÛVØÛÛ\[\‹	ËK]\™Ù]IÊİ\™Ù]	ËK\Ş\Ü›ÛİIÊÜİŠÛÛÚZ[‹ÉÜŞ\Ü›Ûİ	ÊK	Ë\İXÊÊÌMÉË	ËSÌ‰Ë	ËY”PÉË	ËYš\ÚXš[]OZY[‰Ë	ËY™^Ù\[ÛœÉË	ËYœIË	ËRIÊÜİŠÛÜ™JK	ËRIÊÜİŠ\™KÉÛ˜]]™IÊK	ËRIÊÜİŠ›ÛİÉÚ[YÜ˜][Û‹İÚ[™İÜÉÊWCB›Øš™XİÏV×CBšXY\œÏVØÛÜ™KÛ˜[YH›Üˆ˜[YH[ˆÉÜ[[YKš	Ë	İšY[Ëš	Ë	Ø]Y[Ëš	×WCBœÛİ\˜ÙWÚ›ØœÏVÊ	ÚÙ\›™[	Ë\™ÜËšÙ\›™[ÜÛİ\˜ÙJK
+	İšY[ÉËÛÜ™KÉİšY[Ë˜Ü	ÊK
+	Ø]Y[ÉËÛÜ™KÉØ]Y[Ë˜Ü	ÊK
+	Ú›šWØœšYÙIË\™KÉÛ˜]]™KÚ›šWØœšYÙK˜Ü	ÊWCB™›ÜˆØš™XİÛ˜[YKÛİ\˜ÙH[ˆÛİ\˜ÙWÚ›ØœÎƒBˆØšXZ[ÉÛØš™XİÉËÊØš™XİÛ˜[YJÉË›ÉÊCBˆİ[\[Øš‹Ú]ÜİY™š^
+	ËœÚLM‰ÊCBˆ\[™[˜ÚY\ÏZXY\œÊÊÜ›ÛİÉÚ[YÜ˜][Û‹İÚ[™İÜÉËÛ˜[YH›Üˆ˜[YH[ˆÉÛ˜]]™WÜİ]Kš	Ë	ÜØ]™WÙØ[YKš	Ë	Ù]WÛİ™\œšY\Ëš	Ë	Ù]WÜØÚ[XKš	Ë	ÛØØ[^˜][Û—Ùš^š	Ë	Û[Ù\›—İšY[Ëš	Ë	ÙXYÛ›ÜİXËš	Ë	ÙÛØ[ØXÚY]™[Y[Ëš	Ë	ØXÚY]™[Y[ÜÙ\ÜÚ[Û‹š	×WJÖØÛÜ™KÛ˜[YH›Üˆ˜[YH[ˆÉÚ\—Ú[\Üš	Ë	ÜÚLM‹š	Ë	Ú[\ÜÙ^XİYš	×WJÖÜÙËÉÚ[˜ÛYKÜ›ØXÚY]™[Y[Ëš	Ë\™KÉÛ˜]]™KÙØ[YWÜÙ\ÜÚ[Û‹š	Ë\™KÉÛ˜]]™KÚ[X[—Û˜[YWÚ[œ]š	×HYˆØš™XİÛ˜[YOOIÚ›šWØœšYÙIÈ[ÙH×JCBˆÛİ\˜ÙWÙ›YÜÏXÛÛ[[ÛŠÊÉËRIÊÜİŠÙËÉÚ[˜ÛYIÊWZYˆØš™XİÛ˜[YOOIÚ›šWØœšYÙIÙ[ÙH×JCBˆYÙ\İZ\ÚX‹œÚLMŠ‰ÉËš›Ú[Šœ™XYØ]\Ê
+H›Üˆ[ˆÜÛİ\˜ÙWJÙ\[™[˜ÚY\ÊJÚœÛÛ‹™[\ÊÜİŠÊH›ÜˆÈ[ˆÛİ\˜ÙWÙ›YÜ×JK™[˜ÛÙJ
+JKš^YÙ\İ
+
+CBˆYˆ›İØš‹™^\İÊ
+HÜˆ›İİ[\™^\İÊ
+HÜˆİ[\œ™XYİ^
+
+HOYYÙ\İƒBˆ[ŠÛİ\˜ÙWÙ›YÜÊÖÉËXÉËÛİ\˜ÙK	Ë[ÉËØš—JNÜİ[\Üš]Wİ^
+YÙ\İ
+CBˆØš™XİË˜\[™
+ØšŠCBœ˜Ï\ÙËÉİ\™Ü\KÜ˜ÚY]›ÜÉÃB˜Ù›YÜÏVİÛÛÚZ[‹ÉØš[‹ØÛ[™Ë™^IË	ËK]\™Ù]IÊİ\™Ù]	ËK\Ş\Ü›ÛİIÊÜİŠÛÛÚZ[‹ÉÜŞ\Ü›Ûİ	ÊK	ËSÌ‰Ë	ËY”PÉË	ËYš\ÚXš[]OZY[‰Ë	ËQ×ÑTĞP“WÓPIË	ËRIÊÜİŠÙËÉÚ[˜ÛYIÊK	ËRIÊÜİŠ˜ËÉÚ[˜ÛYIÊK	ËRIÊÜİŠ˜ËÉÜÜ˜ÉÊK	ËRIÊÜİŠÙËÉİ\™Ü\KØÚœÛÛ‰ÊWCBœÙ×ÚXY\œÏX‰ÉËš›Ú[Šœ™XYØ]\Ê
+Y›Üˆ[ˆÛÜY
+ÙËœ™ÛØŠ	Ê‹š	ÊJJCB™›ÜˆÛİ\˜ÙH[ˆÜÙËÉÜÜ˜ËÜ›ØXÚY]™[Y[Ë˜ÉËÙËÉÜÜ˜ËÜ›Ü˜K˜ÉËÙËÉÜÜ˜ËÜ›Ü˜WÚ˜ÉËÙËÉİ\™Ü\KØÚœÛÛ‹ØÒ”ÓÓ‹˜É×JÜÛÜY
+
+˜ËÉÜÜ˜ËÜ[[YIÊK™ÛØŠ	Ê‹˜ÉÊJJÜÛÜY
+
+˜ËÉÜÜ˜Ëİ][	ÊK™ÛØŠ	Ê‹˜ÉÊJNƒBˆØšXZ[ÉÛØš™XİÉËÊ	ØXÚÉÊÜÛİ\˜ÙKœİ[JÉË›ÉÊNÜİ[\[Øš‹Ú]ÜİY™š^
+	ËœÚLM‰ÊCBˆYÙ\İZ\ÚX‹œÚLMŠÛİ\˜ÙKœ™XYØ]\Ê
+JÜÙ×ÚXY\œÊÚœÛÛ‹™[\ÊÜİŠÊY›ÜˆÈ[ˆÙ›YÜ×JK™[˜ÛÙJ
+JKš^YÙ\İ
+
+CBˆYˆ›İØš‹™^\İÊ
+[Üˆ›İİ[\™^\İÊ
+[Üˆİ[\œ™XYİ^
+
+HOYYÙ\İƒBˆ[ŠÙ›YÜÊÖÉËXÉËÛİ\˜ÙK	Ë[ÉËØš—JNÜİ[\Üš]Wİ^
+YÙ\İ
+CBˆØš™XİË˜\[™
+ØšŠCB›Xœ˜\OXZ[ÉÛX™ÛØ[œÛÉÃBœ[ŠÛÛ[[ÛŠÖÉË\Ú\™Y	Ë	Ë\İ]XË[XœİÊÊÉ×JÛØš™XİÊÖÉË[ÉËXœ˜\K	ËUÛK[›Ë][™Yš[™Y	Ë	ËUÛ^‹X^\YÙK\Ú^™OLMŒÎ	Ë	ËUÛ^‹ÛÛ[[Û‹\YÙK\Ú^™OLMŒÎ	Ë	Ë[[™›ÚY	Ë	Ë[ÙÉË	Ë[	Ë	Ë[I×JCBœ[ŠİÛÛÚZ[‹ÉØš[‹Û›K\İš\™^IË	ËK\İš\][›™YYY	ËXœ˜\WJCBš˜]˜OX\™ÜËš™ËÉØš[‹Ú˜]˜K™^IÃB˜[™›ÚYÚ˜\X\™ÜËœ]›Ü›KÉØ[™›ÚYš˜\‰ÃBœ[ŠØ\™ÜËš™ËÉØš[‹Ú˜]˜XË™^IË	ËY[˜ÛÙ[™ÉË	ÕU‹N	Ë	ËK\™[X\ÙIË	Î	Ë	ËXÛ\ÜÜ]	Ë[™›ÚYÚ˜\‹	ËY	ËZ[ÉØÛ\ÜÙ\É×JÛ\İ
+
+\™KÉÜÜ˜ÉÊKœ™ÛØŠ	Ê‹š˜]˜IÊJJCBœ[ŠÚ˜]˜K	ËXÜ	Ë\™ÜË˜Z[İÛÛËÉÛX‹Ùš˜\‰Ë	ØÛÛK˜[™›ÚYÛÛËœ‘	Ë	ËK[X‰Ë[™›ÚYÚ˜\‹	ËK[Z[‹X\IË	Ì	Ë	ËK[İ]]	ËZ[ÉÙ^	×JÛ\İ
+
+Z[ÉØÛ\ÜÙ\ÉÊKœ™ÛØŠ	Ê‹˜Û\ÜÉÊJJCBŠZ[ÉØ\ÜÙ]ËÛ[Ù\›‰ÊK›ZÙ\Š^\İÛÚÏUYJCB™›Üˆ˜[YH[ˆÉÑ][œZÙ]˜Üİ‰Ë	ÙY][Û‹œ]Ú	×NƒBˆÚ][˜ÛÜLŠ\™ÜË›[Ù\›—Ù]WÙ\‹Û˜[YKZ[ÉØ\ÜÙ]ËÛ[Ù\›‰ËÛ˜[YJCBŠZ[ÉØ\ÜÙ]Ëİ\™\\IÊK›ZÙ\Š^\İÛÚÏUYJCBœÚ][˜ÛÜLŠ\™ÜË˜Ø\Ú[Y×ÜÛİ\˜ÙWØ\˜Ú]™KZ[ÉØ\ÜÙ]Ëİ\™\\KØØ\Ú[YË\Ûİ\˜ÙKš\	ÊCBœÚ][˜ÛÜLŠ\™ÜË˜Ø\Ú[Y×ÛXÙ[œÙKZ[ÉØ\ÜÙ]Ëİ\™\\KĞĞTÒ[YËSPÑSÑK	ÊCB™›ÜˆÛİ\˜ÙK˜[YH[ˆÊ\™ÜË˜XÚY]™[Y[×ÜÙËÉÓPÑS”ÑIË	Ô™XÛÛ\XÚY]™[Y[ËSPÑS”ÑK	ÊK
+˜ËÉÓPÑS”ÑIË	Ü˜ÚY]›ÜËSPÑS”ÑK	ÊK
+ÙËÉİ\™Ü\KØÚœÛÛ‹ÓPÑS”ÑIË	ØÒ”ÓÓ‹SPÑS”ÑK	ÊWNœÚ][˜ÛÜLŠÛİ\˜ÙKZ[ÉØ\ÜÙ]Ëİ\™\\IËÛ˜[YJCBÚ]š\š[K–š\š[JZ[ÉØ\ÜÙ]Ëİ\™\\KÔ™XÛÛ\XÚY]™[Y[Ë\Ûİ\˜ÙKš\	Ë	İÉËš\š[K–’TÑQ“UQ
+X\ÈƒBˆ›ÜˆÛİ\˜ÙH[ˆ\™ÜË˜XÚY]™[Y[×ÜÙËœ™ÛØŠ	Ê‰ÊNƒBˆYˆÛİ\˜ÙKš\×Ùš[J
+X[™	Ë™Ú]	Û›İ[ˆÛİ\˜ÙKœ™[]]™WİÊ\™ÜË˜XÚY]™[Y[×ÜÙÊKœ\Î‹Üš]JÛİ\˜ÙKÛİ\˜ÙKœ™[]]™WİÊ\™ÜË˜XÚY]™[Y[×ÜÙÊJCBŠZ[ÉØ\ÜÙ]ËÙØİ[Y[][Û‰ÊK›ZÙ\Š^\İÛÚÏUYJCB™›ÜˆØÈ[ˆ\™ÜË™Øİ[Y[][Û—Ù\‹š]\™\Š
+NƒBˆYˆØËœİY™š^[ˆÉË›Y	Ë	Ëš[	Ë	Ë	×NœÚ][˜ÛÜLŠØËZ[ÉØ\ÜÙ]ËÙØİ[Y[][Û‰ËÙØË›˜[YJCB˜XÚY]™[Y[Û\İX\™ÜË™Øİ[Y[][Û—Ù\‹œ\™[ÉØXÚY]™[Y[ËÙÛØ[Y]™[Ë™˜YšœÛÛ‰ÃBšYˆXÚY]™[Y[Û\İš\×Ùš[J
+NƒBˆ
+Z[ÉØ\ÜÙ]ËØXÚY]™[Y[ÉÊK›ZÙ\Š^\İÛÚÏUYJNÜÚ][˜ÛÜLŠXÚY]™[Y[Û\İZ[ÉØ\ÜÙ]ËØXÚY]™[Y[ËÙÛØ[Y]™[Ë™˜YšœÛÛ‰ÊCBœ™\Ûİ\˜Ù\ÏXZ[ÉÚXÛÛ‹\™\Ûİ\˜Ù\Ëš\	ÃBœ[ŠØ\™ÜË˜Z[İÛÛËÉØX\‹™^IË	ØÛÛ\[IË	ËKY\‰Ë\™KÉÜ™\ÉË	Ë[ÉË™\Ûİ\˜Ù\×JCB[œÚYÛ™YXZ[Éİ[œÚYÛ™Y˜\ÉÃBœ[ŠØ\™ÜË˜Z[İÛÛËÉØX\‹™^IË	Û[šÉË	ËRIË[™›ÚYÚ˜\‹	ËK[X[šY™\İ	Ë\™KÉĞ[™›ÚYX[šY™\İ[	Ë	ËPIËZ[ÉØ\ÜÙ]ÉË™\Ûİ\˜Ù\Ë	Ë[ÉË[œÚYÛ™YJCB››Ü›X[^™YXZ[ÉÛ›Ü›X[^™Y˜\ÉÃBÚ]š\š[K–š\š[J[œÚYÛ™Y
+H\ÈÜšYÚ[˜[š\š[K–š\š[J›Ü›X[^™Y	İÉÊH\ÈƒBˆ›Üˆ[H[ˆÜšYÚ[˜[š[™›Û\İ
+
+NƒBˆ‹Üš]\İŠ[K™š[[˜[YKÜšYÚ[˜[œ™XY
+[K™š[[˜[YJKÛÛ\™\Ü×İ\OY[K˜ÛÛ\™\Ü×İ\JCBˆ‹Üš]JZ[ÉÙ^ØÛ\ÜÙ\Ë™^	Ë	ØÛ\ÜÙ\Ë™^	ËÛÛ\™\Ü×İ\O^š\š[K–’TÑQ“UQ
+CBˆ‹Üš]JXœ˜\K	ÛX‹ÉÊØ\™ÜË˜XšJÉËÛX™ÛØ[œÛÉËÛÛ\™\Ü×İ\O^š\š[K–’TÔÕÔ‘Q
+CBˆ\ÜÙ\\™ÜË˜XšOOIØ\›M]IË	Ô™[X\ÙHTˆXÛÙ\ˆ\ÈZ[›ÜˆT“M	ÃBˆ‹Üš]J\™ÜË˜Ø\Ú[YË	ÛX‹ÉÊØ\™ÜË˜XšJÉËÛX˜Ø\Ú[XYÙKœÛÉËÛÛ\™\Ü×İ\O^š\š[K–’TÔÕÔ‘Q
+CB˜[YÛ™YXZ[ÉØ[YÛ™Y˜\ÉÃBœ[ŠØ\™ÜË˜Z[İÛÛËÉŞš\[YÛ‹™^IË	ËT	Ë	ÌM‰Ë	ËY‰Ë	Í	Ë›Ü›X[^™Y[YÛ™YJCBˆÈÚYÛš[™ÈY[]H™[Û™ÜÈÈHZ[\ˆ[™\È™]™\ˆÚ\YÚ]HÛİ\˜Ù\ËƒBšÙ^OT]
+ÜË™[š\›Û–ÉÑÓĞSÒÑVTÕÔ‘I×JCBšÙ^WØ[X\Ï[ÜË™[š\›Û‹™Ù]
+	ÑÓĞSÒÑVTÕÔ‘WĞSPTÉË	Ü™[X\ÙIÊCBšYˆ›İÙ^Kš\×Ùš[J
+Nœ˜Z\ÙH[[YQ\œ›ÜŠ	ÑÓĞSÒÑVTÕÔ‘H]\İ˜[YH[İ\ˆ^\İ[™ÈÚYÛš[™ÈÙ^IÊCB™›Üˆ˜[YH[ˆÉÑÓĞSÒÑVTÕÔ‘WÔTÔÕÓÔ‘	Ë	ÑÓĞSÒÑVWÔTÔÕÓÔ‘	×NƒBˆYˆ›İÜË™[š\›Û‹™Ù]
+˜[YJNœ˜Z\ÙH[[YQ\œ›ÜŠ	ÔÙ]	ÊÛ˜[YJÉÈ›ÜˆÚYÛš[™ÉÊCB˜\ÏX\™ÜË›İ]]B˜\Ëœ\™[›ZÙ\Š\™[ÏUYK^\İÛÚÏUYJCBœ[ŠÚ˜]˜K	ËZ˜\‰Ë\™ÜË˜Z[İÛÛËÉÛX‹Ø\ÜÚYÛ™\‹š˜\‰Ë	ÜÚYÛ‰Ë	ËKZÜÉËÙ^K	ËKZÜËZÙ^KX[X\ÉËÙ^WØ[X\Ë	ËKZÜË\\ÜÉË	Ù[‘ÓĞSÒÑVTÕÔ‘WÔTÔÕÓÔ‘	Ë	ËKZÙ^K\\ÜÉË	Ù[‘ÓĞSÒÑVWÔTÔÕÓÔ‘	Ë	ËK[İ]	Ë\Ë[YÛ™YJCBœ[ŠÚ˜]˜K	ËZ˜\‰Ë\™ÜË˜Z[İÛÛËÉÛX‹Ø\ÜÚYÛ™\‹š˜\‰Ë	İ™\šYIË	ËK]™\˜›ÜÙIË\×JCBœ[ŠØ\™ÜË˜Z[İÛÛËÉŞš\[YÛ‹™^IË	ËXÉË	ËT	Ë	ÌM‰Ë	Í	Ë\×JCBÚ]š\š[K–š\š[J\ÊH\È˜\ÜÙ\‹\İš\
+
+H\È›Û™CBœ™\Ü^ÉØ\ÉÎ˜\Ë›˜[YK	ÜÚLM‰Îš\ÚX‹œÚLMŠ\Ëœ™XYØ]\Ê
+JKš^YÙ\İ
+
+K	Ø]\ÉÎ˜\Ëœİ]
+
+KœİÜÚ^™K	ØXšIÎ˜\™ÜË˜XšK	ÛZ[š[][WØ[™›ÚYØ\IÎŒ	İ\™Ù]Ø[™›ÚYØ\IÎŒÍK	Û˜]]™WÜYÙWØ[YÛ›Y[	ÎŒMŒÎ	ÜÚYÛš[™ÉÎ‰ÛØØ[]™[ÜY[Ù\YšXØ]IË	Ù]šXÙWİ\İY	Î‘˜[ÙK	İ™\œÚ[Û‰Î‘Uœ\œÙJ\™KÉĞ[™›ÚYX[šY™\İ[	ÊK™Ù]›Ûİ
+
+K™Ù]
+	ŞÚ‹ËÜØÚ[X\Ë˜[™›ÚY˜ÛÛKØ\ËÜ™\ËØ[™›ÚY]™\œÚ[Û“˜[YIÊK	Ø[™YÙØ[YWÙ]IÎ‘˜[ÙK	ÚÙ\›™[ÜÛİ\˜ÙWÜÚLM‰Îš\ÚX‹œÚLMŠ\™ÜËšÙ\›™[ÜÛİ\˜ÙKœ™XYØ]\Ê
+JKš^YÙ\İ
+
+K	ØØ\Ú[Y×ÜÚLM‰Îš\ÚX‹œÚLMŠ\™ÜË˜Ø\Ú[YËœ™XYØ]\Ê
+JKš^YÙ\İ
+
+K	Ü™XÛÛ\ØXÚY]™[Y[×ÜÙ×ØÛÛ[Z]	Îœ™]š\Ú[ÛŸCBŠZ[ÉØZ[\™\ÜšœÛÛ‰ÊKÜš]Wİ^
+œÛÛ‹™[\Ê™\Ü[™[LŠJÉ×‰ÊCBœš[
+œÛÛ‹™[\Ê™\Ü[™[LŠJCB

@@ -1,71 +1,152 @@
-#pragma once
-#include <cstdint>
-#include <vector>
-#include <cstring>
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÜ˜YÛXHÛ˜ÙBˆÚ[˜ÛYHÜİ[‚ˆÚ[˜ÛYH™XİÜ‚ˆÚ[˜ÛYHÜİš[™Ï‚‚‹ËÈÔÈNMÈ[œİXİ[Ûˆ›İ[™\šY\ËÚ\™YHHÜšYÚ[˜[[™]\›ÜX[ˆY][ÛœË‚‹ËÈ™XY[Û›HØœÙ\™\ˆ]™]™\ˆÚ[™Ù\ÈHİY\İÔKY[[ÜKÜˆØ]™H›Ü›X]‚›˜[Y\ÜXÙHÛØ[XÚY]™[Y[ÈÂ‹ËÈİ\›˜[Y[™XÛÜ™È™[Û™ÈÈHÜšYÚ[˜[Ø[YKˆØœÙ\™H]Èš[˜[˜[šÚ[™È[™‹ËÈİ\Ú[›™\ˆ›İ][™H˜]\ˆ[ˆ™\›ÙXÚ[™ÈZ\ˆYKXœ™XZÈ[\ÈÛˆHÜİ‚[\]OÛ\ÜÈÚ[šÏˆÛ\ÜÈÛÛ\]][ÛœÈÂˆÚ[šÉˆÚ[šÎÂˆİ]XÈÛÛœİ^ˆZ[Ì—İ˜\ÙOL˜ØÙÂˆ[œÚYÛ™YÚ[™LİÛ™\LÌ‹Ûİ[L›İ[™ÏLÚ[ÏL™]š[İ\ÏLÂˆZ[Ì—İX\ÚÏLZ\–Ì—^ßK™XÛÜ™ÖÌÌ—^ßKYÖÌÌ—^ßNÂˆ›ÛÛ\›YYY˜[ÙK^Z[™ÏY˜[ÙK›İ™YY˜[ÙK]Ø\™YY˜[ÙNÂˆİ]XÈ[œÚYÛ™YÊÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İJ^Ü™]\›ˆ
+[œÚYÛ™Y
+VØWJO
+_VØJÌWNßBˆİ]XÈZ[Ì—İ
+ÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İJ^Ü™]\›ˆ
+Z[Ì—İ
+ÊKJJOMŠ_ÊKJÌŠNßBˆİ]XÈ›ÛÛ™XÛÜ™
+ÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İJ^Ü™]\›ˆOLÌ	‰˜O[KœÚ^™J
+KLßBˆ›ÛÛØ[YJÛÛœİİ™XİÜZ[İ‰ˆJXÛÛœİÂˆYŠZÚ[™
+K˜\ÙKLLÌXJHO[X\ÚÊ\™]\›ˆ˜[ÙNÂˆYŠÚ[™OLI‰ŠÊK˜\ÙKLLYJHOXÛİ[ÊK˜\ÙKLLXJHO\›İ[™ßÊK˜\ÙKLLXÊHO\Ú[ÊJ\™]\›ˆ˜[ÙNÂˆYŠÚ[™OL‰‰ÊK˜\ÙKLM
+HOXÛİ[
+\™]\›ˆ˜[ÙNÂˆ[œÚYÛ™YX›OX˜\ÙKJÚ[™OLOÌXÌŒYXÊKYZÚ[™OLOÎÂˆ›ÜŠ[œÚYÛ™YOLÚOÛİ[ÚJÊÊZYŠ
+KX›JÍ
+šJHO\™XÛÜ™ÖÚW_ÊK™XÛÜ™ÖÚWJÚY
+HOZYÖÚWJ\™]\›ˆ˜[ÙNÂˆ™]\›ˆYNÂˆBˆ›ÚYÙ]\
+ÛÛœİİ™XİÜZ[İ‰ˆK[œÚYÛ™Y[ÙJ^Âˆ™\Ù]
 
-// SPS 1817 instruction boundaries, shared by the original and European editions.
-// Read-only observer: it never changes the guest CPU, memory, or save format.
-namespace GoalAchievements {
-template<class Sink> class Observer {
- Sink& sink;
- bool active=false,participated=false,scored=false,first_half=false,second_half=false;
- uint32_t teams[2]{},human=0;
- unsigned goals[2]{};
- static constexpr uint32_t base=0x2ccd8;
- static unsigned word(const std::vector<uint8_t>& m,uint32_t a){return (unsigned(m[a])<<8)|m[a+1];}
- static uint32_t ptr(const std::vector<uint8_t>& m,uint32_t a){return (uint32_t(word(m,a))<<16)|word(m,a+2);}
- bool valid(const std::vector<uint8_t>& m)const{
-  if(m.size()!=0x1000000||!teams[0]||!teams[1]||teams[0]==teams[1])return false;
-  for(auto t:teams)if(t<0x30000||t>m.size()-0x100)return false;
-  if(ptr(m,base-0x3c6a)!=teams[0]||ptr(m,base-0x3c66)!=teams[1])return false;
-  return ptr(m,human+0x2c)!=0&&ptr(m,(human==teams[0]?teams[1]:teams[0])+0x2c)==0;
- }
- static bool signature(const std::vector<uint8_t>& m,uint32_t pc,const char* bytes){return pc+4<=m.size()&&std::memcmp(m.data()+pc,bytes,4)==0;}
- void begin(const std::vector<uint8_t>& m){
-  active=false;participated=scored=first_half=second_half=false;
-  teams[0]=ptr(m,base-0x3c6a);teams[1]=ptr(m,base-0x3c66);
-  if(teams[0]<0x30000||teams[0]>m.size()-0x100||teams[1]<0x30000||teams[1]>m.size()-0x100)return;
-  bool a=ptr(m,teams[0]+0x2c)!=0,b=ptr(m,teams[1]+0x2c)!=0;
-  if(a==b)return;human=teams[a?0:1];
-  // Practice, penalties-only and automatic/simulated modes have no regular match awards.
-  if(word(m,base-0x2ce6)&0xc010)return;
-  if(word(m,base-0x288)!=0xffff||word(m,base-0x250)||word(m,base-0x24e))return;
-  goals[0]=goals[1]=0;active=valid(m);
- }
-public:
- explicit Observer(Sink& s):sink(s){}
- void loaded(){active=false;participated=false;sink.loaded();}
- void input(bool manual){if(active&&manual)participated=true;}
- void frame(const std::vector<uint8_t>& m){
-  sink.frame();if(!active)return;
-  if(!valid(m)){active=false;return;}
-  unsigned period=word(m,base-0x288);
-  if(period==0)first_half=true;if(period==1&&first_half)second_half=true;
- }
- template<class Cpu> void before(const Cpu& cpu,const std::vector<uint8_t>& m){
-  uint32_t pc=cpu.pc;
-  if(pc!=0x16ad2&&pc!=0x16b9a&&pc!=0x1a976&&pc!=0x16f7a&&pc!=0x16f86)return;
-  if(cpu.a[5]!=base||m.size()!=0x1000000)return;
-  if(pc==0x16ad2){active=false;return;}
-  if(pc==0x16b9a&&signature(m,pc,"\x52\x6d\xfd\x78")){begin(m);return;}
-  if(!active)return;
-  if(pc!=0x1a976&&pc!=0x16f7a&&pc!=0x16f86)return;
-  if(!valid(m)){active=false;return;}
-  if(pc==0x16f86){active=false;return;} // surrender / abandoned match
-  if(pc==0x1a976&&signature(m,pc,"\x2b\x48\xff\x4c")){
-   unsigned a=word(m,base-0x250),b=word(m,base-0x24e);
-   bool own=cpu.a[0]==human;
-   bool increment=(cpu.a[0]==teams[0]&&a==goals[0]+1&&b==goals[1])||(cpu.a[0]==teams[1]&&b==goals[1]+1&&a==goals[0]);
-   if(!increment){active=false;return;}
-   goals[0]=a;goals[1]=b;
-   if(own&&participated&&!scored){scored=true;sink.event("score_first_goal");}
-  }
-  if(pc==0x16f7a&&signature(m,pc,"\x3b\x7c\xff\xf6")){
-   active=false;unsigned period=word(m,base-0x288),a=word(m,base-0x250),b=word(m,base-0x24e);
-   if(!participated||!first_half||!second_half||(period!=1&&period!=3)||word(m,base-0x282)!=1||a!=goals[0]||b!=goals[1])return;
-   unsigned own=human==teams[0]?a:b,other=human==teams[0]?b:a;
-   if(own>other){sink.event("win_first_match");if(!other)sink.event("win_clean_sheet");}
-  }
- }
-};
-}
+NÚÚ[™[[ÙNÛX\ÚÏ\
+K˜\ÙKLLÌXJNÂˆYŠ[X\Úß
+X\ÚÉŠX\ÚËLJJJ\™]\›ˆ™\Ù]
+
+NÂˆ›ÜŠİÛ™\LÛİÛ™\Ì‰‰ˆJX\ÚÉŠZ[Ì—İ
+JOİÛ™\ŠJNÊÊÛİÛ™\Š^ßBˆÛİ[]ÊK˜\ÙKJÚ[™OLOÌLYNŒM
+JNÂˆYŠÛİ[ŸÛİ[ŒÌŸ
+Ú[™OL‰‰˜Ûİ[OLŠJ\™]\›ˆ™\Ù]
+
+NÂˆ›İ[™ÏZÚ[™OLOİÊK˜\ÙKLLXJNŒÜÚ[ÏZÚ[™OLOİÊK˜\ÙKLLXÊNŒÂˆYŠÚ[™OLI‰Š
+›İ[™ÈOLI‰œ›İ[™ÈOL‰‰œ›İ[™ÈOM
+_
+Ú[ÈOL‰‰œÚ[ÈOLÊJJ\™]\›ˆ™\Ù]
+
+NÂˆ[œÚYÛ™YX›OX˜\ÙKJÚ[™OLOÌXÌŒYXÊKYZÚ[™OLOÎİZ[Ì—İÙY[LÂˆ›ÜŠ[œÚYÛ™YOLÚOÛİ[ÚJÊÊ^Âˆ™XÛÜ™ÖÚWO\
+KX›JÍ
+šJNÚYŠ\™XÛÜ™
+K™XÛÜ™ÖÚWJJ\™]\›ˆ™\Ù]
+
+NÂˆYÖÚWO]ÊK™XÛÜ™ÖÚWJÚY
+NÚYŠYÖÚWOLÌŸ
+ÙY[‰ŠZ[Ì—İ
+JOYÖÚWJJJ\™]\›ˆ™\Ù]
+
+NÂˆÙY[Ÿ]Z[Ì—İ
+JOYÖÚWNÙ›ÜŠ[œÚYÛ™YLÚNÚŠÊÊZYŠ™XÛÜ™ÖÚ—OO\™XÛÜ™ÖÚWJ\™]\›ˆ™\Ù]
+
+NÂˆBˆYŠJÙY[‰›X\ÚÊJ\™]\›ˆ™\Ù]
+
+NÂˆZ\–ÌO\
+K˜\ÙKJÚ[™OLOÌLLŒYJJNÜZ\–ÌWO\
+K˜\ÙKJÚ[™OLOÌLNŒXJJNÂˆ›ÛÛ›İ[™Ì—^ßNİZ[Ì—İİÛLÂˆ›ÜŠ[œÚYÛ™YOLÚOÛİ[ÚJÊÊY›ÜŠ[œÚYÛ™YLÚÚŠÊÊZYŠ™XÛÜ™ÖÚWOO\Z\–Ú—J^Ù›İ[™Ú—O]YNÚYŠYÖÚWOO[İÛ™\Š[İÛ\™XÛÜ™ÖÚWNßBˆYŠY›İ[™Ì_Y›İ[™ÌW_Z\–ÌOO\Z\–ÌW_[İÛŠ\™]\›ˆ™\Ù]
+
+NÂˆ™]š[İ\Ï]ÊKİÛŠÊÚ[™OLOÌNŒM
+JNÂˆYŠÚ[™OLI‰œ™]š[İ\ÊÌHOJÛİ[LJJœ›İ[™Ê\™]\›ˆ™\Ù]
+
+NÂˆ\›YY]YNÂˆBœX›XÎ‚ˆ^XÚ]ÛÛ\]][ÛœÊÚ[šÉˆÊNœÚ[šÊÊ^ßBˆ›ÚY™\Ù]
+
+^ÚÚ[™LØ\›YY\^Z[™Ï\›İ™YX]Ø\™YY˜[ÙNßBˆ›ÚYİ\
+
+^Ü^Z[™ÏX\›YYØ\›YYY˜[ÙNÚYŠ\^Z[™Ê\™\Ù]
+
+NßBˆ›ÚYš[š\ÚY
+ÛÛœİİ™XİÜZ[İ‰ˆJ^Âˆ[œÚYÛ™YYZÚ[™OLOÎÂˆYŠ^Z[™É‰œØ[YJJI‰ÊK˜\ÙKL˜ÙXÊOO]ÊKZ\–ÌJÚY
+I‰ÊK˜\ÙKL˜ÙXJOO]ÊKZ\–ÌWJÚY
+J\›İ™Y]YNÂˆ^Z[™ÏY˜[ÙNÂˆBˆ[\]OÛ\ÜÈÜOˆ›ÚY™Y›Ü™JÛÛœİÜIˆÜKÛÛœİİ™XİÜZ[İ‰ˆJ^Âˆ]]ÈÚYÏVÉ—JZ[Ì—İËÛÛœİÚ\ŠˆÊ^Ü™]\›ˆİ›Y[XÛ\
+K™]J
+JÜËË
+OOLßNÂˆ[œÚYÛ™YÏXÜKœÎÂˆYŠÏOLX˜Ì	‰œÚYÊË—WÍWMÈŠJ\™\Ù]
+
+NÂˆYŠÏOLLYI‰œÚYÊË—WÍWMÈŠJ\™\Ù]
+
+NÂˆYŠ
+ÏOLŒÙMÏOLLXØÙJI‰œÚYÊË—WYMŠJ\Ù]\
+KÏOLŒÙMÌNŒŠNÂˆYŠ\›İ™Y]Ø\™Y\Ø[YJJJ\™]\›ÂˆYŠÏOLL™‰‰šÚ[™OL‰‰œÚYÊË—×—×ÈŠJ^Âˆ›ÛÛZ\š[™ÏJÜK˜VÌ—OO\Z\–ÌI‰˜ÜK˜VÌ×OO\Z\–ÌWJ_
+ÜK˜VÌ—OO\Z\–ÌWI‰˜ÜK˜VÌ×OO\Z\–ÌJNÂˆYŠ[M—İ
+ÜK™Ì×JO\Z\š[™Ê\™]\›ÂˆZ[Ì—İÚ[›™\XÜK˜VÍNÚYŠÚ[›™\ˆO\Z\–ÌI‰Ú[›™\ˆO\Z\–ÌWJ\™]\›ÂˆYŠÊKÚ[›™\ŠÍŠHO[İÛ™\ŸÊKZ\–ÌJÌM
+HO\™]š[İ\ÊÌ_ÊKZ\–ÌWJÌM
+HO\™]š[İ\ÊÌJ\™]\›Âˆ]Ø\™Y]YNÜÚ[šË™]™[
+Ú[—Øİ\ŠNÂˆBˆYŠÏOLŒLI‰šÚ[™OLI‰œÚYÊË—WÍWŒ™ŠJ^ÂˆYŠ
+K˜\ÙKLLLŠ_
+K˜\ÙKLLJ_[M—İ
+ÊK˜\ÙKLLJJOŒ
+\™]\›Âˆ[œÚYÛ™YÚ[\[ÛœÏLØ›ÛÛİÛY˜[ÙNİ[œÚYÛ™Y^XİYJÛİ[LJJœ›İ[™ÎÂˆ›ÜŠ[œÚYÛ™YOLÚOÛİ[ÚJÊÊ^Âˆ]]È\™XÛÜ™ÖÚWNİ[œÚYÛ™YÚ[œÏ]ÊKŠÌÊK˜]ÜÏ]ÊKŠÌJKÜÜÙ\Ï]ÊKŠÌL
+NÂˆYŠÊKŠÌJHOY^XİYÚ[œÊÙ˜]ÜÊÛÜÜÙ\ÈOY^XİYÊKŠÌMŠHO]Ú[œÊœÚ[ÊÙ˜]ÜÊ\™]\›ÂˆYŠÊKŠÍŠOOLJ^ÊÊØÚ[\[ÛœÎÛİÛZYÖÚWOO[İÛ™\ßBˆBˆYŠÚ[\[ÛœÈOL_[İÛŠ\™]\›Âˆ]Ø\™Y]YNÜÚ[šË™]™[
+Ú[—ÛXYİYHŠNÂˆBˆBŸNÂ[\]OÛ\ÜÈÚ[šÏˆÛ\ÜÈØœÙ\™\ˆÂˆÚ[šÉˆÚ[šÎÂˆÛÛ\]][ÛœÏÚ[šÏˆÛÛ\]][ÛœÎÂˆ›ÛÛXİ]™OY˜[ÙK\XÚ\]YY˜[ÙKØÛÜ™YY˜[ÙKš\œİÚ[Y˜[ÙKÙXÛÛ™Ú[Y˜[ÙNÂˆZ[Ì—İX[\ÖÌ—^ßK[X[LÂˆ[œÚYÛ™YÛØ[ÖÌ—^ßNÂˆİ]XÈÛÛœİ^ˆZ[Ì—İ˜\ÙOL˜ØÙÂˆİ]XÈ[œÚYÛ™YÛÜ™
+ÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İJ^Ü™]\›ˆ
+[œÚYÛ™Y
+VØWJO
+_VØJÌWNßBˆİ]XÈZ[Ì—İŠÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İJ^Ü™]\›ˆ
+Z[Ì—İ
+ÛÜ™
+KJJOMŠ_ÛÜ™
+KJÌŠNßBˆ›ÛÛ˜[Y
+ÛÛœİİ™XİÜZ[İ‰ˆJXÛÛœİÂˆYŠKœÚ^™J
+HOLL]X[\ÖÌ_]X[\ÖÌW_X[\ÖÌOO]X[\ÖÌWJ\™]\›ˆ˜[ÙNÂˆ›ÜŠ]]ÈX[\ÊZYŠÌ›KœÚ^™J
+KLL
+\™]\›ˆ˜[ÙNÂˆYŠŠK˜\ÙKLØÍ˜JHO]X[\ÖÌ_ŠK˜\ÙKLØÍŠHO]X[\ÖÌWJ\™]\›ˆ˜[ÙNÂˆ™]\›ˆŠK[X[ŠÌ˜ÊHOL	‰œŠK
+[X[O]X[\ÖÌOİX[\ÖÌWNX[\ÖÌJJÌ˜ÊOOLÂˆBˆİ]XÈ›ÛÛÚYÛ˜]\™JÛÛœİİ™XİÜZ[İ‰ˆKZ[Ì—İËÛÛœİÚ\Šˆ]\Ê^Ü™]\›ˆÊÍ[KœÚ^™J
+I‰œİ›Y[XÛ\
+K™]J
+JÜË]\Ë
+OOLßBˆ›ÚY™YÚ[ŠÛÛœİİ™XİÜZ[İ‰ˆJ^ÂˆXİ]™OY˜[ÙNÜ\XÚ\]Y\ØÛÜ™YYš\œİÚ[\ÙXÛÛ™Ú[Y˜[ÙNÂˆX[\ÖÌO\ŠK˜\ÙKLØÍ˜JNİX[\ÖÌWO\ŠK˜\ÙKLØÍŠNÂˆYŠX[\ÖÌOÌX[\ÖÌO›KœÚ^™J
+KLLX[\ÖÌWOÌX[\ÖÌWO›KœÚ^™J
+KLL
+\™]\›Âˆ›ÛÛO\ŠKX[\ÖÌJÌ˜ÊHOL\ŠKX[\ÖÌWJÌ˜ÊHOLÂˆYŠOOXŠ\™]\›Ú[X[]X[\ÖØOÌŒWNÂˆËÈ˜XİXÙK[˜[Y\Ë[Û›H[™]]ÛX]XËÜÚ[][]Y[Ù\È]™H›È™Yİ[\ˆX]Ú]Ø\™Ë‚ˆYŠÛÜ™
+K˜\ÙKL˜ÙMŠIŒÌL
+\™]\›ÂˆYŠÛÜ™
+K˜\ÙKL
+HOL™™™ŸÛÜ™
+K˜\ÙKLL
+_ÛÜ™
+K˜\ÙKLJJ\™]\›ÂˆÛØ[ÖÌOYÛØ[ÖÌWOLØXİ]™O]˜[Y
+JNÂˆBœX›XÎ‚ˆ^XÚ]ØœÙ\™\ŠÚ[šÉˆÊNœÚ[šÊÊKÛÛ\]][ÛœÊÊ^ßBˆ›ÚYØYY
+
+^ØXİ]™OY˜[ÙNÜ\XÚ\]YY˜[ÙNØÛÛ\]][ÛœËœ™\Ù]
+
+NÜÚ[šË›ØYY
+
+NßBˆ›ÚY[œ]
+›ÛÛX[X[
+^ÚYŠXİ]™I‰›X[X[
+\\XÚ\]Y]YNßBˆ›ÚYœ˜[YJÛÛœİİ™XİÜZ[İ‰ˆJ^ÂˆÚ[šË™œ˜[YJ
+NÚYŠXXİ]™J\™]\›ÂˆYŠ]˜[Y
+JJ^ØXİ]™OY˜[ÙNÜ™]\›ßBˆ[œÚYÛ™Y\š[Ù]ÛÜ™
+K˜\ÙKL
+NÂˆYŠ\š[ÙOL
+Yš\œİÚ[]YNÚYŠ\š[ÙOLI‰™š\œİÚ[Š\ÙXÛÛ™Ú[]YNÂˆBˆ[\]OÛ\ÜÈÜOˆ›ÚY™Y›Ü™JÛÛœİÜIˆÜKÛÛœİİ™XİÜZ[İ‰ˆJ^ÂˆZ[Ì—İÏXÜKœÎÂˆYŠÈOLM˜Y‰‰œÈOLM˜XI‰œÈOLXNMÍ‰‰œÈOLM™ØI‰œÈOLM™‰‰œÈOLŒÙM	‰œÈOLLXØÙI‰œÈOLŒLI‰œÈOLL™‰‰œÈOLX˜Ì	‰œÈOLLYI‰œÈOLLÙI‰œÈOLLNLL
+\™]\›ÂˆYŠÜK˜VÍWHOX˜\Ù_KœÚ^™J
+HOLL
+\™]\›ÂˆYŠ
+ÏOLLÙI‰œÚYÛ˜]\™JKË—™WÌŠJ_
+ÏOLLNLL	‰œÚYÛ˜]\™JKË—™X×LˆŠJJ^ÛØYY
+
+NÜ™]\›ßBˆÛÛ\]][ÛœË˜™Y›Ü™JÜKJNÂˆYŠÏOLM˜YŠ^ØXİ]™OY˜[ÙNØÛÛ\]][ÛœËœİ\
+
+NÜ™]\›ßBˆYŠÏOLM˜XI‰œÚYÛ˜]\™JKË—L—™™ÎŠJ^Ø™YÚ[ŠJNÜ™]\›ßBˆYŠXXİ]™J\™]\›ÂˆYŠÈOLXNMÍ‰‰œÈOLM™ØI‰œÈOLM™Š\™]\›ÂˆYŠ]˜[Y
+JJ^ØXİ]™OY˜[ÙNÜ™]\›ßBˆYŠÏOLM™Š^ØXİ]™OY˜[ÙNÜ™]\›ßHËÈİ\œ™[™\ˆÈX˜[™Û™YX]ÚˆYŠÏOLXNMÍ‰‰œÚYÛ˜]\™JKË—˜—™—ÈŠJ^Âˆ[œÚYÛ™YO]ÛÜ™
+K˜\ÙKLL
+K]ÛÜ™
+K˜\ÙKLJNÂˆ›ÛÛİÛXÜK˜VÌOOZ[X[Âˆ›ÛÛ[˜Ü™[Y[JÜK˜VÌOO]X[\ÖÌI‰˜OOYÛØ[ÖÌJÌI‰˜OYÛØ[ÖÌWJ_
+ÜK˜VÌOO]X[\ÖÌWI‰˜OYÛØ[ÖÌWJÌI‰˜OOYÛØ[ÖÌJNÂˆYŠZ[˜Ü™[Y[
+^ØXİ]™OY˜[ÙNÜ™]\›ßBˆÛØ[ÖÌOXNÙÛØ[ÖÌWOXÂˆYŠİÛ‰‰œ\XÚ\]Y	‰ˆ\ØÛÜ™Y
+^ÜØÛÜ™Y]YNÜÚ[šË™]™[
+œØÛÜ™WÙš\œİÙÛØ[ŠNßBˆBˆYŠÏOLM™ØI‰œÚYÛ˜]\™JKË—Ø—Ø×™—ˆŠJ^ÂˆXİ]™OY˜[ÙNİ[œÚYÛ™Y\š[Ù]ÛÜ™
+K˜\ÙKL
+KO]ÛÜ™
+K˜\ÙKLL
+K]ÛÜ™
+K˜\ÙKLJNÂˆYŠ\\XÚ\]YYš\œİÚ[Ÿ\ÙXÛÛ™Ú[Ÿ
+\š[ÙOLI‰œ\š[ÙOLÊ_ÛÜ™
+K˜\ÙKLŠHOL_HOYÛØ[ÖÌ_ˆOYÛØ[ÖÌWJ\™]\›ÂˆÛÛ\]][ÛœË™š[š\ÚY
+JNÂˆ[œÚYÛ™YİÛZ[X[O]X[\ÖÌOØN˜‹İ\Z[X[O]X[\ÖÌOØ˜NÂˆYŠİÛ›İ\Š^ÜÚ[šË™]™[
+Ú[—Ùš\œİÛX]ÚŠNÚYŠ[İ\Š\Ú[šË™]™[
+Ú[—ØÛX[—ÜÚY]ŠNßBˆBˆBŸNÂŸB

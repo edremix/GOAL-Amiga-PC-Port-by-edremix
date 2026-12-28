@@ -1,27 +1,27 @@
-#pragma once
-#include "goal_achievements.hpp"
-#include <rl_achievements.h>
-#include <cstdlib>
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÜ˜YÛXHÛ˜ÙCBˆÚ[˜ÛYH™ÛØ[ØXÚY]™[Y[ËšƒBˆÚ[˜ÛYH›ØXÚY]™[Y[ËšƒBˆÚ[˜ÛYHÜİXƒBƒB›˜[Y\ÜXÙHÛØ[XÚY]™[Y[ÈÃB˜Û\ÜÈÙ\ÜÚ[ÛˆÃBˆ›ÛÛ[˜X›YÃBœX›XÎƒBˆØœÙ\™\Ù\ÜÚ[ÛˆØœÙ\™\ÃBˆ^XÚ]Ù\ÜÚ[ÛŠ›ÛÛ]™K›ÛÛİ\İÛWÙ]KÛÛœİÚ\Šˆ^XÚ]ÜÙ\ÜÚ[Û[[ŠN™[˜X›Y
+˜[ÙJKØœÙ\™\Š
+\Ê^ÃBˆÛÛœİÚ\ŠˆÚ[›™[Y^XÚ]ÜÙ\ÜÚ[ÛÙ^XÚ]ÜÙ\ÜÚ[Ûœİ™Ù][Š”“ÔÑTÔÒSÓˆŠNØÛÛœİÚ\Šˆ\İY^XÚ]ÜÙ\ÜÚ[ÛÛ[œİ™Ù][Š”“ĞPÒÕTÕŠNÃBˆ[˜X›Y[]™I‰Š
+Ú[›™[	‰Š˜Ú[›™[
+_
+\İ	‰Š\İ	‰œİœİ˜Û\
+\İŒŠHOL
+JNÃBˆYŠ[˜X›Y
+^ÃBˆËÈHØ][ÙÈQ\È\ÜÚYÛ™YH™XÛÛ\][˜Ú\ÈÈ›İ[™[Û™KƒBˆYŠ^XÚ]ÜÙ\ÜÚ[ÛŠ\›ØXÚÜÙ]ÜÙ\ÜÚ[ÛŠ^XÚ]ÜÙ\ÜÚ[ÛŠNÃBˆ›ØXÚÜÙ]Ú[™›Ê[‹ŒKŒHŠNÜ›ØXÚÚ[š]
+ˆ‹[‹[ŠNÃBˆYŠİ\İÛWÙ]J\›ØXÚØØ\İX[
+˜İ\İÛWÙ]HŠNÃBˆCBˆCBˆ”Ù\ÜÚ[ÛŠ
+^ÚYŠ[˜X›Y
+\›ØXÚÜÚ]İÛŠ
+NßCBˆ›ÛÛ˜XÚÚ[™Ê
+XÛÛœİÜ™]\›ˆ[˜X›YßCBˆ›ÚYœ˜[YJ
+^ÚYŠ[˜X›Y
+\›ØXÚÙœ˜[YJ
+NßCBˆ›ÚY]™[
+ÛÛœİÚ\Šˆ˜[YJ^ÚYŠ[˜X›Y
+\›ØXÚÙ]™[
+˜[YJNßCBˆ›ÚYØYY
 
-namespace GoalAchievements {
-class Session {
- bool enabled;
-public:
- Observer<Session> observer;
- explicit Session(bool live,bool custom_data,const char* explicit_session=nullptr):enabled(false),observer(*this){
-  const char* channel=explicit_session?explicit_session:std::getenv("RL_SESSION");const char* test=explicit_session?nullptr:std::getenv("RL_ACH_TEST");
-  enabled=live&&((channel&&*channel)||(test&&*test&&std::strcmp(test,"0")!=0));
-  if(enabled){
-   // The catalog ID is assigned by RecompLauncher; do not invent one.
-   if(explicit_session)rl_ach_set_session(explicit_session);
-   rl_ach_set_info(nullptr,"1.0.8");rl_ach_init("",nullptr,nullptr);
-   if(custom_data)rl_ach_casual("custom_data");
-  }
- }
- ~Session(){if(enabled)rl_ach_shutdown();}
- bool tracking()const{return enabled;}
- void frame(){if(enabled)rl_ach_frame();}
- void event(const char* name){if(enabled)rl_ach_event(name);}
- void loaded(){if(enabled){rl_ach_save_loaded();rl_ach_casual("save_state");}}
-};
-}
+^ÚYŠ[˜X›Y
+^Ü›ØXÚÜØ]™WÛØYY
+
+NÜ›ØXÚØØ\İX[
+œØ]™WÜİ]HŠNß_CBŸNÃBŸCB

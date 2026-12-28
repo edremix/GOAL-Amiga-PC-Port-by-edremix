@@ -1,63 +1,4 @@
-# GOAL! HD â€” improvements in version 1.0.5
-
-**GOAL! Amiga PC-Port by edremix** brings the original Goal! v1.1 gameplay to standalone Windows and Android applications, with modern display, input, audio and save features.
-
-## Graphics and display
-
-- Optional HD presentation: two Scale2x passes prepare the original 320 Ã— 256 image at 1280 Ã— 1024, smoothing suitable pixel contours while retaining the original style.
-- Revised grass colours and a fine grass texture in HD mode.
-- Switchable original/HD graphics and an optional larger scoreboard.
-- Original aspect, 4:3, 16:9, 21:9, 32:9 and fill-display modes, plus Windows fullscreen.
-
-**Wide modes stretch the existing game image. They do not widen the camera or reveal more of the pitch.** This is image processing of original pixel artwork, rather than a complete redraw or a native HD game world. Output screenshots can be larger than the internal HD canvas.
-
-## Teams, players and kits
-
-- An additional European edition with 32 selected clubs; the original edition remains selectable.
-- Updated player names and eight-attribute player profiles, with positional estimates and individual adjustments for selected leading players. Ratings are editorial adaptations to Goal!, not official ratings.
-- Characteristic club colours and simplified home/alternate kit patterns using the six original patterns. No club crests or sponsor artwork are included.
-- Sixteen international referee names. Referee behaviour parameters remain those of the original game.
-- Editable/importable data packs. The supplied roster/referee research dates are 10â€“11 November 2026; these are not automatically updated live.
-
-## Controls and interface
-
-- Keyboard and compatible USB/Bluetooth gamepad support, corrected menu input and adjustable analog-stick deadzone.
-- Android touch controls that can be hidden, resized, repositioned in a preview and adjusted in opacity.
-- A simpler Android settings dialog with Picture, Audio & Gamepad, and Touch sections. The interface currently uses German labels.
-- Native Windows and Android keyboard dialogs for human participant names. These are separate from footballer roster editing.
-- Pause, volume and display options, and an original-inspired app icon.
-
-## Stability and audio
-
-- Fixes for sprite artefacts, flashing image regions, menu/team selection and competition progression issues, kickoff input and invalid player-rating scaling in new games.
-- Corrected German string-table alignment, including referee/pitch/wind labels, side selection, quit confirmation and default participant names. The referee label now reads SCHIRI.
-- Improved audio buffering and pacing. Android performs HD display processing separately from the game/audio thread to reduce stadium-sound interruptions caused by slow rendering.
-- Diagnostic reports and timing/input/audio metrics for investigating remaining issues.
-
-## Saves, installation and releases
-
-- Five save slots per edition, each retaining its preceding backup; Android save import/export.
-- Windows destination-folder selection remains visible when upgrading.
-- Changing the registered Windows installation directory copies saves, backups, display settings and the data pack. Source files remain intact. Existing destination files are preserved; conflicting old files are kept under Previous-installation-data.
-- A shared version 1.0.5 for the game, Windows installers and Android APKs, with English installation/setup guides and checksums.
-- Only **Without-ROM** packages are distributed on this GitHub repository. Users supply both supported original SPS 1817 IPF disk images during Windows installation or Android first-launch setup. No Amiga Kickstart ROM or emulator is required.
-
-Full competition testing, including all extra-time and penalty-shootout paths, remains ongoing. This page describes implemented features, not exhaustive hardware or competition certification.
-
-## Screenshots
-
-[Open the screenshot gallery](Screenshots/README.md).
-
-These captures come from actual game execution using the production HD renderer and Windows GDI display composition, captured offscreen. They are not AI mockups. Window borders and Android touch overlays are not included.
-
-### 16:9 â€” 1920 Ã— 1080
-
-![GOAL! HD 16:9](Screenshots/Match-HD-16x9.png)
-
-### Ultrawide 21:9 â€” 2520 Ã— 1080
-
-![GOAL! HD 21:9](Screenshots/Match-HD-21x9.png)
-
-### Super-ultrawide 32:9 â€” 3840 Ã— 1080
-
-![GOAL! HD 32:9](Screenshots/Action-HD-32x9.png)
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÓĞSH8 %[\›İ™[Y[È[ˆ™\œÚ[ÛˆKŒCBƒBŠŠ‘ÓĞSH[ZYØHËTÜHY™[Z^
+Šˆœš[™ÜÈHÜšYÚ[˜[ÛØ[HŒKŒHØ[Y\^HÈİ[™[Û™HÚ[™İÜÈ[™[™›ÚY\XØ][ÛœËÚ][Ù\›ˆ\Ü^K[œ]]Y[È[™Ø]™H™X]\™\ËƒBƒBˆÈÈÜ˜\XÜÈ[™\Ü^CBƒB‹HÜ[Û˜[™\Ù[][ÛˆÛÈØØ[L\ÜÙ\È™\\™HHÜšYÚ[˜[ÌŒ0åÈMˆ[XYÙH]L0åÈLÛ[Ûİ[™ÈİZ]X›H^[ÛÛİ\œÈÚ[H™]Z[š[™ÈHÜšYÚ[˜[İ[KƒB‹HÛX\‹š]šY[™Ô•[XYÙHİ[\Ëˆš]šY™]Z[œÈH™]š\ÙYÜ˜\ÜÈÛÛİ\œÈ[™š[™HÜ˜\ÜÈ^\™NÈÔ•YÈHİXHØØ[›[™H™X]Y[ƒB‹HİÚ]ÚX›HÜšYÚ[˜[ÒÜ˜\XÜÈ[™[ˆÜ[Û˜[\™Ù\ˆØÛÜ™X›Ø\™ƒB‹HÜšYÚ[˜[\ÜXİŒËMKŒNKÌH[™š[Y\Ü^H[Ù\Ë\ÈÚ[™İÜÈ›Ü™\›\ÜÈ[ØÜ™Y[ˆHY˜][ƒBƒB•ÚYH[Ù\ÈØØ[HHÜšYÚ[˜[šY]ÎÈ^HÈ›İÚY[ˆHØ[Y\˜HÜˆ™]™X[[Ü™HÙˆH]Úˆ\È\È[XYÙH›ØÙ\ÜÚ[™ÈÙˆÜšYÚ[˜[^[\ÛÜšË˜]\ˆ[ˆHÛÛ\]H™Y˜]ÈÜˆH˜]]™HØ[YHÛÜ›ˆİ]]ØÜ™Y[œÚİÈØ[ˆ™H\™Ù\ˆ[ˆH[\›˜[Ø[˜\ËƒBƒBˆÈÈX[\Ë^Y\œÈ[™Ú]ÃBƒB‹H[ˆY][Û˜[]\›ÜX[ˆY][ÛˆÚ]ÌˆÙ[XİYÛXœÎÈHÜšYÚ[˜[Y][Ûˆ™[XZ[œÈÙ[XİX›KƒB‹H\]Y^Y\ˆ˜[Y\È[™ZYÚX]šX]H^Y\ˆ›Ùš[\ËÚ]ÜÚ][Û˜[\İ[X]\È[™[™]šYX[Y\İY[È›ÜˆÙ[XİYXY[™È^Y\œËˆ˜][™ÜÈ\™HY]ÜšX[Y\][ÛœÈÈÛØ[K›İÙ™šXÚX[˜][™ÜËƒB‹HÚ\˜Xİ\š\İXÈÛXˆÛÛİ\œÈ[™Ú[\YšYYÛYKØ[\›˜]HÚ]]\›œÈ\Ú[™ÈHÚ^ÜšYÚ[˜[]\›œËˆ›ÈÛXˆÜ™\İÈÜˆÜÛœÛÜˆ\ÛÜšÈ\™H[˜ÛYYƒB‹HÚ^Y[ˆ[\›˜][Û˜[™Y™\™YH˜[Y\Ëˆ™Y™\™YH™Z]š[İ\ˆ\˜[Y]\œÈ™[XZ[ˆÜÙHÙˆHÜšYÚ[˜[Ø[YKƒB‹HY]X›KÚ[\ÜX›H]HXÚÜËˆHİ\YY›Üİ\‹Ü™Y™\™YH™\ÙX\˜Ú]\È\™HL8 $ÌLH›İ™[X™\ˆŒÈ\ÙH\™H›İ]]ÛX]XØ[H\]Y]™KƒBƒBˆÈÈÛÛ›ÛÈ[™[\™˜XÙCBƒB‹HÙ^X›Ø\™[™ÛÛ\]X›HTĞ‹Ğ›Y]ÛİØ[Y\Yİ\ÜÛÜœ™XİYY[H[œ][™Y\İX›H[˜[ÙË\İXÚÈXY›Û™KƒB‹H[™›ÚYİXÚÛÛ›ÛÈ]Ø[ˆ™HY[‹™\Ú^™Y™\ÜÚ][Û™Y[ˆH™]šY]È[™Y\İY[ˆÜXÚ]KƒB‹HHÚ[\\ˆ[™›ÚYÙ][™ÜÈX[ÙÈÚ]Xİ\™K]Y[È	ˆØ[Y\Y[™İXÚÙXİ[ÛœËˆH[\™˜XÙHİ\œ™[H\Ù\ÈÙ\›X[ˆX™[ËƒB‹H˜]]™HÚ[™İÜÈ[™[™›ÚYÙ^X›Ø\™X[ÙÜÈ›Üˆ[X[ˆ\XÚ\[˜[Y\Ëˆ\ÙH\™HÙ\\˜]Hœ›ÛH›Ûİ˜[\ˆ›Üİ\ˆY][™ËƒB‹H]\ÙK›Û[YH[™\Ü^HÜ[ÛœË[™[ˆÜšYÚ[˜[Z[œÜ\™Y\XÛÛ‹ƒBƒBˆÈÈİXš[]H[™]Y[ÃBƒB‹Hš^\È›ÜˆÜš]H\Y˜XİË›\Ú[™È[XYÙH™YÚ[ÛœËY[KİX[HÙ[Xİ[Ûˆ[™ÛÛ\]][Ûˆ›ÙÜ™\ÜÚ[Ûˆ\ÜİY\ËÚXÚÛÙ™ˆ[œ][™[˜[Y^Y\‹\˜][™ÈØØ[[™È[ˆ™]ÈØ[Y\ËƒB‹HÛÜœ™XİYÙ\›X[ˆİš[™Ë]X›H[YÛ›Y[[˜ÛY[™È™Y™\™YKÜ]ÚİÚ[™X™[ËÚYHÙ[Xİ[Û‹]Z]ÛÛ™š\›X][Ûˆ[™Y˜][\XÚ\[˜[Y\ËˆH™Y™\™YHX™[›İÈ™XYÈĞÒT’KƒB‹H[\›İ™Y]Y[ÈY™™\š[™È[™XÚ[™Ëˆ[™›ÚY\™›Ü›\È\Ü^H›ØÙ\ÜÚ[™ÈÙ\\˜][Hœ›ÛHHØ[YKØ]Y[È™XYÈ™YXÙHİY][K\Ûİ[™[\œ\[ÛœÈØ]\ÙYHÛİÈ™[™\š[™ËƒB‹HXYÛ›ÜİXÈ™\ÜÈ[™[Z[™ËÚ[œ]Ø]Y[ÈY]šXÜÈ›Üˆ[™\İYØ][™È™[XZ[š[™È\ÜİY\ËƒBƒBˆÈÈØ]™\Ë[œİ[][Ûˆ[™™[X\Ù\ÃBƒB‹Hš]™HØ]™HÛİÈ\ˆY][Û‹XXÚ™]Z[š[™È]È™XÙY[™È˜XÚİ\È[™›ÚYØ]™H[\ÜÙ^ÜƒB‹HÚ[™İÜÈ\İ[˜][Û‹Y›Û\ˆÙ[Xİ[Ûˆ™[XZ[œÈš\ÚX›HÚ[ˆ\Ü˜Y[™ËƒB‹HÚ[™Ú[™ÈH™YÚ\İ\™YÚ[™İÜÈ[œİ[][Ûˆ\™XİÜHÛÜY\ÈØ]™\Ë˜XÚİ\Ë\Ü^HÙ][™ÜÈ[™H]HXÚËˆÛİ\˜ÙHš[\È™[XZ[ˆ[Xİˆ^\İ[™È\İ[˜][Ûˆš[\È\™H™\Ù\™YÈÛÛ™›Xİ[™ÈÛš[\È\™HÙ\[™\ˆ™]š[İ\ËZ[œİ[][Û‹Y]KƒB‹HHÚ\™Y™\œÚ[ÛˆKŒH›ÜˆHØ[YKÚ[™İÜÈ[œİ[\œÈ[™[™›ÚYTÜËÚ][™Û\Ú[œİ[][Û‹ÜÙ]\İZY\È[™ÚXÚÜİ[\ËƒB‹HÛ›H
+Š•Ú]İ]T“ÓJŠˆXÚØYÙ\È\™H\İšX]YÛˆ\ÈÚ]Xˆ™\ÜÚ]ÜKˆ\Ù\œÈİ\H›İİ\ÜYÜšYÚ[˜[ÔÈNMÈTˆ\ÚÈ[XYÙ\È\š[™ÈÚ[™İÜÈ[œİ[][ÛˆÜˆ[™›ÚYš\œİ[][˜ÚÙ]\ˆ›È[ZYØHÚXÚÜİ\“ÓHÜˆ[][]Üˆ\È™\]Z\™YƒBƒB‘[ÛÛ\]][Ûˆ\İ[™Ë[˜ÛY[™È[^˜K][YH[™[˜[K\ÚÛİİ]]Ë™[XZ[œÈÛ™ÛÚ[™Ëˆ\ÈYÙH\ØÜšX™\È[\[Y[Y™X]\™\Ë›İ^]\İ]™H\™Ø\™HÜˆÛÛ\]][ÛˆÙ\YšXØ][Û‹ƒBƒBˆÈÈØÜ™Y[œÚİÃBƒB–ÓÜ[ˆHØÜ™Y[œÚİØ[\WJØÜ™Y[œÚİËÔ‘PQQK›Y
+KƒBƒB•\ÙHØ\\™\ÈÛÛYHœ›ÛHXİX[Ø[YH^Xİ][Ûˆ\Ú[™ÈH™[™\™\ˆ[™Ú[™İÜÈ\Ü^HÛÛ\ÜÚ][Û‹Ø\\™YÙ™œØÜ™Y[‹ˆ^H\™H›İRH[ØÚİ\ËˆÚ[™İÈ›Ü™\œÈ[™[™›ÚYİXÚİ™\›^\È\™H›İ[˜ÛYYƒBƒBˆÈÈÈMH8 %NLŒ0åÈLBƒBˆVÑÓĞSHMWJØÜ™Y[œÚİËÓX]ÚRLMKœ™ÊCBƒBˆÈÈÈ[˜]ÚYHŒNH8 %LŒ0åÈLBƒBˆVÑÓĞSHŒNWJØÜ™Y[œÚİËÓX]ÚRLŒ^Kœ™ÊCBƒBˆÈÈÈİ\\‹][˜]ÚYHÌH8 %Î0åÈLBƒBˆVÑÓĞSHÌWJØÜ™Y[œÚİËĞXİ[Û‹RLÌKœ™ÊCB

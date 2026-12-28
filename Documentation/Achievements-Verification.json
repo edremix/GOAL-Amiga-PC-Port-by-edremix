@@ -1,59 +1,2 @@
-{
-  "version": "1.0.8",
-  "windows_3500_frames_identical_to_107": {
-    "previous": {
-      "run": {
-        "frames": 3500,
-        "instructions": 123940943,
-        "adapters": 1057,
-        "pc": 138130,
-        "status": 0,
-        "copper_moves": 170810,
-        "blits": 41189,
-        "interrupts": 3500
-      },
-      "image_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18"
-    },
-    "current": {
-      "run": {
-        "frames": 3500,
-        "instructions": 123940943,
-        "adapters": 1057,
-        "pc": 138130,
-        "status": 0,
-        "copper_moves": 170810,
-        "blits": 41189,
-        "interrupts": 3500
-      },
-      "image_sha256": "fea076b7c377d3ec984346bac20f96532ba6ae608b83ba6fa8363187ac593e18"
-    }
-  },
-  "windows_headless_achievement_protection": true,
-  "windows_prepare_and_legacy_start": true,
-  "android_session_policy_checks": 17,
-  "shared_observer_checks": 22,
-  "android_native_owner_with_real_sdk_on_windows_host": {
-    "frames": 3500,
-    "pcm_samples_per_field": 1764,
-    "deterministic_save_resume_memory_pixels_pcm": true,
-    "automated_awards": false,
-    "disconnect_preserves_game_state": true
-  },
-  "android_audio_pipeline_regression": true,
-  "android_arm64_build": true,
-  "android_manifest": {
-    "package": "de.edremix.goal",
-    "versionCode": 108,
-    "versionName": "1.0.8",
-    "new_permission": "android.permission.INTERNET (SDK local loopback connection)"
-  },
-  "previous_android_signer_retained": true,
-  "android_certificate_sha256": "b393d1c49342c6ead8f5d27915849b71830815cf4354996b8b8f483b4b7ae5ea",
-  "native_16kb_alignment": true,
-  "apk_rom_free_audit": true,
-  "sdk_commit": "e4646fba61fe46442ccbc87c1690a74dd9b73de5",
-  "physical_android_device_tested": false,
-  "android_launcher_tcp_toasts_tested": false,
-  "live_account_sync_tested": false,
-  "public_set_enabled": false
-}
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^ÃBˆ™\œÚ[ÛˆˆŒKŒH‹BˆÚ[™İÜ×ÌÍLÙœ˜[Y\×ÚY[XØ[İ×ÌLÈˆÃBˆœ™]š[İ\ÈˆÃBˆœ[ˆˆÃBˆ™œ˜[Y\ÈˆÍLBˆš[œİXİ[ÛœÈˆLŒÎMMËBˆ˜Y\\œÈˆLMËBˆœÈˆLÎLÌBˆœİ]\ÈˆBˆ˜ÛÜ\—Û[İ™\ÈˆMÌLBˆ˜›]ÈˆLNKBˆš[\œ\ÈˆÍLBˆKBˆš[XYÙWÜÚLMˆˆ™™XLÍ˜ØÌÍÍÙÙXÎNÍ˜˜XÌŒMLÌ˜˜M˜YMŒØ˜M™˜NÍŒÌNØXÍNLÙLNƒBˆKBˆ˜İ\œ™[ˆÃBˆœ[ˆˆÃBˆ™œ˜[Y\ÈˆÍLBˆš[œİXİ[ÛœÈˆLŒÎMMËBˆ˜Y\\œÈˆLMËBˆœÈˆLÎLÌBˆœİ]\ÈˆBˆ˜ÛÜ\—Û[İ™\ÈˆMÌLBˆ˜›]ÈˆLNKBˆš[\œ\ÈˆÍLBˆKBˆš[XYÙWÜÚLMˆˆ™™XLÍ˜ØÌÍÍÙÙXÎNÍ˜˜XÌŒMLÌ˜˜M˜YMŒØ˜M™˜NÍŒÌNØXÍNLÙLNƒBˆCBˆKBˆÚ[™İÜ×ÚXY\Ü×ØXÚY]™[Y[Ü›İXİ[ÛˆˆYKBˆÚ[™İÜ×Ü™\\™WØ[™ÛYØXŞWÜİ\ˆYKBˆ˜[™›ÚYÜÙ\ÜÚ[Û—ÜÛXŞWØÚXÚÜÈˆMËBˆœÚ\™YÛØœÙ\™\—ØÚXÚÜÈˆŒ‹Bˆ˜ÛÛ›ÛYÛÜšYÚ[˜[ØÛÙWØÛÛ\]][Û—ØÚXÚÜÈˆÍKBˆ˜[™›ÚYÛ˜]]™WÛİÛ™\—İÚ]Ü™X[ÜÙ×ÛÛ—İÚ[™İÜ×ÚÜİˆÃBˆ™œ˜[Y\ÈˆÍLBˆœÛWÜØ[\\×Ü\—ÙšY[ˆMÍBˆ™]\›Z[š\İX×ÜØ]™WÜ™\İ[YWÛY[[ÜWÜ^[×ÜÛHˆYKBˆ˜]]ÛX]YØ]Ø\™Èˆ˜[ÙKBˆ™\ØÛÛ›™XİÜ™\Ù\™\×ÙØ[YWÜİ]HˆYCBˆKBˆ˜[™›ÚYØ]Y[×Ü\[[™WÜ™YÜ™\ÜÚ[ÛˆˆYKBˆ˜[™›ÚYØ\›MØZ[ˆYKBˆ˜[™›ÚYÛX[šY™\İˆÃBˆœXÚØYÙHˆ™K™Y™[Z^™ÛØ[‹Bˆ™\œÚ[ÛÛÙHˆLKBˆ™\œÚ[Û“˜[YHˆŒKŒH‹Bˆ›™]×Ü\›Z\ÜÚ[Ûˆˆ˜[™›ÚYœ\›Z\ÜÚ[Û‹’S•T“‘U
+ÑÈØØ[ÛÜ˜XÚÈÛÛ›™Xİ[ÛŠHƒBˆKBˆœ™]š[İ\×Ø[™›ÚYÜÚYÛ™\—Ü™]Z[™YˆYKBˆ˜[™›ÚYØÙ\YšXØ]WÜÚLMˆˆ˜ŒÎLÙXÍLÍ˜Í™XYYÎLMNXÌNÌMXÙÍMNM˜ØØYMYXH‹Bˆ›˜]]™WÌMšØ—Ø[YÛ›Y[ˆYKBˆ˜\×Ü›ÛWÙœ™YWØ]Y]ˆYKBˆœÙ×ØÛÛ[Z]ˆ™M™˜˜MŒY™M˜ØØ˜ÎØÌMLMÍXÌÙMH‹Bˆœ\ÚXØ[Ø[™›ÚYÙ]šXÙWİ\İYˆ˜[ÙKBˆ˜[™›ÚYÛ][˜Ú\—İÜİØ\İ×İ\İYˆ˜[ÙKBˆ›]™WØXØÛİ[ÜŞ[˜×İ\İYˆ˜[ÙKBˆœX›X×ÜÙ]Ù[˜X›Yˆ˜[ÙCBŸCB

@@ -1,150 +1,243 @@
---- a/startup/video_main.cpp
-+++ b/startup/video_main.cpp
-@@ -19,6 +19,8 @@
- #include "data_overrides.hpp"
- #include "readable_hud.hpp"
- #include "localization_fix.hpp"
-+#include "launcher_support.hpp"
-+#include "achievement_session.hpp"
- #include "../android/native/human_name_input.hpp"
- #include "name_entry_windows.hpp"
- #include <functional>
-@@ -142,6 +144,8 @@
- }
- int wmain(int argc,wchar_t** argv){
-  try{
-+  auto launcher=GoalLauncher::options(argc,argv);
-+  if(launcher.prepare)return GoalLauncher::prepare(launcher);
-   fs::path exe_dir=fs::absolute(argv[0]).parent_path();
-   fs::path root=fs::exists(exe_dir/L"original/disk1/master.dex")?exe_dir:exe_dir.parent_path(),output,input_script,wav_path;
-   std::map<uint32_t,std::array<uint32_t,3>> scripted_input;
-@@ -165,25 +169,36 @@
-   if(menu_mode&&!fire_frame&&!resume_saved)fire_frame=100;
-   if(!headless&&!max_frames&&!menu_mode)max_frames=1500;
-   bool classic=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--classic")classic=true;
-+  fs::path user_root=launcher.explicit_data?launcher.data:root;
-+  if(launcher.explicit_data||fs::exists(launcher.data/L"game-data/original/disk1/master.dex")){root=launcher.data/L"game-data";user_root=launcher.data;}
-+  if(!fs::exists(root/L"original/disk1/master.dex")&&!headless){
-+   if(launcher.managed)throw std::runtime_error("Game data is missing. Run Easy Setup in RecompLauncher.");
-+   if(!GoalLauncher::pick(launcher.disc1,L"Goal! v1.1 SPS 1817 - select Disc 1 IPF")||!GoalLauncher::pick(launcher.disc2,L"Goal! v1.1 SPS 1817 - select Disc 2 IPF"))return 0;
-+   if(GoalLauncher::prepare(launcher))throw std::runtime_error("The game images could not be imported. Select both supported SPS 1817 discs.");
-+   root=launcher.data/L"game-data";user_root=launcher.data;
-+  }
-+  if(launcher.explicit_data)fs::create_directories(user_root);
-+  std::ofstream launcher_log;if(launcher.explicit_data){fs::create_directories(user_root/L"logs");std::error_code ec;fs::remove(user_root/L"logs/goal.previous.log",ec);if(fs::exists(user_root/L"logs/goal.log"))fs::rename(user_root/L"logs/goal.log",user_root/L"logs/goal.previous.log");launcher_log.open(user_root/L"logs/goal.log");launcher_log<<"GOAL! 1.0.8 session started\n";launcher_log.flush();}
-   bool use_modern=!classic&&fs::exists(root/L"modern/disk1.adf");
--  display_config=fs::absolute(root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
-+  display_config=fs::absolute(user_root/L"Anzeige.ini");aspect=GetPrivateProfileIntW(L"Anzeige",L"Format",1,display_config.c_str())%6;hd_graphics=GetPrivateProfileIntW(L"Anzeige",L"HD",1,display_config.c_str())!=0;
-   active_slot=GetPrivateProfileIntW(L"Anzeige",L"Slot",0,display_config.c_str())%5;volume=std::min(100u,GetPrivateProfileIntW(L"Anzeige",L"Volume",100,display_config.c_str()));stick_deadzone=std::clamp(GetPrivateProfileIntW(L"Anzeige",L"Deadzone",24,display_config.c_str()),15u,40u);readable_hud=GetPrivateProfileIntW(L"Anzeige",L"HUD",1,display_config.c_str())!=0;
--  auto save_path=[&](){return root/save_slot_name(use_modern,active_slot);};
-+  auto save_path=[&](){return user_root/save_slot_name(use_modern,active_slot);};
-   auto original=read_file(use_modern&&fs::exists(root/L"modern/master.dex")?root/L"modern/master.dex":root/L"original/disk1/master.dex"),disk1=read_file(use_modern?root/L"modern/disk1.adf":root/L"original/sector-images/disk1.adf"),disk2=read_file(root/L"original/sector-images/disk2.partial.bin"),valid1=read_file(root/L"original/sector-images/disk1.valid"),valid2=read_file(root/L"original/sector-images/disk2.valid");
-   if(original.size()!=161654||disk1.size()!=901120||disk2.size()!=901120||valid1.size()!=1760||valid2.size()!=1760)throw std::runtime_error("unsupported input geometry/version");
-   GoalLocale::disk(disk1);
--  bool custom_data=false;if(use_modern&&fs::exists(root/L"Datenpaket.csv"))custom_data=GoalData::apply(read_file(root/L"Datenpaket.csv"),original,disk1);
-+  bool custom_data=false;if(use_modern&&fs::exists(user_root/L"Datenpaket.csv"))custom_data=GoalData::apply(read_file(user_root/L"Datenpaket.csv"),original,disk1);
-+  GoalAchievements::Session achievements(!headless&&input_script.empty(),custom_data);
-   if((custom_data||!fs::exists(use_modern?root/L"modern/Anstoss.goal":root/L"start/Anstoss.goal"))&&quick_start){quick_start=false;fire_frame=100;const uint32_t events[][3]={{950,768,255},{986,0,255},{990,0,127},{994,0,255},{1120,1,255},{1140,0,255},{1145,0,127},{1149,0,255},{1320,3,255},{1338,0,255},{1340,1,255},{1370,0,255},{1375,0,127},{1379,0,255},{1480,3,255},{1511,0,255},{1515,0,127},{1519,0,255},{1675,0,127},{1700,0,255}};for(auto& e:events)scripted_input[e[0]]={0,e[1],e[2]};}
-   std::vector<uint8_t> memory(0x1000000,0),pixels(320*256*3,0);std::copy(original.begin()+0x22,original.begin()+0x22+0x25b80,memory.begin()+0x5900);
-   CPU cpu{};cpu.pc=0x5900;cpu.sr=0x2700;cpu.a[7]=0x7f000;Devices d{};d.profile=2;d.dma=0x650;d.ciaa[0]=255;d.ciaa[2]=3;
-   Host host{{disk1.data(),disk2.data()},{valid1.data(),valid2.data()},{uint32_t(disk1.size()),uint32_t(disk2.size())},0};Video video{};video.pixels=pixels.data();input_video=&video;
--  if(quick_start)restore_original_state(cpu,d,host,video,memory,pixels,read_file(use_modern?root/L"modern/Anstoss.goal":root/L"start/Anstoss.goal"));
-+  if(quick_start){restore_original_state(cpu,d,host,video,memory,pixels,read_file(use_modern?root/L"modern/Anstoss.goal":root/L"start/Anstoss.goal"));achievements.observer.loaded();}
-   GoalLocale::state(memory);
-   uint32_t initial_frame=video.frames;
-   for(unsigned p=0;p<320*256;p++)display[p]=(uint32_t(pixels[p*3])<<16)|(uint32_t(pixels[p*3+1])<<8)|pixels[p*3+2];
-   PaulaAudio audio;
-   HumanNames::Keyboard name_keyboard;uint32_t last_name_token=0;bool name_release_gate=false;
--  if(resume_saved){restore_saved_game(cpu,d,host,video,memory,pixels,audio,read_saved_game(load_backup?backup_save_path(save_path()):save_path()));GoalLocale::state(memory);initial_frame=video.frames;
-+  if(resume_saved){restore_saved_game(cpu,d,host,video,memory,pixels,audio,read_saved_game(load_backup?backup_save_path(save_path()):save_path()));achievements.observer.loaded();GoalLocale::state(memory);initial_frame=video.frames;
-    for(unsigned p=0;p<320*256;p++)display[p]=(uint32_t(pixels[p*3])<<16)|(uint32_t(pixels[p*3+1])<<8)|pixels[p*3+2];}
-   WindowsAudio speaker;speaker.set_volume(volume);bool sound=!headless&&!mute&&speaker.open(),mix=sound||!wav_path.empty();
-   std::ofstream wav;uint32_t wav_bytes=0;
-@@ -198,7 +213,7 @@
-   };apply_input(initial_frame);
-   HINSTANCE instance=GetModuleHandleW(nullptr);
-   if(!headless){WNDCLASSW cls{};cls.lpfnWndProc=procedure;cls.hInstance=instance;cls.lpszClassName=L"GoalOriginalVideo";cls.hIcon=LoadIconW(instance,MAKEINTRESOURCEW(101));cls.hCursor=LoadCursor(nullptr,IDC_ARROW);RegisterClassW(&cls);
--   window=CreateWindowW(cls.lpszClassName,L"Goal! - Windows (Gamepad)",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,672,570,nullptr,nullptr,instance,nullptr);gamepads=std::make_unique<WindowsGamepads>(window);gamepads->set_deadzone(stick_deadzone);SetWindowLongPtrW(window,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(gamepads.get()));ShowWindow(window,SW_SHOW);SetForegroundWindow(window);SetFocus(window);
-+   window=CreateWindowW(cls.lpszClassName,L"Goal! - Windows (Gamepad)",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,672,570,nullptr,nullptr,instance,nullptr);gamepads=std::make_unique<WindowsGamepads>(window);gamepads->set_deadzone(stick_deadzone);SetWindowLongPtrW(window,GWLP_USERDATA,reinterpret_cast<LONG_PTR>(gamepads.get()));ShowWindow(window,SW_SHOW);if(launcher.managed&&GoalLauncher::environment(L"RECOMPLAUNCHER_MODE")==L"bigpicture")fullscreen.toggle(window);SetForegroundWindow(window);SetFocus(window);
-   }
-   uint64_t instructions=0,adapters=0;uint32_t frame=initial_frame;std::unique_ptr<FramePacer> pacing;if(window)pacing=std::make_unique<FramePacer>();int stop=0;
-   using Clock=std::chrono::steady_clock;auto field_begin=Clock::now(),last_submit=field_begin;FrameStats performance;
-@@ -206,7 +221,7 @@
-   auto save_load=[&](bool loading){
-       if(loading){
-        name_keyboard.clear();last_name_token=0;
--       restore_saved_game(cpu,d,host,video,memory,pixels,audio,read_saved_game(load_backup?backup_save_path(save_path()):save_path()));GoalLocale::state(memory);
-+       restore_saved_game(cpu,d,host,video,memory,pixels,audio,read_saved_game(load_backup?backup_save_path(save_path()):save_path()));achievements.observer.loaded();GoalLocale::state(memory);
-        frame=video.frames;initial_frame=frame;scripted_input.clear();fire_frame=0;history.clear();apply_input(frame);
-        for(unsigned p=0;p<320*256;p++)display[p]=(uint32_t(pixels[p*3])<<16)|(uint32_t(pixels[p*3+1])<<8)|pixels[p*3+2];
-        InvalidateRect(window,nullptr,FALSE);UpdateWindow(window);
-@@ -218,10 +233,11 @@
-   };
-   uint64_t step_limit=(uint64_t(max_frames)+1)*40000;
-   for(uint64_t steps=0;(!headless||steps<step_limit)&&!closed;steps++){
-+   if(achievements.tracking())achievements.observer.before(cpu,memory);
-    uint32_t before=cpu.pc;int status=step_audio(&cpu,memory.data(),uint32_t(memory.size()),&d,&host,&video,mix?&audio:nullptr);
-    if(status){std::cout<<"STOP status="<<status<<" PC=0x"<<std::hex<<cpu.pc<<" I/O=0x"<<d.blocked_address<<std::dec<<" error="<<last_error()<<"\n";stop=status;break;}
-    if(before==0x238ba||before==0x2631c)adapters++;else instructions++;
--   if(video.frames!=frame){frame=video.frames;
-+   if(video.frames!=frame){frame=video.frames;if(achievements.tracking())achievements.observer.frame(memory);
-     auto ready=Clock::now();double compute_ms=ms(ready-field_begin);
-     speaker.set_volume(volume);if(mix){if(wav.is_open()){wav.write(reinterpret_cast<const char*>(audio.pcm.data()),audio.pcm.size()*2);wav_bytes+=uint32_t(audio.pcm.size()*2);}if(sound&&!speaker.write(audio.pcm)){sound=false;mix=wav.is_open();if(window)SetWindowTextW(window,L"Goal! - Audioausgabe nicht verfuegbar");}audio.pcm.clear();}
-     double audio_ms=ms(Clock::now()-ready);
-@@ -230,7 +246,7 @@
-     if(!output.empty()&&capture_every&&frame%capture_every==0){std::wostringstream name;name<<L"native-frame-"<<std::setfill(L'0')<<std::setw(4)<<frame<<L".bmp";bmp(output/name.str(),pixels.data());}
-     if(frame%100==0)std::cout<<"Frame "<<frame<<", instructions "<<instructions<<", PC 0x"<<std::hex<<cpu.pc<<std::dec<<"\n";
-     if(window){MSG message;while(PeekMessageW(&message,nullptr,0,0,PM_REMOVE)){TranslateMessage(&message);DispatchMessageW(&message);}auto submitted=Clock::now();performance.add(compute_ms,audio_ms,ms(submitted-last_submit));last_submit=submitted;pacing->wait(frame-initial_frame);}
--    auto input_begin=Clock::now();if(window)current_controls=poll_controls(window,gamepads.get());apply_input(frame);performance.add_input(ms(Clock::now()-input_begin));
-+    auto input_begin=Clock::now();if(window)current_controls=poll_controls(window,gamepads.get());apply_input(frame);if(window&&desktop_manual_input(frame,!scripted_input.empty(),scripted_input.empty()?0:scripted_input.rbegin()->first))achievements.observer.input(current_controls.left||current_controls.right||current_controls.up||current_controls.down||current_controls.fire);performance.add_input(ms(Clock::now()-input_begin));
-     if(name_release_gate&&controls_neutral(current_controls))name_release_gate=false;
-     auto name_token=HumanNames::active(cpu,memory);
-     if(!name_token)last_name_token=0;
-@@ -268,8 +284,8 @@
-      pacing=std::make_unique<FramePacer>();initial_frame=frame;last_submit=Clock::now();performance=FrameStats{};
-     }
-     if(window&&report_requested){
--     report_requested=false;fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");
--     if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.5");}
-+     report_requested=false;fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.8");
-+     if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,0,"1.0.8");}
-      if(saved)speaker.write_metrics(report/L"audio.json");
-      if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
-      std::wstring message=saved?L"Zustandsbericht gespeichert:\n"+report.wstring():L"Der Bericht konnte nicht gespeichert werden.";
-@@ -303,8 +319,8 @@
-   }
-   std::cout<<"Frames="<<video.frames<<" Original instructions="<<instructions<<" adapters="<<adapters<<"\n";
-   if(window&&stop){
--   fs::path report=root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");
--   if(!saved){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.5");}
-+   fs::path report=user_root/L"Fehlerbericht";bool saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.8");
-+   if(!saved&&!launcher.explicit_data){report=fs::temp_directory_path()/L"Goal-Fehlerbericht";saved=write_failure_report(report,cpu,d,host,video,memory,pixels,history,stop,"1.0.8");}
-    if(saved)speaker.write_metrics(report/L"audio.json");
-    if(saved){performance.write(report/L"timing.json");if(gamepads)gamepads->write_metrics(report/L"input.json");}
-    auto detail=halt_description(stop,cpu.pc);std::wstring code(detail.begin(),detail.end());
-@@ -313,6 +329,7 @@
-    MessageBoxW(window,message.c_str(),L"Goal! - Fehlerbericht",MB_OK|MB_ICONINFORMATION);
-   }
-   if(window&&!closed){MSG message;while(GetMessageW(&message,nullptr,0,0)>0){TranslateMessage(&message);DispatchMessageW(&message);}}
-+  if(launcher_log){launcher_log<<"Session ended: status="<<stop<<" frame="<<video.frames<<"\n";launcher_log.flush();}
-   return stop?1:0;
-- }catch(const std::exception& e){std::cerr<<e.what()<<"\n";bool headless=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--headless")headless=true;if(!headless)MessageBoxA(nullptr,e.what(),"Goal! - Start nicht moeglich",MB_OK|MB_ICONINFORMATION);return 1;}
--}
-+ }catch(const std::exception& e){std::cerr<<e.what()<<"\n";bool headless=false;for(int i=1;i<argc;i++)if(std::wstring(argv[i])==L"--headless"||std::wstring(argv[i])==L"--prepare")headless=true;if(!headless)MessageBoxA(nullptr,e.what(),"Goal! - Start nicht moeglich",MB_OK|MB_ICONINFORMATION);return 1;}
-+}
---- a/startup/video_window.cpp
-+++ b/startup/video_window.cpp
-@@ -1,8 +1,12 @@
- #define NOMINMAX
- #include <windows.h>
- #include <shellapi.h>
-+#include <iostream>
-+#include <streambuf>
-+struct HostOutput : std::streambuf {HANDLE handle; explicit HostOutput(DWORD id):handle(GetStdHandle(id)){} std::streamsize xsputn(const char* p,std::streamsize n)override{DWORD written=0;if(handle&&handle!=INVALID_HANDLE_VALUE)WriteFile(handle,p,DWORD(n),&written,nullptr);return n;} int overflow(int c)override{if(c!=traits_type::eof()){char ch=char(c);xsputn(&ch,1);}return c;} };
- int wmain(int,wchar_t**);
- int WINAPI wWinMain(HINSTANCE,HINSTANCE,PWSTR,int){
-+ HostOutput output(STD_OUTPUT_HANDLE),errors(STD_ERROR_HANDLE);auto oldOut=std::cout.rdbuf(&output),oldErr=std::cerr.rdbuf(&errors);
-  int argc=0;wchar_t** argv=CommandLineToArgvW(GetCommandLineW(),&argc);
-- if(!argv)return 1;int result=wmain(argc,argv);LocalFree(argv);return result;
-+ if(!argv)return 1;int result=wmain(argc,argv);LocalFree(argv);std::cout.rdbuf(oldOut);std::cerr.rdbuf(oldErr);return result;
- }
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çKKKHKÜİ\\İšY[×ÛXZ[‹˜ÜBŠÊÊÈ‹Üİ\\İšY[×ÛXZ[‹˜ÜBLNKˆ
+ÌNKBˆÚ[˜ÛYH™]WÛİ™\œšY\ËšƒBˆÚ[˜ÛYHœ™XYX›WÚYšƒBˆÚ[˜ÛYH›ØØ[^˜][Û—Ùš^šƒBŠÈÚ[˜ÛYH›][˜Ú\—Üİ\ÜšƒBŠÈÚ[˜ÛYH˜XÚY]™[Y[ÜÙ\ÜÚ[Û‹šƒBˆÚ[˜ÛYH‹‹‹Ø[™›ÚYÛ˜]]™KÚ[X[—Û˜[YWÚ[œ]šƒBˆÚ[˜ÛYH›˜[YWÙ[WİÚ[™İÜËšƒBˆÚ[˜ÛYH[˜İ[Û˜[ƒBLM‹ˆ
+ÌMBˆCBˆ[ÛXZ[Š[\™ØËØÚ\—İ
+Šˆ\™İŠ^ÃBˆ^ÃBŠÈ]]È][˜Ú\QÛØ[][˜Ú\›Ü[ÛœÊ\™ØË\™İŠNÃBŠÈYŠ][˜Ú\‹œ™\\™J\™]\›ˆÛØ[][˜Ú\œ™\\™J][˜Ú\ŠNÃBˆœÎœ]^WÙ\YœÎ˜XœÛÛ]J\™İ–ÌJKœ\™[Ü]
+
+NÃBˆœÎœ]›ÛİYœÎ™^\İÊ^WÙ\‹Ó›ÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^ŠOÙ^WÙ\™^WÙ\‹œ\™[Ü]
+
+Kİ]][œ]ÜØÜš\Ø]—Ü]ÃBˆİ›X\Z[Ì—İİ˜\œ˜^OZ[Ì—İÏˆØÜš\YÚ[œ]ÃBLMKH
+ÌMKÍˆBˆYŠY[WÛ[ÙI‰ˆYš\™WÙœ˜[YI‰ˆ\™\İ[YWÜØ]™Y
+Yš\™WÙœ˜[YOLLÃBˆYŠZXY\ÜÉ‰ˆ[X^Ùœ˜[Y\É‰ˆ[Y[WÛ[ÙJ[X^Ùœ˜[Y\ÏLMLÃBˆ›ÛÛÛ\ÜÚXÏY˜[ÙNÙ›ÜŠ[OLNÚO\™ØÎÚJÊÊZYŠİÜİš[™Ê\™İ–ÚWJOOS‹KXÛ\ÜÚXÈŠXÛ\ÜÚXÏ]YNÃBŠÈœÎœ]\Ù\—Ü›Ûİ[][˜Ú\‹™^XÚ]Ù]OÛ][˜Ú\‹™]Nœ›ÛİÃBŠÈYŠ][˜Ú\‹™^XÚ]Ù]_œÎ™^\İÊ][˜Ú\‹™]KÓ™Ø[YKY]KÛÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^ŠJ^Ü›Ûİ[][˜Ú\‹™]KÓ™Ø[YKY]Hİ\Ù\—Ü›Ûİ[][˜Ú\‹™]NßCBŠÈYŠYœÎ™^\İÊ›ÛİÓ›ÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^ŠI‰ˆZXY\ÜÊ^ÃBŠÈYŠ][˜Ú\‹›X[˜YÙY
+]›İÈİœ[[YWÙ\œ›ÜŠ‘Ø[YH]H\ÈZ\ÜÚ[™Ëˆ[ˆX\ŞHÙ]\[ˆ™XÛÛ\][˜Ú\‹ˆŠNÃBŠÈYŠQÛØ[][˜Ú\œXÚÊ][˜Ú\‹™\ØÌK‘ÛØ[HŒKŒHÔÈNMÈHÙ[Xİ\ØÈHTˆŠ_QÛØ[][˜Ú\œXÚÊ][˜Ú\‹™\ØÌ‹‘ÛØ[HŒKŒHÔÈNMÈHÙ[Xİ\ØÈˆTˆŠJ\™]\›ˆÃBŠÈYŠÛØ[][˜Ú\œ™\\™J][˜Ú\ŠJ]›İÈİœ[[YWÙ\œ›ÜŠ•HØ[YH[XYÙ\ÈÛİ[›İ™H[\ÜYˆÙ[Xİ›İİ\ÜYÔÈNMÈ\ØÜËˆŠNÃBŠÈ›Ûİ[][˜Ú\‹™]KÓ™Ø[YKY]Hİ\Ù\—Ü›Ûİ[][˜Ú\‹™]NÃBŠÈCBŠÈYŠ][˜Ú\‹™^XÚ]Ù]JYœÎ˜Ü™X]WÙ\™XİÜšY\Ê\Ù\—Ü›Ûİ
+NÃBŠÈİ›Ùœİ™X[H][˜Ú\—ÛÙÎÚYŠ][˜Ú\‹™^XÚ]Ù]J^ÙœÎ˜Ü™X]WÙ\™XİÜšY\Ê\Ù\—Ü›ÛİÓ›ÙÜÈŠNÜİ™\œ›Ü—ØÛÙHXÎÙœÎœ™[[İ™J\Ù\—Ü›ÛİÓ›ÙÜËÙÛØ[œ™]š[İ\Ë›ÙÈ‹XÊNÚYŠœÎ™^\İÊ\Ù\—Ü›ÛİÓ›ÙÜËÙÛØ[›ÙÈŠJYœÎœ™[˜[YJ\Ù\—Ü›ÛİÓ›ÙÜËÙÛØ[›ÙÈ‹\Ù\—Ü›ÛİÓ›ÙÜËÙÛØ[œ™]š[İ\Ë›ÙÈŠNÛ][˜Ú\—ÛÙË›Ü[Š\Ù\—Ü›ÛİÓ›ÙÜËÙÛØ[›ÙÈŠNÛ][˜Ú\—ÛÙÏ‘ÓĞSHKŒHÙ\ÜÚ[Ûˆİ\YˆÛ][˜Ú\—ÛÙË™›\Ú
+
+NßCBˆ›ÛÛ\ÙWÛ[Ù\›HXÛ\ÜÚXÉ‰™œÎ™^\İÊ›ÛİÓ›[Ù\›‹Ù\ÚÌK˜YˆŠNÃB‹H\Ü^WØÛÛ™šYÏYœÎ˜XœÛÛ]J›ÛİÓ[™ZYÙKš[šHŠNØ\ÜXİQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹‘›Ü›X]‹K\Ü^WØÛÛ™šYË˜×ÜİŠ
+JIMÚÙÜ˜\XÜÏQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹’‹K\Ü^WØÛÛ™šYË˜×ÜİŠ
+JHOLÃBŠÈ\Ü^WØÛÛ™šYÏYœÎ˜XœÛÛ]J\Ù\—Ü›ÛİÓ[™ZYÙKš[šHŠNØ\ÜXİQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹‘›Ü›X]‹K\Ü^WØÛÛ™šYË˜×ÜİŠ
+JIMÚÙÜ˜\XÜÏQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹’‹K\Ü^WØÛÛ™šYË˜×ÜİŠ
+JHOLÃBˆXİ]™WÜÛİQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹”Ûİ‹\Ü^WØÛÛ™šYË˜×ÜİŠ
+JIMNİ›Û[YO\İ›Z[ŠLKÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹•›Û[YH‹L\Ü^WØÛÛ™šYË˜×ÜİŠ
+JJNÜİXÚ×ÙXY›Û™O\İ˜Û[\
+Ù]š]˜]T›Ùš[R[Ê[™ZYÙH‹‘XY›Û™H‹\Ü^WØÛÛ™šYË˜×ÜİŠ
+JKM]KJNÜ™XYX›WÚYQÙ]š]˜]T›Ùš[R[Ê[™ZYÙH‹’Q‹K\Ü^WØÛÛ™šYË˜×ÜİŠ
+JHOLÃB‹H]]ÈØ]™WÜ]VÉ—J
+^Ü™]\›ˆ›ÛİÜØ]™WÜÛİÛ˜[YJ\ÙWÛ[Ù\›‹Xİ]™WÜÛİ
+NßNÃBŠÈ]]ÈØ]™WÜ]VÉ—J
+^Ü™]\›ˆ\Ù\—Ü›ÛİÜØ]™WÜÛİÛ˜[YJ\ÙWÛ[Ù\›‹Xİ]™WÜÛİ
+NßNÃBˆ]]ÈÜšYÚ[˜[\™XYÙš[J\ÙWÛ[Ù\›‰‰™œÎ™^\İÊ›ÛİÓ›[Ù\›‹ÛX\İ\‹™^ŠOÜ›ÛİÓ›[Ù\›‹ÛX\İ\‹™^œ›ÛİÓ›ÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^ŠK\ÚÌO\™XYÙš[J\ÙWÛ[Ù\›Ü›ÛİÓ›[Ù\›‹Ù\ÚÌK˜Yˆœ›ÛİÓ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜YˆŠK\ÚÌ\™XYÙš[J›ÛİÓ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹œ\X[˜š[ˆŠK˜[YO\™XYÙš[J›ÛİÓ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜[YŠK˜[Y\™XYÙš[J›ÛİÓ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹˜[YŠNÃBˆYŠÜšYÚ[˜[œÚ^™J
+HOLMŒMM\ÚÌKœÚ^™J
+HONLLLŒ\ÚÌ‹œÚ^™J
+HONLLLŒ˜[YKœÚ^™J
+HOLMÍŒ˜[Y‹œÚ^™J
+HOLMÍŒ
+]›İÈİœ[[YWÙ\œ›ÜŠ[œİ\ÜY[œ]Ù[ÛY]Kİ™\œÚ[ÛˆŠNÃBˆÛØ[ØØ[N™\ÚÊ\ÚÌJNÃB‹H›ÛÛİ\İÛWÙ]OY˜[ÙNÚYŠ\ÙWÛ[Ù\›‰‰™œÎ™^\İÊ›ÛİÓ‘][œZÙ]˜ÜİˆŠJXİ\İÛWÙ]OQÛØ[]N˜\J™XYÙš[J›ÛİÓ‘][œZÙ]˜ÜİˆŠKÜšYÚ[˜[\ÚÌJNÃBŠÈ›ÛÛİ\İÛWÙ]OY˜[ÙNÚYŠ\ÙWÛ[Ù\›‰‰™œÎ™^\İÊ\Ù\—Ü›ÛİÓ‘][œZÙ]˜ÜİˆŠJXİ\İÛWÙ]OQÛØ[]N˜\J™XYÙš[J\Ù\—Ü›ÛİÓ‘][œZÙ]˜ÜİˆŠKÜšYÚ[˜[\ÚÌJNÃBŠÈÛØ[XÚY]™[Y[Î”Ù\ÜÚ[ÛˆXÚY]™[Y[ÊZXY\ÜÉ‰š[œ]ÜØÜš\™[\J
+Kİ\İÛWÙ]JNÃBˆYŠ
+İ\İÛWÙ]_YœÎ™^\İÊ\ÙWÛ[Ù\›Ü›ÛİÓ›[Ù\›‹Ğ[œİÜÜË™ÛØ[œ›ÛİÓœİ\Ğ[œİÜÜË™ÛØ[ŠJI‰œ]ZXÚ×Üİ\
+^Ü]ZXÚ×Üİ\Y˜[ÙNÙš\™WÙœ˜[YOLLØÛÛœİZ[Ì—İ]™[Ö×VÌ×O^ŞÎMLÍM_KÎN‹M_KÎNLLßKÎNMM_KÌLLŒKM_KÌLMM_KÌLMKLßKÌLMKM_KÌLÌŒËM_KÌLÌÎM_KÌLÍKM_KÌLÍÌM_KÌLÍÍKLßKÌLÍÎKM_KÌMËM_KÌMLLKM_KÌMLMKLßKÌMLNKM_KÌMÍKLßKÌMÌM__NÙ›ÜŠ]]ÉˆN™]™[Ê\ØÜš\YÚ[œ]ÙVÌWO^ÌVÌWKVÌ—_NßCBˆİ™XİÜZ[İˆY[[ÜJL
+K^[ÊÌŒ
+ŒMŠŒË
+NÜİ˜ÛÜJÜšYÚ[˜[˜™YÚ[Š
+JÌŒ‹ÜšYÚ[˜[˜™YÚ[Š
+JÌŒŠÌXY[[ÜK˜™YÚ[Š
+JÌNL
+NÃBˆÔHÜ^ßNØÜKœÏLNLØÜKœÜLÌØÜK˜VÍ×OLÙŒÑ]šXÙ\ÈßNÙœ›Ùš[OLÙ™XOLLÙ˜ÚXXVÌOLMNÙ˜ÚXXVÌ—OLÎÃBˆÜİÜİŞÙ\ÚÌK™]J
+K\ÚÌ‹™]J
+_Kİ˜[YK™]J
+K˜[Y‹™]J
+_KİZ[Ì—İ
+\ÚÌKœÚ^™J
+JKZ[Ì—İ
+\ÚÌ‹œÚ^™J
+J_KNÕšY[ÈšY[ŞßNİšY[Ëœ^[Ï\^[Ë™]J
+NÚ[œ]İšY[ÏIšY[ÎÃB‹HYŠ]ZXÚ×Üİ\
+\™\İÜ™WÛÜšYÚ[˜[Üİ]JÜKÜİšY[ËY[[ÜK^[Ë™XYÙš[J\ÙWÛ[Ù\›Ü›ÛİÓ›[Ù\›‹Ğ[œİÜÜË™ÛØ[œ›ÛİÓœİ\Ğ[œİÜÜË™ÛØ[ŠJNÃBŠÈYŠ]ZXÚ×Üİ\
+^Ü™\İÜ™WÛÜšYÚ[˜[Üİ]JÜKÜİšY[ËY[[ÜK^[Ë™XYÙš[J\ÙWÛ[Ù\›Ü›ÛİÓ›[Ù\›‹Ğ[œİÜÜË™ÛØ[œ›ÛİÓœİ\Ğ[œİÜÜË™ÛØ[ŠJNØXÚY]™[Y[Ë›ØœÙ\™\‹›ØYY
+
+NßCBˆÛØ[ØØ[Nœİ]JY[[ÜJNÃBˆZ[Ì—İ[š]X[Ùœ˜[YO]šY[Ë™œ˜[Y\ÎÃBˆ›ÜŠ[œÚYÛ™YLÜÌŒ
+ŒMÜ
+ÊÊY\Ü^VÜOJZ[Ì—İ
+^[ÖÜ
+Œ×JOMŠ_
+Z[Ì—İ
+^[ÖÜ
+ŒÊÌWJO
+_^[ÖÜ
+ŒÊÌ—NÃBˆ][P]Y[È]Y[ÎÃBˆ[X[“˜[Y\Î’Ù^X›Ø\™˜[YWÚÙ^X›Ø\™İZ[Ì—İ\İÛ˜[YWİÚÙ[LØ›ÛÛ˜[YWÜ™[X\ÙWÙØ]OY˜[ÙNÃB‹HYŠ™\İ[YWÜØ]™Y
+^Ü™\İÜ™WÜØ]™YÙØ[YJÜKÜİšY[ËY[[ÜK^[Ë]Y[Ë™XYÜØ]™YÙØ[YJØYØ˜XÚİ\Ø˜XÚİ\ÜØ]™WÜ]
+Ø]™WÜ]
+
+JNœØ]™WÜ]
+
+JJNÑÛØ[ØØ[Nœİ]JY[[ÜJNÚ[š]X[Ùœ˜[YO]šY[Ë™œ˜[Y\ÎÃBŠÈYŠ™\İ[YWÜØ]™Y
+^Ü™\İÜ™WÜØ]™YÙØ[YJÜKÜİšY[ËY[[ÜK^[Ë]Y[Ë™XYÜØ]™YÙØ[YJØYØ˜XÚİ\Ø˜XÚİ\ÜØ]™WÜ]
+Ø]™WÜ]
+
+JNœØ]™WÜ]
+
+JJNØXÚY]™[Y[Ë›ØœÙ\™\‹›ØYY
+
+NÑÛØ[ØØ[Nœİ]JY[[ÜJNÚ[š]X[Ùœ˜[YO]šY[Ë™œ˜[Y\ÎÃBˆ›ÜŠ[œÚYÛ™YLÜÌŒ
+ŒMÜ
+ÊÊY\Ü^VÜOJZ[Ì—İ
+^[ÖÜ
+Œ×JOMŠ_
+Z[Ì—İ
+^[ÖÜ
+ŒÊÌWJO
+_^[ÖÜ
+ŒÊÌ—NßCBˆÚ[™İÜĞ]Y[ÈÜXZÙ\ÜÜXZÙ\‹œÙ]İ›Û[YJ›Û[YJNØ›ÛÛÛİ[™HZXY\ÜÉ‰ˆ[]]I‰œÜXZÙ\‹›Ü[Š
+KZ^\Ûİ[™]Ø]—Ü]™[\J
+NÃBˆİ›Ùœİ™X[HØ]İZ[Ì—İØ]—Ø]\ÏLÃBLNNÈ
+ÌŒLËÈBˆNØ\WÚ[œ]
+[š]X[Ùœ˜[YJNÃBˆS”ÕSÑH[œİ[˜ÙOQÙ][Ù[R[™UÊ[ŠNÃBˆYŠZXY\ÜÊ^ÕÓ‘ÓTÔÕÈÛŞßNØÛË››•Û™›ØÏ\›ØÙY\™NØÛËš[œİ[˜ÙOZ[œİ[˜ÙNØÛË›ŞÛ\ÜÓ˜[YOS‘ÛØ[ÜšYÚ[˜[šY[ÈØÛËšXÛÛSØYXÛÛ•Ê[œİ[˜ÙKPRÑRS•‘TÓÕTÑUÊLJJNØÛËšİ\œÛÜSØYİ\œÛÜŠ[‹Q×ĞT”“ÕÊNÔ™YÚ\İ\Û\ÜÕÊ	˜ÛÊNÃB‹HÚ[™İÏPÜ™X]UÚ[™İÕÊÛË›ŞÛ\ÜÓ˜[YK‘ÛØ[HHÚ[™İÜÈ
+Ø[Y\Y
+H‹Ô×ÓÕ‘T“TQÒS‘ÕËÕ×ÕTÑQQUSÕ×ÕTÑQQUSÌ‹MÌ[‹[‹[œİ[˜ÙK[ŠNÙØ[Y\YÏ\İ›XZÙWİ[š\]YOÚ[™İÜÑØ[Y\YÏŠÚ[™İÊNÙØ[Y\YËOœÙ]ÙXY›Û™JİXÚ×ÙXY›Û™JNÔÙ]Ú[™İÓÛ™Ô•ÊÚ[™İËÕÓÕTÑT‘UK™Z[\œ™]ØØ\İÓ‘×ÔŠØ[Y\YË™Ù]
+
+JJNÔÚİÕÚ[™İÊÚ[™İËÕ×ÔÒÕÊNÔÙ]›Ü™YÜ›İ[™Ú[™İÊÚ[™İÊNÔÙ]›Øİ\ÊÚ[™İÊNÃBŠÈÚ[™İÏPÜ™X]UÚ[™İÕÊÛË›ŞÛ\ÜÓ˜[YK‘ÛØ[HHÚ[™İÜÈ
+Ø[Y\Y
+H‹Ô×ÓÕ‘T“TQÒS‘ÕËÕ×ÕTÑQQUSÕ×ÕTÑQQUSÌ‹MÌ[‹[‹[œİ[˜ÙK[ŠNÙØ[Y\YÏ\İ›XZÙWİ[š\]YOÚ[™İÜÑØ[Y\YÏŠÚ[™İÊNÙØ[Y\YËOœÙ]ÙXY›Û™JİXÚ×ÙXY›Û™JNÔÙ]Ú[™İÓÛ™Ô•ÊÚ[™İËÕÓÕTÑT‘UK™Z[\œ™]ØØ\İÓ‘×ÔŠØ[Y\YË™Ù]
+
+JJNÔÚİÕÚ[™İÊÚ[™İËÕ×ÔÒÕÊNÚYŠ][˜Ú\‹›X[˜YÙY	‰‘ÛØ[][˜Ú\™[š\›Û›Y[
+”‘PÓÓTUSÒT—ÓSÑHŠOOS˜šYÜXİ\™HŠY[ØÜ™Y[‹ÙÙÛJÚ[™İÊNÔÙ]›Ü™YÜ›İ[™Ú[™İÊÚ[™İÊNÔÙ]›Øİ\ÊÚ[™İÊNÃBˆCBˆZ[İ[œİXİ[ÛœÏLY\\œÏLİZ[Ì—İœ˜[YOZ[š]X[Ùœ˜[YNÜİ[š\]YWÜœ˜[YTXÙ\ˆXÚ[™ÎÚYŠÚ[™İÊ\XÚ[™Ï\İ›XZÙWİ[š\]YOœ˜[YTXÙ\Š
+NÚ[İÜLÃBˆ\Ú[™ÈÛØÚÏ\İ˜Ú›Û›ÎœİXYWØÛØÚÎØ]]ÈšY[Ø™YÚ[PÛØÚÎ››İÊ
+K\İÜİX›Z]YšY[Ø™YÚ[Ñœ˜[YTİ]È\™›Ü›X[˜ÙNÃBLŒ‹È
+ÌŒŒKÈBˆ]]ÈØ]™WÛØYVÉ—J›ÛÛØY[™Ê^ÃBˆYŠØY[™Ê^ÃBˆ˜[YWÚÙ^X›Ø\™˜ÛX\Š
+NÛ\İÛ˜[YWİÚÙ[LÃB‹H™\İÜ™WÜØ]™YÙØ[YJÜKÜİšY[ËY[[ÜK^[Ë]Y[Ë™XYÜØ]™YÙØ[YJØYØ˜XÚİ\Ø˜XÚİ\ÜØ]™WÜ]
+Ø]™WÜ]
+
+JNœØ]™WÜ]
+
+JJNÑÛØ[ØØ[Nœİ]JY[[ÜJNÃBŠÈ™\İÜ™WÜØ]™YÙØ[YJÜKÜİšY[ËY[[ÜK^[Ë]Y[Ë™XYÜØ]™YÙØ[YJØYØ˜XÚİ\Ø˜XÚİ\ÜØ]™WÜ]
+Ø]™WÜ]
+
+JNœØ]™WÜ]
+
+JJNØXÚY]™[Y[Ë›ØœÙ\™\‹›ØYY
+
+NÑÛØ[ØØ[Nœİ]JY[[ÜJNÃBˆœ˜[YO]šY[Ë™œ˜[Y\ÎÚ[š]X[Ùœ˜[YOYœ˜[YNÜØÜš\YÚ[œ]˜ÛX\Š
+NÙš\™WÙœ˜[YOLÚ\İÜK˜ÛX\Š
+NØ\WÚ[œ]
+œ˜[YJNÃBˆ›ÜŠ[œÚYÛ™YLÜÌŒ
+ŒMÜ
+ÊÊY\Ü^VÜOJZ[Ì—İ
+^[ÖÜ
+Œ×JOMŠ_
+Z[Ì—İ
+^[ÖÜ
+ŒÊÌWJO
+_^[ÖÜ
+ŒÊÌ—NÃBˆ[˜[Y]T™Xİ
+Ú[™İË[‹SÑJNÕ\]UÚ[™İÊÚ[™İÊNÃBLŒNL
+ÌŒÌËLHBˆNÃBˆZ[İİ\Û[Z]JZ[İ
+X^Ùœ˜[Y\ÊJÌJJÃBˆ›ÜŠZ[İİ\ÏLÊZXY\Üßİ\Ïİ\Û[Z]
+I‰ˆXÛÜÙYÜİ\ÊÊÊ^ÃBŠÈYŠXÚY]™[Y[Ë˜XÚÚ[™Ê
+JXXÚY]™[Y[Ë›ØœÙ\™\‹˜™Y›Ü™JÜKY[[ÜJNÃBˆZ[Ì—İ™Y›Ü™OXÜKœÎÚ[İ]\Ï\İ\Ø]Y[Ê	˜ÜKY[[ÜK™]J
+KZ[Ì—İ
+Y[[ÜKœÚ^™J
+JK	™	šÜİ	šY[ËZ^É˜]Y[Î›[ŠNÃBˆYŠİ]\Ê^Üİ˜Ûİ]”ÕÔİ]\ÏHİ]\ÏˆÏLİš^ÜKœÏˆKÓÏL˜›ØÚÙYØY™\ÜÏİ™XÏˆ\œ›ÜH\İÙ\œ›ÜŠ
+O—ˆÜİÜ\İ]\ÎØœ™XZÎßCBˆYŠ™Y›Ü™OOLŒÎ˜_™Y›Ü™OOLŒÌXÊXY\\œÊÊÎÙ[ÙH[œİXİ[ÛœÊÊÎÃB‹HYŠšY[Ë™œ˜[Y\ÈOYœ˜[YJ^Ùœ˜[YO]šY[Ë™œ˜[Y\ÎÃBŠÈYŠšY[Ë™œ˜[Y\ÈOYœ˜[YJ^Ùœ˜[YO]šY[Ë™œ˜[Y\ÎÚYŠXÚY]™[Y[Ë˜XÚÚ[™Ê
+JXXÚY]™[Y[Ë›ØœÙ\™\‹™œ˜[YJY[[ÜJNÃBˆ]]È™XYOPÛØÚÎ››İÊ
+NÙİX›HÛÛ\]WÛ\Ï[\Ê™XYKYšY[Ø™YÚ[ŠNÃBˆÜXZÙ\‹œÙ]İ›Û[YJ›Û[YJNÚYŠZ^
+^ÚYŠØ]‹š\×ÛÜ[Š
+J^İØ]‹Üš]J™Z[\œ™]ØØ\İÛÛœİÚ\ŠŠ]Y[ËœÛK™]J
+JK]Y[ËœÛKœÚ^™J
+JŒŠNİØ]—Ø]\ÊÏ]Z[Ì—İ
+]Y[ËœÛKœÚ^™J
+JŒŠNßZYŠÛİ[™	‰ˆ\ÜXZÙ\‹Üš]J]Y[ËœÛJJ^ÜÛİ[™Y˜[ÙNÛZ^]Ø]‹š\×ÛÜ[Š
+NÚYŠÚ[™İÊTÙ]Ú[™İÕ^ÊÚ[™İË‘ÛØ[HH]Y[Ø]\ÙØX™HšXÚ™\™YYØ˜\ˆŠNßX]Y[ËœÛK˜ÛX\Š
+NßCBˆİX›H]Y[×Û\Ï[\ÊÛØÚÎ››İÊ
+K\™XYJNÃBLŒÌÈ
+Ì‹ÈBˆYŠ[İ]]™[\J
+I‰˜Ø\\™WÙ]™\I‰™œ˜[YIXØ\\™WÙ]™\OOL
+^ÜİÛÜİš[™Üİ™X[H˜[YNÛ˜[YO›˜]]™KYœ˜[YKHİœÙ]š[
+	Ì	ÊOİœÙ]Ê
+Oœ˜[YO‹˜›\Ø›\
+İ]]Û˜[YKœİŠ
+K^[Ë™]J
+JNßCBˆYŠœ˜[YILLOL
+\İ˜Ûİ]‘œ˜[YHœ˜[YO‹[œİXİ[ÛœÈ[œİXİ[ÛœÏ‹Èİš^ÜKœÏİ™XÏ—ˆÃBˆYŠÚ[™İÊ^ÓTÑÈY\ÜØYÙNİÚ[JYZÓY\ÜØYÙUÊ	›Y\ÜØYÙK[‹WÔ‘SSÕ‘JJ^Õ˜[œÛ]SY\ÜØYÙJ	›Y\ÜØYÙJNÑ\Ü]ÚY\ÜØYÙUÊ	›Y\ÜØYÙJNßX]]ÈİX›Z]YPÛØÚÎ››İÊ
+NÜ\™›Ü›X[˜ÙK˜Y
+ÛÛ\]WÛ\Ë]Y[×Û\Ë\ÊİX›Z]Y[\İÜİX›Z]
+JNÛ\İÜİX›Z]\İX›Z]YÜXÚ[™ËOØZ]
+œ˜[YKZ[š]X[Ùœ˜[YJNßCB‹H]]È[œ]Ø™YÚ[PÛØÚÎ››İÊ
+NÚYŠÚ[™İÊXİ\œ™[ØÛÛ›ÛÏ\ÛØÛÛ›ÛÊÚ[™İËØ[Y\YË™Ù]
+
+JNØ\WÚ[œ]
+œ˜[YJNÜ\™›Ü›X[˜ÙK˜YÚ[œ]
+\ÊÛØÚÎ››İÊ
+KZ[œ]Ø™YÚ[ŠJNÃBŠÈ]]È[œ]Ø™YÚ[PÛØÚÎ››İÊ
+NÚYŠÚ[™İÊXİ\œ™[ØÛÛ›ÛÏ\ÛØÛÛ›ÛÊÚ[™İËØ[Y\YË™Ù]
+
+JNØ\WÚ[œ]
+œ˜[YJNÚYŠÚ[™İÉ‰™\ÚİÜÛX[X[Ú[œ]
+œ˜[YK\ØÜš\YÚ[œ]™[\J
+KØÜš\YÚ[œ]™[\J
+OÌœØÜš\YÚ[œ]œ˜™YÚ[Š
+KO™š\œİ
+JXXÚY]™[Y[Ë›ØœÙ\™\‹š[œ]
+İ\œ™[ØÛÛ›ÛË›Yİ\œ™[ØÛÛ›ÛËœšYÚİ\œ™[ØÛÛ›ÛË\İ\œ™[ØÛÛ›ÛË™İÛŸİ\œ™[ØÛÛ›ÛË™š\™JNÜ\™›Ü›X[˜ÙK˜YÚ[œ]
+\ÊÛØÚÎ››İÊ
+KZ[œ]Ø™YÚ[ŠJNÃBˆYŠ˜[YWÜ™[X\ÙWÙØ]I‰˜ÛÛ›Û×Û™]]˜[
+İ\œ™[ØÛÛ›ÛÊJ[˜[YWÜ™[X\ÙWÙØ]OY˜[ÙNÃBˆ]]È˜[YWİÚÙ[R[X[“˜[Y\Î˜Xİ]™JÜKY[[ÜJNÃBˆYŠ[˜[YWİÚÙ[Š[\İÛ˜[YWİÚÙ[LÃBL
+ÌBˆXÚ[™Ï\İ›XZÙWİ[š\]YOœ˜[YTXÙ\Š
+NÚ[š]X[Ùœ˜[YOYœ˜[YNÛ\İÜİX›Z]PÛØÚÎ››İÊ
+NÜ\™›Ü›X[˜ÙOQœ˜[YTİ]ŞßNÃBˆCBˆYŠÚ[™İÉ‰œ™\ÜÜ™\]Y\İY
+^ÃB‹H™\ÜÜ™\]Y\İYY˜[ÙNÙœÎœ]™\Ü\›ÛİÓ‘™Z\˜™\šXÚØ›ÛÛØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKŒKŒHŠNÃB‹HYŠ\Ø]™Y
+^Ü™\ÜYœÎ[\Ù\™XİÜWÜ]
+
+KÓ‘ÛØ[Q™Z\˜™\šXÚÜØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKŒKŒHŠNßCBŠÈ™\ÜÜ™\]Y\İYY˜[ÙNÙœÎœ]™\Ü]\Ù\—Ü›ÛİÓ‘™Z\˜™\šXÚØ›ÛÛØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKŒKŒHŠNÃBŠÈYŠ\Ø]™Y	‰ˆ[][˜Ú\‹™^XÚ]Ù]J^Ü™\ÜYœÎ[\Ù\™XİÜWÜ]
+
+KÓ‘ÛØ[Q™Z\˜™\šXÚÜØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKŒKŒHŠNßCBˆYŠØ]™Y
+\ÜXZÙ\‹Üš]WÛY]šXÜÊ™\ÜÓ˜]Y[ËšœÛÛˆŠNÃBˆYŠØ]™Y
+^Ü\™›Ü›X[˜ÙKÜš]J™\ÜÓ[Z[™ËšœÛÛˆŠNÚYŠØ[Y\YÊYØ[Y\YËOÜš]WÛY]šXÜÊ™\ÜÓš[œ]šœÛÛˆŠNßCBˆİÜİš[™ÈY\ÜØYÙO\Ø]™YÓ–\İ[™Ø™\šXÚÙ\ÜZXÚ\—ˆŠÜ™\ÜÜİš[™Ê
+N“‘\ˆ™\šXÚÛÛ›HšXÚÙ\ÜZXÚ\Ù\™[‹ˆÃBLÌË
+ÌÌNKBˆCBˆİ˜Ûİ]‘œ˜[Y\ÏHšY[Ë™œ˜[Y\ÏˆÜšYÚ[˜[[œİXİ[ÛœÏH[œİXİ[ÛœÏˆY\\œÏHY\\œÏ—ˆÃBˆYŠÚ[™İÉ‰œİÜ
+^ÃB‹HœÎœ]™\Ü\›ÛİÓ‘™Z\˜™\šXÚØ›ÛÛØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKİÜŒKŒHŠNÃB‹HYŠ\Ø]™Y
+^Ü™\ÜYœÎ[\Ù\™XİÜWÜ]
+
+KÓ‘ÛØ[Q™Z\˜™\šXÚÜØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKİÜŒKŒHŠNßCBŠÈœÎœ]™\Ü]\Ù\—Ü›ÛİÓ‘™Z\˜™\šXÚØ›ÛÛØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKİÜŒKŒHŠNÃBŠÈYŠ\Ø]™Y	‰ˆ[][˜Ú\‹™^XÚ]Ù]J^Ü™\ÜYœÎ[\Ù\™XİÜWÜ]
+
+KÓ‘ÛØ[Q™Z\˜™\šXÚÜØ]™Y]Üš]WÙ˜Z[\™WÜ™\Ü
+™\ÜÜKÜİšY[ËY[[ÜK^[Ë\İÜKİÜŒKŒHŠNßCBˆYŠØ]™Y
+\ÜXZÙ\‹Üš]WÛY]šXÜÊ™\ÜÓ˜]Y[ËšœÛÛˆŠNÃBˆYŠØ]™Y
+^Ü\™›Ü›X[˜ÙKÜš]J™\ÜÓ[Z[™ËšœÛÛˆŠNÚYŠØ[Y\YÊYØ[Y\YËOÜš]WÛY]šXÜÊ™\ÜÓš[œ]šœÛÛˆŠNßCBˆ]]È]Z[Z[Ù\ØÜš\[ÛŠİÜÜKœÊNÜİÜİš[™ÈÛÙJ]Z[˜™YÚ[Š
+K]Z[™[™
+
+JNÃBLÌLËˆ
+ÌÌKÈBˆY\ÜØYÙP›ŞÊÚ[™İËY\ÜØYÙK˜×ÜİŠ
+K‘ÛØ[HH™Z\˜™\šXÚ‹P—ÓÒßP—ÒPÓÓ’S‘“Ô“PUSÓŠNÃBˆCBˆYŠÚ[™İÉ‰ˆXÛÜÙY
+^ÓTÑÈY\ÜØYÙNİÚ[JÙ]Y\ÜØYÙUÊ	›Y\ÜØYÙK[‹
+OŒ
+^Õ˜[œÛ]SY\ÜØYÙJ	›Y\ÜØYÙJNÑ\Ü]ÚY\ÜØYÙUÊ	›Y\ÜØYÙJNß_CBŠÈYŠ][˜Ú\—ÛÙÊ^Û][˜Ú\—ÛÙÏ”Ù\ÜÚ[Ûˆ[™Yˆİ]\ÏHİÜˆœ˜[YOHšY[Ë™œ˜[Y\Ï—ˆÛ][˜Ú\—ÛÙË™›\Ú
+
+NßCBˆ™]\›ˆİÜÌNŒÃB‹HXØ]Ú
+ÛÛœİİ™^Ù\[Û‰ˆJ^Üİ˜Ù\œKÚ]
+
+O—ˆØ›ÛÛXY\ÜÏY˜[ÙNÙ›ÜŠ[OLNÚO\™ØÎÚJÊÊZYŠİÜİš[™Ê\™İ–ÚWJOOS‹KZXY\ÜÈŠZXY\ÜÏ]YNÚYŠZXY\ÜÊSY\ÜØYÙP›ŞJ[‹KÚ]
+
+K‘ÛØ[HHİ\šXÚ[ÙYÛXÚ‹P—ÓÒßP—ÒPÓÓ’S‘“Ô“PUSÓŠNÜ™]\›ˆNßCB‹_CBŠÈXØ]Ú
+ÛÛœİİ™^Ù\[Û‰ˆJ^Üİ˜Ù\œKÚ]
+
+O—ˆØ›ÛÛXY\ÜÏY˜[ÙNÙ›ÜŠ[OLNÚO\™ØÎÚJÊÊZYŠİÜİš[™Ê\™İ–ÚWJOOS‹KZXY\ÜÈŸİÜİš[™Ê\™İ–ÚWJOOS‹K\™\\™HŠZXY\ÜÏ]YNÚYŠZXY\ÜÊSY\ÜØYÙP›ŞJ[‹KÚ]
+
+K‘ÛØ[HHİ\šXÚ[ÙYÛXÚ‹P—ÓÒßP—ÒPÓÓ’S‘“Ô“PUSÓŠNÜ™]\›ˆNßCBŠßCB‹KKHKÜİ\\İšY[×İÚ[™İË˜ÜBŠÊÊÈ‹Üİ\\İšY[×İÚ[™İË˜ÜBLK
+ÌKLˆBˆÙYš[™H“ÓRS“PVBˆÚ[˜ÛYHÚ[™İÜËšƒBˆÚ[˜ÛYHÚ[\KšƒBŠÈÚ[˜ÛYH[Üİ™X[OƒBŠÈÚ[˜ÛYHİ™X[XYƒBŠÜİXİÜİİ]]ˆİœİ™X[XYˆÒS‘H[™NÈ^XÚ]Üİİ]]
+ÓÔ‘Y
+Nš[™JÙ]İ[™JY
+J^ßHİœİ™X[\Ú^™HÜ]ŠÛÛœİÚ\Šˆİœİ™X[\Ú^™HŠ[İ™\œšY^ÑÓÔ‘Üš][LÚYŠ[™I‰š[™HORS•SQÒS‘WÕSQJUÜš]Qš[J[™KÓÔ‘
+ŠK	Üš][‹[ŠNÜ™]\›ˆßH[İ™\™›İÊ[Ê[İ™\œšY^ÚYŠÈO]˜Z]×İ\N™[ÙŠ
+J^ØÚ\ˆÚXÚ\ŠÊNŞÜ]Š	˜ÚJNß\™]\›ˆÎßHNÃBˆ[ÛXZ[Š[ØÚ\—İ
+ŠŠNÃBˆ[ÒSTHÕÚ[“XZ[ŠS”ÕSÑKS”ÕSÑKÔÕ‹[
+^ÃBŠÈÜİİ]]İ]]
+ÕÓÕUUÒS‘JK\œ›ÜœÊÕÑT”“Ô—ÒS‘JNØ]]ÈÛİ]\İ˜Ûİ]œ™YŠ	›İ]]
+KÛ\œ\İ˜Ù\œ‹œ™YŠ	™\œ›ÜœÊNÃBˆ[\™ØÏLİØÚ\—İ
+Šˆ\™İPÛÛ[X[™[™UĞ\™İ•ÊÙ]ÛÛ[X[™[™UÊ
+K	˜\™ØÊNÃB‹HYŠX\™İŠ\™]\›ˆNÚ[™\İ[]ÛXZ[Š\™ØË\™İŠNÓØØ[œ™YJ\™İŠNÜ™]\›ˆ™\İ[ÃBŠÈYŠX\™İŠ\™]\›ˆNÚ[™\İ[]ÛXZ[Š\™ØË\™İŠNÓØØ[œ™YJ\™İŠNÜİ˜Ûİ]œ™YŠÛİ]
+NÜİ˜Ù\œ‹œ™YŠÛ\œŠNÜ™]\›ˆ™\İ[ÃBˆCB
