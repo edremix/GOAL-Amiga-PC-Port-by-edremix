@@ -1,13 +1,70 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÓĞSH[ZYØHËTÜHY™[Z^BƒB•\™\H›İXÙ\ÃBƒBˆÈÈTˆXÛÙ\ƒBƒB’Tˆ[\Ü[™È\Ù\ÈĞTÒ[YÈÈHÔÈXÛÙ\ˆXœ˜\KˆH[™›ÚYXœ˜\H\ÈZ[œ›ÛHH[›[ÙYšYYÛİ\˜ÙHÛ˜\ÚİYØŒLL™˜ŒXL˜LLŒÌLLXÍ™˜X™LLXM˜ÙˆÑœ›ÙTÛÛZ[KØØ\Ú[Y×NÈÛÛËØZ[ØØ\Ú[Y×Ø[™›ÚYœXÚXÚÜÈ\È^XİÛÛ[Z]™Y›Ü™HÛÛ\[[™ËƒB•HÚ[™İÜÈKŒŒL™]šY]È\ÈÒKLMˆPÌ‘LĞÑĞQMPĞQQĞMMŒÌLÌŒPÍÌÍŒQNMŒÌÑŒÌPL‘LNX[™Y[YšY\È\ÈKŒKŒË[X\İ\˜ˆ]X]Ú\ÈH[ˆHØØ[Ø\Ú[XYÙK[[Ù\›‹š\[™\ÜÙYHTˆ[\ÜÚXÚËˆHÑ”ËUPQHĞTÒ[YÈ\˜Ú]™H[™^JÎ‹ËÙœË]XYK›™]Ùš[\ËĞĞTÒ[YËÓX\İ\‹ÍKŒKŒË[X\İ\‹ÊH\İÈHÚ[™İÜÈ‹MXÚØYÙHÙˆHØ[YH™\œÚ[Ûˆ]YŒŒKLLKLLˆHØØ[\˜Ú]™HT“Ø\È›İ™]Z[™Y[™]È\ÚØ\È›İÛÛ\\™YÚ]HX›XÈXÚØYÙKÛÈH^Xİš[˜\HÜšYÚ[ˆ[™Ú[™İÜÈZ[™XÚ\H™[XZ[ˆ[™\šYšYYˆHÛİ\˜ÙH[ˆ\ÈTÑU‘T”ÒSÓ‹‘”ØKŒKŒKÛÈ]\È›İ]šY[˜ÙH›ÜˆHÚ[™İÜÈš[˜\IÜÈZ[ˆHÛÛ\]HÔÈXÛÙ\ˆXœ˜\HXÙ[˜ÙH\È[˜ÛYYÚ]H™[X\ÙNÈ]È\›\È™\İšXİØ[H[™ÛÛ[Y\˜ÚX[\›ÙXİØXİ]š]H\ÙKˆ\ÈXÚØYÙHXZÙ\È›ÈÛZ[HÈH›[šÙ]ÛÛ[Y\˜ÚX[]\ÙHXÙ[˜ÙKƒBƒBˆÈÈ[œİ[\ˆZ[\ƒBƒB•Ú[™İÜÈ[œİ[\œÈ\™HZ[Ú]Ò[››ÈÙ]\JÎ‹ËÚœœÛÙØ\™K›Ü™ËÊKˆ]ÈÛÛ\[\ˆ\ÈHZ[\[™[˜ŞH[™\È›İ[œİ[YÚ]HØ[YKˆ[™›ÚYTÜÈ\™H›ÙXÙYÚ][™›ÚYZ[ÛÛÈ[™H‘ËƒBƒBˆÈÈØ[YH[™XÛÛˆÜ™Y]ÃBƒB•HÜÜ™Y]\ÈÓĞSH[ZYØHËTÜHY™[Z^ˆÜšYÚ[˜[ÛØ[HÛÙH[™\ÛÜšÈ™]Z[ˆZ\ˆÜšYÚ[˜[İÛ™\œÚ\ˆH][˜Ú\ˆXÛÛˆ\ÈH™]ÛHÙ[™\˜]Y\ÚYÛˆ[œÜ\™YHH]HØÜ™Y[‹ˆ›ÈÜšYÚ[˜[ÜÛœÛÜˆX\šÜÈÙ\™HYYÈ]XÛÛ‹ƒBƒBˆÈÈÛÛ\]HÔÈXÛÙ\ˆXœ˜\HXÙ[˜ÙCBƒB˜^B•\ÈXÙ[˜ÙH\È˜\ÙYÛˆHPSQHXÙ[˜ÙH[™\È[[™Y›Üˆ\ÙH[ˆ[›Û‹XÛÛ[Y\˜ÚX[›Ú™XİÈ[™[š\›Û›Y[Ëˆİ\ˆXÙ[œÚ[™ÈÜ[ÛœÈ\™H]˜Z[X›KˆÛ‰İ\Ú]]HHX\ÙHÛÛXİ\È]XÙ[œÚ[™ĞÜ[Ù›^˜ÛÛKƒBƒBƒB”‘PSP“CBƒB•H\œÜÙH
-”\œÜÙHŠHÙˆHÔÈPÓÑTˆP”T–H
-Ó‹ĞTÒ[XYÙH‹ĞTÒ[YÈ‹]ËŠH\ÈÈ[˜X›H\™\HÛÙØ\™HÈ\ÙHHÛÙØ\™H™\Ù\˜][ÛˆÛØÚY]H[\˜Ú[™ÙXX›H™\Ù\˜][Ûˆ›Ü›X]
-’TˆŠKÛÙØ\™H™\Ù\˜][ÛˆÛØÚY]HØ\\™HÛÛUÈ
-ÕUÈ‹”UÈŠH[™Ü[Ñ›^Õ‘PSH
-’ÑˆÕ‘PSH‹”UÈŠH›Ü›X]š[\È\È›ÙXÙYHK™ËˆHÛÙØ\™H™\Ù\˜][Ûˆ[˜[\Ù\‹Ü[Ñ›^HYÚYš[š][Ûˆ›^Ø[\\ˆ›ÜˆTĞˆÜˆÜ[Ñ›^”‘QKƒBƒBƒB“PÑSÑCBƒB”™Y\İšX][Ûˆ[™\ÙHÙˆHÔÈPÓÑTˆP”T–HÛÙH\È\›Z]Y›İšYY]H›ÛİÚ[™ÈÛÛ™][ÛœÈ\™HY]ƒBƒB‹H™Y\İšX][ÛœÈX^H›İ™HÛÛ›ÜˆX^H^H™H\ÙY[ˆHÛÛ[Y\˜ÚX[›ÙXİÜˆXİ]š]KƒBƒB‹H™Y\İšX][ÛœÈ]\™H[ÙYšYYœ›ÛHHÜšYÚ[˜[Ûİ\˜ÙH]\İ[˜ÛYHHÛÛ\]HÛİ\˜ÙHÛÙK[˜ÛY[™ÈHÛİ\˜ÙHÛÙH›Üˆ[ÛÛ\Û™[È\ÙYHHš[˜\HZ[œ›ÛHH[ÙYšYYÛİ\˜Ù\ËˆİÙ]™\‹\ÈHÜXÚX[^Ù\[Û‹HÛİ\˜ÙHÛÙH\İšX]Y™YY›İ[˜ÛYH[][™È]\È›Ü›X[H\İšX]Y
-[ˆZ]\ˆÛİ\˜ÙHÜˆš[˜\H›Ü›JHÚ]HXZ›ÜˆÛÛ\Û™[È
-ÛÛ\[\‹Ù\›™[[™ÛÈÛŠHÙˆHÜ\˜][™ÈŞ\İ[HÛˆÚXÚH^Xİ]X›H[œË[›\ÜÈ]ÛÛ\Û™[]Ù[ˆXØÛÛ\[šY\ÈH^Xİ]X›KƒBƒB‹HY›Ü™[Y[[Û™Y[ÙYšXØ][ÛœÈÈHÛÙHØ[ˆ™HXYHÈ[š[˜ÙHHÛÙHÜˆÈXZÙH]ÛÛ\[HÛˆİ\ˆ]›Ü›\È[ˆÜšYÚ[˜[Hİ\ÜYˆ[ÙYšXØ][ÛœÈ]\İİ[Ø]\ÙHH\œÜÙKˆ[Hš[H›Ü›X]Èİ\ˆ[ˆÜÙH\İY[™\ˆ\œÜÙH]\İ›İ™H[˜X›Y›İYÚHÔÈPÓÑTˆP”T–KƒBƒB‹H™Y\İšX][ÛœÈ]\İ™\›ÙXÙHH›ÛİÚ[™ÈÛÜ\šYÚ›İXÙK\È\İÙˆÛÛ™][ÛœÈ[™H›ÛİÚ[™È\ØÛZ[Y\ˆ[ˆHØİ[Y[][Ûˆ[™ÛÜˆİ\ˆX]\šX[È›İšYYÚ]H\İšX][Û‹ƒBƒB•TÈÓÑ•ĞT‘HTÈ“Õ’QQ–HHÓÔT’QÒÓT”ÈS‘ÓÓ•’P•UÔ”ÈTÈTÈˆS‘S–HV‘TÔÈÔˆSTQQĞT”S•QTËSÓQS‘Ë•U“ÕSRUQËHSTQQĞT”S•QTÈÑˆQTÒS•P’SUHS‘’U‘TÔÈ“ÔˆHT•PÕSTˆT”ÔÑHT‘HTĞÓRSQQˆSˆ“ÈU‘S•ÒSHÓÔT’QÒÕÓ‘TˆÔˆÓÓ•’P•UÔ”È‘HPP“H“ÔˆS–HT‘PÕS‘T‘PÕSÒQS•SÔPÒPSVSTT–KÔˆÓÓ”ÑTUQS•PSSPQÑTÈ
-SÓQS‘Ë•U“ÕSRUQË“ĞÕT‘SQS•ÑˆÕP”ÕUUHÓÓÑÈÔˆÑT•’PÑTÎÈÔÔÈÑˆTÑKUKÔˆ“Ñ’UÎÈÔˆ•TÒS‘TÔÈS•T”•TSÓŠHÕÑU‘TˆĞUTÑQS‘ÓˆS–HSÔ–HÑˆPP’SUKÒUTˆSˆÓÓ•PÕÕ’PÕPP’SUKÔˆÔ•
-SÓQS‘È‘QÓQÑSÑHÔˆÕT•ÒTÑJHT’TÒS‘ÈSˆS–HĞVHÕUÑˆHTÑHÑˆTÈÓÑ•ĞT‘KU‘SˆQˆQ’TÑQÑˆHÔÔÒP’SUHÑˆÕPÒSPQÑKƒBƒBƒBÓÔT’QÒBƒB”ÔÈPÓÑTˆP”T–HÛÜ\šYÚ
-ÊHŒKLŒMH\İ°è[ˆ°èXšpè[ˆ[™\ˆ^Û\Ú]™HXÙ[˜ÙHÈÜ[Ñ›^›ÙXİÈ	ˆÙ\šXÙ\È[[™İÛˆØ^KXZYİÛ™KQLMˆ‹[š]YÚ[™ÙÛKˆ[šYÚÈ™\Ù\™YƒBƒBƒBÓÓSSÓˆUQTÕSÓ”ÃBƒB”KˆØ[ˆH[˜ÛYHHÔÈPÓÑTˆP”T–HÚ]^HÛÛ[Y\˜ÚX[›ÙXİÃBKˆ›ËˆHÔÈPÓÑTˆP”T–H\È›İXÙ[œÙY›ÜˆÛÛ[Y\˜ÚX[\ÙKˆ\Ú[™ÈÔÈPÓÑTˆP”T–H\ÈH™œ™YXšYHˆÜˆ[˜ÛY[™È]]››ÈÛÜİˆÚ][İ\ˆ›ÙXİİ[ÛÛœİ]]\ÈÛÛ[Y\šXØ[\ØYÙH[™\È›Ü˜šY[ˆHHXÙ[˜ÙKƒBƒB”KˆØ[ˆHÙ[^H›ÙXİÚ]HÔÈPÓÑTˆP”T–HÜˆ\ÜÛØÚX]YÙÛÜÈ
-K™ËˆÔËÜ[Ñ›^
-HÛˆ]ÃBKˆ›Ëˆ][™ÈH˜[YHÜˆÙÛÈÛˆ[İ\ˆ›ÙXİXZÙ\È]\X\ˆ]H›ÙXİ\ÈÛÛY][™ÈÙ™šXÚX[H[™ÜœÙYƒBƒB”KˆØ[ˆH\ÙHHÔÈPÓÑTˆP”T–HÜˆHÔÈÙÛÈÈY™\\ÙH^H›ÙXİÃBKˆ›Ëˆ\Ú[™ÈH˜[YHÜˆÙÛÈ[ˆ[İ\ˆY™\\Ú[™ÈXZÙ\È]\X\ˆ]H›ÙXİ\ÈÛÛY][™ÈÙ™šXÚX[H[™ÜœÙYƒBƒB”KˆØ[ˆH\ÙHH\›H”ÔÈPÓÑTˆP”T–Hˆ[ˆH˜[YHÙˆ^HÛÙØ\™OÃBKˆÙ[™\˜[K›Ë\ÜXÚX[HYˆ]\ÈÛÛY][™È]\ÈÛÛˆİÙ]™\‹Yˆ[İH\™H›ÙXÚ[™ÈHœ™YHÔÈPÓÑTˆP”T–K\™[]YYXÙHÙˆÛÙØ\™K]\ÈÛÛ[[Ûˆ]\›Z\ÜÚ[Ûˆ\ÈÜ˜[YˆÙ[™H]Y\HÈİX›KXÚXÚÈš\œİX\ÙKƒBƒB”KˆØ[ˆH\ÚÈ›ÜˆÛ˜][ÛœÈ›ÜˆHÛÜšÈHYÛˆ^HÜÙˆÔÈPÓÑTˆP”T–HÈ]›Ü›HÃBKˆ›Ëˆ[İHÛİ[™HX\›š[™È[Û™^Hœ›ÛHHÔÈPÓÑTˆP”T–H˜Y[X\šÈ[™ÛÜ\šYÚË[™]Ûİ[™HHÛÛ[Y\˜ÚX[\ÙKÚXÚ\È›ÚXš]YHHXÙ[˜ÙKˆ]\Èİ\ˆÚ\Ú]ÔÈPÓÑTˆP”T–H™[XZ[œÈœ™YKƒBƒBŒKŒƒBŒŒMLKLŒBƒBƒB˜B
+# GOAL! Amiga PC-Port by edremix
+
+Third Party Notices
+
+## IPF decoder
+
+IPF importing uses CAPSImg / the SPS Decoder Library. The Android library is built from the unmodified source snapshot `ed4cb0912fb1a2a0d5203111c6f6abd50d411b56` of [FrodeSolheim/capsimg]; `tools/build_capsimg_android.py` checks this exact commit before compiling.
+The Windows 1.0.10 preview DLL has SHA-256 `BAC2D4507CD8CAE40ACAED0D83A566310DF721C734B081F59633F32ABA2BE189` and identifies as `5.1.3-master`. It matches the DLL in the local `capsimage-modern.zip` and passed the IPF import check. The [FS-UAE CAPSImg archive index](https://fs-uae.net/files/CAPSImg/Master/5.1.3-master/) lists a Windows x86-64 package of the same version dated 2021-11-10. The local archive URL was not retained and its hash was not compared with the public package, so the exact binary origin and Windows build recipe remain unverified. The source pin has `BASEVERSION.FS` 5.1.1, so it is not evidence for the Windows binary's build. The complete SPS Decoder Library licence is included with the release; its terms restrict sale and commercial-product/activity use. This package makes no claim to a blanket commercial-use licence.
+
+## Installer builder
+
+Windows installers are built with [Inno Setup](https://jrsoftware.org/). Its compiler is a build dependency and is not installed with the game. Android APKs are produced with Android build tools and the NDK.
+
+## Game and icon credits
+
+The port credit is GOAL! Amiga PC-Port by edremix. Original Goal! code and artwork retain their original ownership. The launcher icon is a newly generated design inspired by the title screen. No original sponsor marks were added to that icon.
+
+## Complete SPS Decoder Library licence
+
+```text
+This licence is based on the MAME licence and is intended for use in all non-commercial projects and environments. Other licensing options are available. Don't hesitate - please contact us at licensing@kryoflux.com.
+
+
+PREAMBLE
+
+The purpose ("Purpose") of the SPS DECODER LIBRARY ("CLL", "CAPSImage", "CAPSImg", etc.) is to enable third party software to use The Software Preservation Society Interchangeable Preservation Format ("IPF"), Software Preservation Society Capture Tool RAW ("CT RAW", "RAW") and KryoFlux STREAM ("KF STREAM", "RAW") format files as produced by e.g. The Software Preservation Analyser, KryoFlux - High Definition Flux Sampler for USB or KryoFlux FREE.
+
+
+LICENCE
+
+Redistribution and use of the SPS DECODER LIBRARY code is permitted provided that the following conditions are met:
+
+- Redistributions may not be sold, nor may they be used in a commercial product or activity.
+
+- Redistributions that are modified from the original source must include the complete source code, including the source code for all components used by a binary built from the modified sources. However, as a special exception, the source code distributed need not include anything that is normally distributed (in either source or binary form) with the major components (compiler, kernel, and so on) of the operating system on which the executable runs, unless that component itself accompanies the executable.
+
+- Aforementioned modifications to the code can be made to enhance the code or to make it compile on other platforms than originally supported. Modifications must still satisfy the Purpose. Any file formats other than those listed under Purpose must not be enabled through the SPS DECODER LIBRARY.
+
+- Redistributions must reproduce the following copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+COPYRIGHT
+
+SPS DECODER LIBRARY Copyright (c) 2001-2014 by IstvÃ¡n FÃ¡biÃ¡n under exclusive licence to KryoFlux Products & Services Ltd, 80 Allington Way, Maidstone, ME16 0HN, United Kingdom. All rights reserved.
+
+
+COMMON QUESTIONS
+
+Q. Can I include the SPS DECODER LIBRARY with my commercial product?
+A. No. The SPS DECODER LIBRARY is not licensed for commercial use. Using SPS DECODER LIBRARY as a "freebie" or including it at "no cost" with your product still constitutes commerical usage and is forbidden by the licence.
+
+Q. Can I sell my product with the SPS DECODER LIBRARY or associated logos (e.g. SPS, KryoFlux) on it?
+A. No. Putting the name or logo on your product makes it appear that the product is something officially endorsed.
+
+Q. Can I use the SPS DECODER LIBRARY or the SPS logo to advertise my product?
+A. No. Using the name or logo in your advertising makes it appear that the product is something officially endorsed.
+
+Q. Can I use the term "SPS DECODER LIBRARY" in the name of my software?
+A. Generally, no, especially if it is something that is sold. However, if you are producing a free SPS DECODER LIBRARY-related piece of software, it is common that permission is granted. Send a query to double-check first, please.
+
+Q. Can I ask for donations for the work I did on my port of SPS DECODER LIBRARY to platform X?
+A. No. You would be earning money from the SPS DECODER LIBRARY trademark and copyrights, and that would be a commercial use, which is prohibited by the licence. It is our wish that SPS DECODER LIBRARY remains free.
+
+v1.02
+2014-05-20
+
+
+```

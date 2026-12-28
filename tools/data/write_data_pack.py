@@ -1,29 +1,30 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çYœ›ÛH]Xˆ[\Ü]š[\Ü\™Ü\œÙKÜÝ‹œÛÛ‹ÝXÝ”“ÓÕT]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[ÖÌ—BœX\™Ü\œÙK\™Ý[Y[\œÙ\Š\ØÜš\[ÛIÕÜš]HHY]X›HX[K^Y\ˆ[™™Y™\™YH]HXÚÈœ›ÛHHÙ[™\˜]Yš]˜]HY][Ûˆš[\Ë‰ÊBœ˜YØ\™Ý[Y[
-	ËKYY][Û‹Y\‰Ë\OT]™\]Z\™YUYK[IÜš]˜]HÝ]]œ›ÛHÙ[™\˜]WÙ]\›ÜX[—ÙY][Û‹œIÊBœ˜YØ\™Ý[Y[
-	ËK\™Y™\™Y\ÉË\OT]Y˜][T“ÓÕÉÙ]KÙ]\›ÜX[‹LŒ‹Ü™Y™\™Y\Ë˜ÜÝ‰ÊBœ˜YØ\™Ý[Y[
-	ËK[Ý]]	Ë\OT]™\]Z\™YUYJB˜O\œ\œÙWØ\™ÜÊ
-NÙY][ÛXK™Y][Û—Ù\ŽÜ›ÜÝ\œÏZœÛÛ‹›ØYÊ
-Y][Û‹ÉÜ›ÜÝ\œËšœÛÛ‰ÊKœ™XYÝ^
-[˜ÛÙ[™ÏIÝ]‹N	ÊJNÜ™YœÏV×BÚ]Kœ™Y™\™Y\Ë›Ü[Š[˜ÛÙ[™ÏIÝ]‹N\ÚYÉË™]Û[™OIÉÊH\ÈŽ‚ˆ›Üˆ›ÝÈ[ˆÜÝ‹‘XÝ™XY\Š‹[[Z]\IÎÉÊN‚ˆYˆÙ]
-›ÝÊHO^ÉÒQ	Ë	Ó˜[YIË	ÓX™[	Ë	ÐÛÝ[žIË	ÓÜšYÚ[˜[ÛÝ	ßNœ˜Z\ÙHÞ\Ý[Q^]
-	Ô™Y™\™YHX›HÛÛ[[œÈ]\Ý™HQÓ˜[YNÓX™[ÐÛÝ[žIÊBˆ™YœË˜\[™
-›ÝÊBšYÏ^ØÛX–ÉØÛX‰×NšH›ÜˆKÛXˆ[ˆ[[Y\˜]J›ÜÝ\œÖÉØÛXœÉ×J_NÜXÚÜÏ\›ÜÝ\œÖÉÜXÚÜÉ×B˜K›Ý]]œ\™[›ZÙ\Š\™[ÏUYK^\ÝÛÚÏUYJBÚ]K›Ý]]›Ü[Š	ÝÉË[˜ÛÙ[™ÏIÝ]‹N\ÚYÉË™]Û[™OIÉÊH\ÈŽ‚ˆ‹Üš]J	ÈÈÓÐSH]HXÚÎˆY]˜[Y\ËÚ]È[™˜][™ÜÎÈ™\Ù\™HQÈ[™ÜšYÚ[˜[^Y\ˆÙ^\Ë——‰ÊBˆÏXÜÝ‹Üš]\Š‹[[Z]\IÎÉË[™]\›Z[˜]ÜI×—‰ÊNÝËÜš]\›ÝÊÉÓQUIË	ÑÓÐSUIË	ÌI×JBˆ›ÜˆÛXˆ[ˆ›ÜÝ\œÖÉØÛXœÉ×N‚ˆY[ZYÖØÛX–ÉØÛX‰×WBˆ›ÜˆXÚÈ[ˆXÚÜÎ‚ˆYˆÛX–ÉØÛX‰×H›Ý[ˆXÚÖÉØÛXœÉ×N˜ÛÛ[YBˆ]OJY][Û‹ÜXÚÖÉÙš[I×JKœ™XYØž]\Ê
-NÜÛÝ\XÚÖÉØÛXœÉ×Kš[™^
-ÛX–ÉØÛX‰×JNØ]\ÝXÝ[œXÚ×Ùœ›ÛJ	Ï’IË]K
-ÜÛÝ
-ŒÌŠVÌNÚÚ][\Ý
-]VØ]
-Í˜]
-ÍLJNÛX™[Y]VØ]˜]
-ÌŒKœÜ]
-‰×	ÊVÌK™XÛÙJ	Ø\ØÚZIÊNØœ™XZÂˆ[ÙNœ˜Z\ÙHÞ\Ý[Q^]
-‰Ó›ÈTÈXÚÈÛÛZ[œÈØÛX–È˜ÛXˆ—_IÊBˆËÜš]\›ÝÊÉÕPSIËY[X™[
-šÚ]JBˆ›Üˆ^Y\ˆ[ˆÛX–ÉÜÜ]XY	×N‚ˆYˆ	ÙÛØ[Ü›Ùš[IÈ[ˆ^Y\ŽËÜš]\›ÝÊÉÔVQT‰ËY[^Y\–ÉÛX™[	×K^Y\–ÉÛX™[	×K
-œ^Y\–ÉÙÛØ[Ü›Ùš[I×VÉÜØØ[WÌÎNI×K˜[Y\Ê
-WJBˆ›ÜˆK™Yˆ[ˆ[[Y\˜]J™YœÊN‚ˆYˆ[
-™Y–ÉÒQ	×JHOZNœ˜Z\ÙHÞ\Ý[Q^]
-	Ô™Y™\™YHQÈ]\Ý™HÛÛYÝ[Ý\È[™Ü™\™Yœ›ÛH™\›ÉÊBˆËÜš]\›ÝÊÉÔ‘Q‰ËK™Y–ÉÓX™[	×WJBœš[
-‰ÕÜ›ÝHÛ[Š›ÜÝ\œÖÈ˜ÛXœÈ—J_HX[\È[™ÜÝ[JH›ÜˆÈ[ˆ›ÜÝ\œÖÈ˜ÛXœÈ—H›Üˆ[ˆÖÈœÜ]XY—HYˆ™ÛØ[Ü›Ùš[Hˆ[ˆ
-_H^Y\ˆ™XÛÜ™Ë‰ÊCB
+from pathlib import Path
+import argparse,csv,json,struct
+ROOT=Path(__file__).resolve().parents[2]
+p=argparse.ArgumentParser(description='Write the editable team, player and referee data pack from the generated private edition files.')
+p.add_argument('--edition-dir',type=Path,required=True,help='private output from generate_european_edition.py')
+p.add_argument('--referees',type=Path,default=ROOT/'data/european-2026/referees.csv')
+p.add_argument('--output',type=Path,required=True)
+a=p.parse_args();edition=a.edition_dir;rosters=json.loads((edition/'rosters.json').read_text(encoding='utf-8'));refs=[]
+with a.referees.open(encoding='utf-8-sig',newline='') as f:
+ for row in csv.DictReader(f,delimiter=';'):
+  if set(row)!={'ID','Name','Label','Country','OriginalSlot'}:raise SystemExit('Referee table columns must be ID;Name;Label;Country')
+  refs.append(row)
+ids={club['club']:i for i,club in enumerate(rosters['clubs'])};packs=rosters['packs']
+a.output.parent.mkdir(parents=True,exist_ok=True)
+with a.output.open('w',encoding='utf-8-sig',newline='') as f:
+ f.write('# GOAL! data pack: Edit names, kits and ratings; preserve IDs and original player keys.\r\n')
+ w=csv.writer(f,delimiter=';',lineterminator='\r\n');w.writerow(['META','GOALDATA','1'])
+ for club in rosters['clubs']:
+  ident=ids[club['club']]
+  for pack in packs:
+   if club['club'] not in pack['clubs']:continue
+   data=(edition/pack['file']).read_bytes();slot=pack['clubs'].index(club['club']);at=struct.unpack_from('>I',data,4+slot*32)[0];kit=list(data[at+44:at+50]);label=data[at:at+20].split(b'\0')[0].decode('ascii');break
+  else:raise SystemExit(f'No TMS pack contains {club["club"]}')
+  w.writerow(['TEAM',ident,label,*kit])
+  for player in club['squad']:
+   if 'goal_profile' in player:w.writerow(['PLAYER',ident,player['label'],player['label'],*player['goal_profile']['scale_0_99'].values()])
+ for i,ref in enumerate(refs):
+  if int(ref['ID'])!=i:raise SystemExit('Referee IDs must be contiguous and ordered from zero')
+  w.writerow(['REF',i,ref['Label']])
+print(f'Wrote {len(rosters["clubs"])} teams and {sum(1 for c in rosters["clubs"] for p in c["squad"] if "goal_profile" in p)} player records.')

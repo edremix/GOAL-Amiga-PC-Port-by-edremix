@@ -1,126 +1,134 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çYœ›ÛH]Xˆ[\Ü]Bš[\Ü\™Ü\œÙKœÛÛ‹ÝXÝ[šXÛÙY]K\ÚX‹Þ\ÃBƒB”“ÓÕT]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[ÖÌ—CBœÞ\Ëœ]š[œÙ\
-ÝŠ]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[
-JCB™œ›ÛH[Ù\›—Ü›Ùš[\Ì[\ÜÚ]Ë]šX]\ÃBœ›Ùš[\ÌUYCBœ›Ùš[\ÌŒOUYCBœ\œÙ\X\™Ü\œÙK\™Ý[Y[\œÙ\Š\ØÜš\[ÛIÔ™XZ[ØØ[]\›ÜX[ˆY][Ûˆš[\Èœ›ÛHHØØ[H[\ÜYÜšYÚ[˜[\ÚÈ[™HX›\ÚY›ÜÝ\ˆÛ˜\ÚÝ‰ÊCBœ\œÙ\‹˜YØ\™Ý[Y[
-	ËK[ÜšYÚ[˜[Y\‰Ë\OT]™\]Z\™YUYK[IÜš]˜]H[\ÜYÜšYÚ[˜[\™XÝÜžHÛÛZ[š[™ÈÙXÝÜ‹Z[XYÙ\ËÙ\ÚÌK˜Yˆ[™^˜XÝY\ÚÌKÊ‹\ÉÊCBœ\œÙ\‹˜YØ\™Ý[Y[
-	ËK[^[Ý]	Ë\OT]Y˜][T“ÓÕÉÙ]KÙ]\›ÜX[‹LŒ‹Ù\ÚË[^[Ý]šœÛÛ‰ÊCBœ\œÙ\‹˜YØ\™Ý[Y[
-	ËK\›ÜÝ\œÉË\OT]Y˜][T“ÓÕÉÙ]KÙ]\›ÜX[‹LŒ‹Ü›ÜÝ\œË\ÛÝ\˜ÙKšœÛÛ‰ÊCBœ\œÙ\‹˜YØ\™Ý[Y[
-	ËK[Ý]	Ë\OT]™\]Z\™YUYK[IÜš]˜]HÝ]]\™XÝÜžH›ÜˆÙ[™\˜]YY][Ûˆš[\ÉÊCB˜\™ÜÏ\\œÙ\‹œ\œÙWØ\™ÜÊ
-CB›ÜšYÚ[˜[X\™ÜË›ÜšYÚ[˜[Ù\‹œ™\ÛÛ™J
-NÜÛÝ\˜ÙO[ÜšYÚ[˜[œ\™[ÛÝ]X\™ÜË›Ý]œ™\ÛÛ™J
-NÛÝ]›ZÙ\Š\™[ÏUYK^\ÝÛÚÏUYJCB™˜XÝÏZœÛÛ‹›ØYÊ\™ÜËœ›ÜÝ\œËœ™XYÝ^
-[˜ÛÙ[™ÏIÝ]‹N	ÊJNØ\ÜÙ\[Š˜XÝÊOOLÌˆ[™[
-[Š–ÉÜ^Y\œÉ×JOLLÈ›Üˆˆ[ˆ˜XÝÊCBœÝ\[Y[Ï^ÃBˆ	ÓX[˜Ú\Ý\ˆÚ]IÎŠ	ÍLŽLNKK[X[‹XÚ]IËÉÑY™[™\œÉÎ–ÉÒ‹ˆ˜Z	Ë	ÒËˆœ˜Z]ØZ]IË	Ò‹ˆÚ[ÛÛ‹Q\Øœ˜[™	×K	ÓZYšY[\œÉÎ–ÉÑ‹ˆØ[X˜I×K	Ñ›ÜØ\™ÉÎ–ÉÔ‹ˆXÐZYÛÉË	Ð[[‰Ë	Ò™\™[^H[Û™ØI×_JKBˆ	Ð˜^Y\ˆ]™\šÝ\Ù[‰ÎŠ	ÍLLKK[]™\šÝ\Ù[‰ËÉÑY™[™\œÉÎ–ÉÐ™[ˆ]ÚYÚÜœÝ	×K	ÓZYšY[\œÉÎ–ÉÒËˆñ'Ø[˜^IË	Ó[Û™[Ý[œ™X]	Ë	ÑËˆZ[][É×K	Ñ›ÜØ\™ÉÎ–ÉÑˆXÚÉ×_JKBˆ	Ó˜\ÛIÎŠ	ÍLLÍ‹K[˜\ÛIËÉÑÛØ[ÙY\\œÉÎ–ÉÐËˆYÛY\ÙIË	ÑˆÜ[™[I×K	ÑY™[™\œÉÎ–ÉÐËˆY]ÉË	ÐËˆØ\›Ù˜[É×K	ÓZYšY[\œÉÎ–ÉÑ‹ˆ˜\šY0ìÉË	ÐKˆÚ][[X\šY[ÉË	ÓKˆY[žZÉ×K	Ñ›ÜØ\™ÉÎ–ÉÑ[š\È›ÙšYÝY\ÉË	ÓKˆ\™^\˜I×_JKBˆ	ÐTÈ›ÛXIÎŠ	ÍLLÍËK\›ÛXIËÉÑY™[™\œÉÎ–ÉÑ‹ˆ˜\™[‰Ë	ÓKˆX[›š[šIË	ÑKˆ[I×K	ÓZYšY[\œÉÎ–ÉÐKˆH[žš[É×K	Ñ›ÜØ\™ÉÎ–ÉÐKˆ\™[˜IË	Óˆ\˜]XÚIË	ÓKˆØ[X\˜I×_J_CB™›Üˆˆ[ˆ˜XÝÎƒBˆYˆ–ÉØÛX‰×H[ˆÝ\[Y[ÎƒBˆÛYË›Û\Ï\Ý\[Y[ÖÙ–ÉØÛX‰×WNÙ–ÉØY][Û˜[ÜÛÝ\˜ÙI×OIÚÎ‹ËÝÝÝËYY˜K˜ÛÛKÛ˜][Û˜[\ÜÛØÚX][ÛœËÝX[\ËÉÊÜÛYÊÉËÜÜ]XYÉÃBˆ›Üˆ›ÛK˜[Y\È[ˆ›Û\Ëš][\Ê
-NƒBˆ›Üˆ˜[YH[ˆ˜[Y\ÎƒBˆYˆ›Ý[žJÉÛ˜[YI×OO[˜[YH›Üˆ[ˆ–ÉÜ^Y\œÉ×JN™–ÉÜ^Y\œÉ×K˜\[™
-ÉÛ˜[YIÎ›˜[YK	Ü›ÛIÎœ›ÛK	ÛX]Ú\ÉÎŒ	ÙÛØ[ÉÎŒJCB™Yˆ\ØÚZWÛ˜[YJÊNƒBˆ›ÜˆKˆ[ˆÉðî	Î‰ÛÉË	ðæ	Î‰ÓÉË	ñ`IÎ‰Ó	Ë	ñ`‰Î‰Û	Ë	ñ,IÎ‰ÚIË	ðçÉÎ‰ÜÜÉË	ø &IÎˆ‰ÈŸKš][\Ê
-NœÏ\Ëœ™\XÙJKŠCBˆ™]\›ˆ[šXÛÙY]K››Ü›X[^™J	Ó‘’Ñ	ËÊK™[˜ÛÙJ	Ø\ØÚZIË	ÚYÛ›Ü™IÊK™XÛÙJ
-CB™YˆÛX[ŠÊNƒBˆÛÜ™Ï\ËœÜ]
+from pathlib import Path
+import argparse,json,struct,unicodedata,hashlib,sys
 
-CBˆYˆ[ŠÛÜ™ÊOM[™[ŠÛÜ™ÖËL—JOLÈ[™ÛÜ™ÖËL—K™[™ÝÚ]
-	Ë‰ÊH[™ÛÜ™ÖËLWK›ÝÙ\Š
-OO]ÛÜ™ÖËL×K›ÝÙ\Š
-NÛÜ™Ï]ÛÜ™ÖÎ‹L—CBˆ›ÜˆÈ[ˆ˜[™ÙJ[ŠÛÜ™ÊKËÌ‹LJNƒBˆYˆ	È	Ëš›Ú[ŠÛÜ™ÖÎ‹Z×JK›ÝÙ\Š
-K™[™ÝÚ]
-	È	Ëš›Ú[ŠÛÜ™ÖËZÎ—JK›ÝÙ\Š
-JNÛÜ™Ï]ÛÜ™ÖÎ‹Z×NØœ™XZÃBˆYˆ[ŠÛÜ™ÊOŒˆ[™	Ë‰È[ˆÛÜ™ÖËLWH[™ÛÜ™ÖËLWKœÜ]
-	Ë‰ÊVËLWK›ÝÙ\Š
-OO]ÛÜ™ÖËL—K›ÝÙ\Š
-NÛÜ™ËœÜ
-
-CBˆYˆ[ŠÛÜ™ÊOŒˆ[™ÛÜ™ÖËLWK™[™ÝÚ]
-	Ë‰ÊH[™[ŠÛÜ™ÖËLWJOLÎÛÜ™ËœÜ
-
-CBˆ™]\›ˆ	È	Ëš›Ú[ŠÛÜ™ÊCB™˜]›Üš]\ÏVÉÓX˜\IË	Õš[šXÚ]\ÉË	Ô›ÙžYÛÉË	Ð™[[™Ú[IË	Õ˜[™\™IË	ÐÛÝ\Ú\ÉË	ÖX[X[	Ë	Ô˜\[šIË	ÔYšIË	ÑØ]šIË	ÒÛÝ[™IË	ÒX[[™	Ë	Ñ›Ù[‰Ë	ÐÚ\šÚIË	ÑÚÝIË	ÔØZØIË	ÔšXÙIË	ÓÙYØX\™	Ë	ÔØ[X˜IË	ÑÞ[ÚÙ\™\ÉË	ÔØ[Z	Ë	ÕÚ\‰Ë	Ò\ØZÉË	Õ˜[ˆZšÉË	Ô[Y\‰Ë	Ñ™\›˜[™^‰Ë	ÐØZXÙYÉË	ÐÝ[šIË	Ñ™\›˜[™\ÉË	ÔÙ\ÚÛÉË	ÑÛÜ™Û‰Ë	ÕÛ˜[IË	ÑÝZ[X\˜Y\ÉË	ÕØ]Ú[œÉË	Ô›ÙÙ\œÉË	ÔÛÛ[šÙIË	ÓXY\ÛÛ‰Ë	ÒØ[™IË	ÓÛ\ÙIË	Ó]\ÚX[IË	ÒÚ[[ZXÚ	Ë	ÑÝZ\˜\ÜÞIË	ÐY^Y[ZIË	Ðœ˜[™	Ë	ÑÜš[X[ÉË	ÔØÚXÚÉË	Ð›ÛšY˜XÙIË	Ó\ØIË	Ñ[ÛX[™IË	ÖZ[^‰Ë	ÓX\[™^‰Ë	Õ\˜[IË	ÐØ[[›ÙÛIË	ÓX[ÉË	Ô[\ÚXÉË	Ó[ÙšXÉË	Õ›ZÝšXÉË	ÒÛÛÜYZ[™\œÉË	ÓXÕÛZ[˜^IË	ÓZØZÝIË	ÑHœ^[™IË	ÑX˜[IË	ÔÛÝ[IË	ÑÝ˜žZÉË	ÓÛÚÛX[‰Ë	ÑHÙ][Y\™IË	Ô™]YÝZIË	Ñ[X™[IË	ÑÝYIË	Õš][šIË	ÒÝ˜\˜]ÚÚ[XIË	ÑÜ™Y[ÛÛÙ	Ë	ÒÚ˜š™\™ÉË	ÓZ[˜[Z[›ÉË	ÐZÛ[ÝXÚIË	Ô]›Y\ÉË	Ô˜Y˜IË	ÔØ[]IË	Õ˜\™[IË	Ò[X[™	Ë	Õš[˜Ø[ÉË	ÔÝX\™^‰Ë	ÔØZX˜\šIË	Õ™Y\›X[‰Ë	ÓÜÚ[Z[‰Ë	ÔØ[™IË	ÕÜœ™\ÉË	Ð[˜\™^‰Ë	ÑÜšY^›X[›‰Ë	ÓšXÛÈÚ[X[\ÉË	ÓÚZ[ˆØ[˜Ù]	Ë	ÑÙ\˜\™[Ü™[›ÉË	ÓZZØ]]Y™I×CB˜ÛXœÏV×CBœ™Y™\œ™Y^ÃB‰Ô™X[XYšY	Î–ÉÐÛÝ\Ú\ÉË	ÓZ[][ÉË	ÔYYÙ\‰Ë	ÒZZœÙ[‰Ë	Ð[^[™\‹P\››Û	Ë	Ð™[[™Ú[IË	Õ˜[™\™IË	ÕÚÝX[Y[šIË	ÐØ[X]š[™ØIË	ÓX˜\IË	Õš[šXÚ]\ÉË	Ô›ÙžYÛÉË	Ó[š[‰×KB‰ÑÈ˜\˜Ù[Û˜IÎ–ÉÒ›Ø[ˆØ\˜ÚXIË	ÒÛÝ[™IË	ÐÝX˜\œÚIË	Ð˜[IË	ÐØ[˜Ù[ÉË	ÔYšIË	ÙH›Û™ÉË	ÑØ]šIË	ÓÛ[ÉË	ÖX[X[	Ë	Ô˜\[šIË	ÑØXœšY[™\Ý\ÉË	ÔÞ˜Þ™\ÛžI×KB‰ÓX[˜Ú\Ý\ˆÚ]IÎ–ÉÑÛ›˜\[[XIË	ÑX\ÉË	ÑÝYZIË	ÑÝ˜\™[Û	Ë	Ó]Ú\ÉË	Ñ›Ù[‰Ë	ÐÚ\šÚIË	Ñ™\›˜[™^‰Ë	ÑÚÝIË	ÒX[[™	Ë	ÔÙ[Y[ž[ÉË	Ó™X^YI×KB‰Ð\œÙ[˜[	Î–ÉÔ˜^XIË	ÔØ[X˜IË	ÑØXœšY[	Ë	Õ[X™\‰Ë	ÐØ[Yš[ÜšIË	ÔšXÙIË	ÓÙYØX\™	Ë	Ñ^™IË	ÖXš[Y[™IË	ÔØZØIË	ÑÞ[ÚÙ\™\ÉË	ÓX\[™[IË	Ð\œš^˜X˜[YØI×KB‰Ó]™\œÛÛ	Î–ÉÐ[\ÜÛÛ‰Ë	Õ˜[ˆZšÉË	ÒÛÛ˜]IË	ÒÙ\šÙ^‰Ë	Ñœš[\Û™ÉË	ÑÜ˜]™[˜™\˜Ú	Ë	ÓXXÈ[\Ý\‰Ë	ÔÞ›Ø›ÜÞ›ZIË	ÕÚ\‰Ë	ÔØ[Z	Ë	Ò\ØZÉË	ÑØZÜÉË	ÓX[X\™\Úš[I×KB‰Ð˜^Y\›ˆ][šXÚ	Î–ÉÓ™]Y\‰Ë	Õ\[YXØ[›ÉË	ÕZ	Ë	Ñ]šY\ÉË	ÔÝ[š\ÚXÉË	ÒÚ[[ZXÚ	Ë	Ó]\ÚX[IË	Ô]›ÝšXÉË	ÓÛ\ÙIË	ÒØ[™IË	ÑX^‰Ë	Ò˜XÚÜÛÛ‰Ë	Õ\˜šYÉ×KB‰Ô\š\ÈØZ[QÙ\›XZ[‰Î–ÉÐÚ]˜[Y\‰Ë	ÒZÚ[ZIË	ÓX\œ]Z[šÜÉË	ÔXÚÉË	ÓY[™\ÉË	Õš][šIË	Ó™]™\ÉË	ÔZ^‰Ë	Ñ[X™[IË	ÒÝ˜\˜]ÚÚ[XIË	ÑÝYIË	Ô˜[[ÜÉ×KB‰Ò[\ˆZ[[‰Î–ÉÔÛÛ[Y\‰Ë	ÓX\[™^‰Ë	Ð˜\ÝÛšIË	ÐZØ[ššIË	Ðš\ÜÙXÚÉË	Ñ[X\˜ÛÉË	Ð˜\™[IË	ÐØ[[›ÙÛIË	ÔÝXÚXÉË	Õ\˜[IË	Ð›Û›žIË	Ñ\ÜÜÚ]É×KB‰ÐÚ[ÙXIÎ–ÉÔØ[˜Ú^‰Ë	ÐÛÛÚ[	Ë	Ò˜[Y\ÉË	ÑÝ\ÝÉË	ÐÝXÝ\™[IË	Ô[Y\‰Ë	ÐØZXÙYÉË	Ñ™\›˜[™^‰Ë	Ó™]ÉË	Ñ[\	Ë	Ñ\Ý]˜[ÉË	Ò›Ø[ÈY›É×KB‰ÓX[˜Ú\Ý\ˆ[š]Y	Î–ÉÓ[[Y[œÉË	ÑHYÝ	Ë	ÓX\[™^‰Ë	Ö[Ü›ÉË	Ñ[Ý	Ë	Ñ™\›˜[™\ÉË	ÓXZ[›ÛÉË	ÓX™][[ÉË	Ð[XY	Ë	ÐÝ[šIË	ÔÙ\ÚÛÉ×KB‰Ð]]XÛÈXYšY	Î–ÉÓØ›ZÉË	ÑÚ[Y[™^‰Ë	ÓH›Ü›X[™	Ë	Ò[˜ÚÛÉË	ÓÜ™[IË	Ð˜\œš[ÜÉË	Ð˜Y[˜IË	ÒÛÚÙIË	Ð[˜\™^‰Ë	ÑÜšY^›X[›‰Ë	ÔÛÜ›Ý	×KB‰ÐTÈ›ÛXIÎ–ÉÔÝš[\‰Ë	Ó™XÚØIË	ÓX[˜Ú[šIË	ÐÙ[ZÉË	Ð[™Ù[[›ÉË	ÒÛÛ™IË	ÐÜš\Ý[IË	Ô[YÜš[šIË	ÑX˜[IË	ÔÛÝ[IË	ÑÝ˜žZÉ×KB‰Ð][[IÎ–ÉÐØ\›™\ÙXØÚIË	ÔØØ[š[šIË	ÒY[‰Ë	Ñš[\Ú]IË	Ð™[[›Ý˜IË	ÑY\œÛÛ‰Ë	ÑH›ÛÛ‰Ë	Ô\Ø[XÉË	ÑHÙ][Y\™IË	ÓÛÚÛX[‰Ë	ÔØØ[XXØØI×KB‰Ó˜\ÛIÎ–ÉÓY\™]	Ë	ÑHÜ™[ž›ÉË	Ð[Û™Ú[Ü››ÉË	Ôœ˜ZX[šIË	ÔÜ[˜^ž›ÛIË	ÓXÕÛZ[˜^IË	ÑHœ^[™IË	ÓØ›ÝØIË	Ð[™ÝZ\ÜØIË	ÓZØZÝIË	ÒÚ›[™	Ë	Ó™\™\É×KB‰ÐPÈZ[[‰Î–ÉÓXZYÛ˜[‰Ë	ÕÛ[ÜšIË	Ô]›ÝšXÉË	ÑØX˜šXIË	Ñ\Ý\[˜[‰Ë	Ó[ÙšXÉË	Ô˜Xš[Ý	Ë	Ñ›Ù˜[˜IË	Ô[\ÚXÉË	ÓX[ÉË	ÑÚ[Y[™^‰×KB‰Ò]™[\ÉÎ–ÉÕšXØ\š[ÉË	Ðœ™[Y\‰Ë	ÒØ[[IË	ÒÙ[IË	ÐØ[XšX\ÛÉË	ÒÛÛÜYZ[™\œÉË	ÓXÒÙ[›šYIË	ÑÝYÛ\ÈZ^‰Ë	ÖZ[^‰Ë	ÒÛÛÈ]X[šIË	ÐÛÛ˜ÙZXØ[ÉË	ÕÛÛ[XYI×_CBœ™Y™\œ™Y\]JÃB‰Ð]]XÈÛX‰Î–ÉÕ[˜ZHÚ[[Û‰Ë	Ñ[šY[š]šX[‰Ë	ÖY\˜^H[˜\™^‰Ë	ÐZ]Üˆ\™Y\ÉË	Ó\ÜIË	ÓÚZ[ˆØ[˜Ù]	Ë	Ð™[˜]˜YÜÉË	Õ[˜ZHÛÛY^‰Ë	ÓšXÛÈÚ[X[\ÉË	Ò[˜ZÚHÚ[X[\ÉË	Ð[^™\™[™ÝY\‰×KB‰Õš[\œ™X[	Î–ÉÓZ^ˆ[š[Ü‰Ë	ÑÝ[XÜÚIË	ÒX[ˆ›Þ]	Ë	Ô™[˜]È™ZYØIË	ÔÙ\™ÚHØ\™Û˜IË	ÓÙØ[ˆÛÜÝIË	ÔØ[HÛÛY\Ø[˜IË	Ô\HÝY^YIË	Ð[™\È[ÛZ\›ÉË	ÑÙ\˜\™[Ü™[›ÉË	ÓZZØ]]Y™IË	ÓšXÛÛ\È\I×KB‰Ó™]ØØ\ÝH[š]Y	Î–ÉÓšXÚÈÜIË	Ô˜[\Ù[IË	Ñ˜XšX[ˆØÚ\‰Ë	ÔÝ™[ˆ›ÝX[‰Ë	Ó]œ˜[Y[ÉË	Ó]Ú\È[	Ë	Ðœ[›ÈÝZ[X\˜Y\ÉË	Ò›Ù[[Û‰Ë	ÓšXÛÈÛÛž˜[^‰Ë	Ñ[[™ØIË	Ð˜\›™\ÉË	ÕÚ\ÜØIË	ÓÜÝ[I×KB‰Ð\ÝÛˆš[IÎ–ÉÔÝ^ZÚIË	ÓX]HØ\Ú	Ë	Ô]HÜœ™\ÉË	ÕØ[‹Pš\ÜØZØIË	Ó[™[Ù‰Ë	ÒØ[X\˜IË	ÓÛ˜[˜IË	ÓXÑÚ[›‰Ë	Ô›ÙÙ\œÉË	ÕY[[X[œÉË	ÕØ]Ú[œÉË	ÐXœ˜Z[IË	Ò˜XÚÜÛÛ‰×KB‰ÕÝ[š[IÎ–ÉÒÚ[œÚÞIË	ÑXœ˜]šØIË	Ñ[œÛÉË	Ô›ÛY\›ÉË	Õ˜[ˆH™[‰Ë	ÔÜœ›ÉË	ÔÙ[™\ÚIË	ÕÛ˜[IË	ÓXY\ÛÛ‰Ë	Ñ™\›˜[™\ÉË	Ð™\™Ý˜[	Ë	ÔÚ[[ÛœÉË	ÔÛÛ[šÙIË	ÔšXÚ\›\ÛÛ‰Ë	Õ[	×KB‰Ð›Ü\ÜÚXHÜ][™	Î–ÉÒÛØ™[	Ë	Ð[Û‰Ë	ÔØÚÝ\˜™XÚÉË	ÔžY\œÛÛ‰Ë	ÔÝ™[œÜÛÛ‰Ë	ÑØYÝIË	Ðœ˜[™	Ë	Ò›Ø™H™[[™Ú[IË	Ó›YXÚIË	ÐÚZÝÝY[YZØIË	ÑÝZ\˜\ÜÞIË	Ñ˜Xš[ÈÚ[˜IË	Ò[˜XÚ[É×KB‰Ð˜^Y\ˆ]™\šÝ\Ù[‰Î–ÉÑ›ZÚÙ[‰Ë	Õ\ÛØ˜IË	Ô]X[œØZ	Ë	ÓYY[˜IË	ÑÝY[HÝYIË	Ð[Z^Ø\˜ÚXIË	Õ[X[‰Ë	ÓX^˜IË	Ñ™\›˜[™^‰Ë	ÔØÚXÚÉË	ÑXXžIË	Ó[Ü™Z\˜I×KB‰ÔˆZ\šYÉÎ–ÉÕ˜[™]›ÛÜ™	Ë	ÓÜ˜˜[‰Ë	ÓZÙX˜IË	Ô˜][IË	Ò[œšXÚÉË	Ó\ØIË	ÔÙZ]Ø[	Ë	ÓÝYY˜[ÙÛÉË	Ð˜][YØ\™\‰Ë	Ô›Û][ÉË	ÑÜYIË	ÑÛÛZ\É×KB‰ÑZ[˜XÚœ˜[šÙ\	Î–ÉÐ]X›ÛIË	Ö™]\™\‰Ë	ÒÛØÚ	Ë	ÕX]IË	ÒÜš\Ý[œÙ[‰Ë	Ðœ›ÝÛ‰Ë	ÐÚZXšIË	ÒÚ›[™	Ë	Ð\ÙZÛÉË	Õ^[‰Ë	ÒÛ˜]Y™‰Ë	Ð\šØ\™	Ë	ÑX››Ý][X‰×KB‰ÓX\œÙZ[IÎ–ÉÙH[™ÙIË	ÐYÝY\™	Ë	Ô]˜\™	Ë	Ð˜[\™IË	ÑØ\˜ÚXIË	ÒÚ˜š™\™ÉË	ÕÙXZ	Ë	ÐX™[IË	ÑÜ™Y[ÛÛÙ	Ë	ÑÛÝZ\šIË	ÔZ^[ÉË	ÓX]\^I×KB‰ÐTÈ[Û˜XÛÉÎ–ÉÒ˜YXÚÞIË	ÒÛÚ‰Ë	Õ˜[™\œÛÛ‰Ë	ÑY\‰Ë	ÒÙZ™\‰Ë	ÔØ[™IË	ÔØ[\ÝIË	Ö˜ZØ\šXIË	ÐØ[X\˜IË	ÑÛÛÝš[‰Ë	ÓZ[˜[Z[›ÉË	ÐZÛ[ÝXÚIË	Ð˜[ÙÝ[‰Ë	ÐX›[™I×KB‰Ð™[™šXØIÎ–ÉÕXš[‰Ë	ÔÛØ\™\ÉË	ÕÛX\È\˜]Z›ÉË	Ð[Ûš[ÈÚ[˜IË	Ð˜Z	Ë	ÑZ	Ë	Ó[™Û]	Ë	ÔÝYZÛÝ‰Ë	Ð˜\œ™[™XÚXIË	Ð˜\œ™Z\›ÉË	Ð]\œÛ™\ÉË	Ô˜Y˜HÚ[˜IË	Ô]›Y\ÉË	ÔØÚ™[\\	×KB‰ÑÈÜÉÎ–ÉÑ[ÙÛÈÛÜÝIË	ÐÛ]Y[È˜[[ÜÉË	Ð™Y˜\™ZÉË	ÒÚ]Ú[Ü‰Ë	Ð[™\ÈÛÜÝIË	Õ˜\™[IË	Ô›ÜØ\š[ÉË	Õ™ZYØIË	ÔØ[]IË	Ô\IË	Ð›Üš˜HØZ[ž‰×KB‰ÔÜÜ[™ÈÔ	Î–ÉÔZHÚ[˜IË	ÑÛÛ˜Ø[È[˜XÚ[ÉË	Ñ[ÛX[™IË	Ô]X\™\ÛXIË	Ñœ™\Û™YIË	ÑX˜\Ý	Ë	Ò[X[™	Ë	ÑÝ[XšXIË	Ó[Üš]IË	Õš[˜Ø[ÉË	ÐØ][[ÉË	ÔÝX\™^‰Ë	Ô˜Y˜Y[™[	×KB‰ÔÕˆZ[™Ý™[‰Î–ÉÒÛÝ˜\‰Ë	ÓÛZ‰Ë	Ñ\Ý	Ë	ÑÙY\ZYIË	Ñ›[Z[™ÛÉË	ÓØš\ÜÉË	ÔØ[›ÉË	ÔØÚÝ][‰Ë	ÓZZ›˜[œÉË	Õ[	Ë	Ô\š\ÚXÉË	Ý˜[ˆ›Û[Y[	Ë	Ð›ØYIË	ÔXI×KB‰ÑØ[]\Ø\˜^IÎ–ÉÐØZÚ\‰Ë	ÑÝ]™[˜ÉË	ÔØ[˜Ú^‰Ë	Ð˜\™ZØÚIË	Ò˜ZÛØœÉË	Ñ[X[IË	ÔØ[ZIË	ÔØ\˜IË	ÕÜœ™Z\˜IË	Ð˜]˜ZÛÝ‰Ë	ÐZÙÝ[‰Ë	ÔØ[™IË	ÓÜÚ[Z[‰Ë	ÓX[É×_JCBœ™Y™\œ™YÉÐ]]XÛÈXYšY	×OVÜËœ™\XÙJ	ÓÜ™[IË	ÓX\˜ÛÜÈÜ™[IÊKœ™\XÙJ	Ð˜\œš[ÜÉË	ÔX›È˜\œš[ÜÉÊH›ÜˆÈ[ˆ™Y™\œ™YÉÐ]]XÛÈXYšY	×WCB™›Üˆˆ[ˆ˜XÝÎƒBˆÛÛV×CBˆ›Üˆ[ˆ–ÉÜ^Y\œÉ×NƒBˆYXÝ
-
-NÜÉÛ˜[YI×OXÛX[ŠÉÛ˜[YI×JNÜÉØ\ØÚZI×OX\ØÚZWÛ˜[YJÉÛ˜[YI×JNÃBˆÙ^O[[X™HŽŠ‹œÜ]
-
-VÌVÌK›ÝÙ\Š
-K‹œÜ]
-
-VËLWK›ÝÙ\Š
-JCBˆYˆ›Ý[žJVÉØ\ØÚZI×OO\ÉØ\ØÚZI×HÜˆÙ^JVÉØ\ØÚZI×JOOZÙ^JÉØ\ØÚZI×JH›ÜˆH[ˆÛÛ
-NœÛÛ˜\[™
-
-CBˆYˆØÛÜ™J
-NƒBˆ™YœÏ\™Y™\œ™Y™Ù]
-–ÉØÛX‰×K×JCBˆ]ÏVÚH›ÜˆKˆ[ˆ[[Y\˜]J™YœÊHYˆ‹›ÝÙ\Š
-H[ˆÉØ\ØÚZI×K›ÝÙ\Š
-WCBˆ™]\›ˆ
-L[Z[Š]ÊJYˆ]È[ÙH
-JÜÉÛX]Ú\É×JŒL
-ÊÉÙÛØ[É×HYˆÉÜ›ÛI×HOIÑÛØ[ÙY\\œÉÈ[ÙH
-CBˆÜ›Ý\Ï^Ü›ÛNœÛÜY
-Ü›Üˆ[ˆÛÛYˆÉÜ›ÛI×OO\›ÛWKÙ^O\ØÛÜ™K™]™\œÙOUYJH›Üˆ›ÛH[ˆÉÑÛØ[ÙY\\œÉË	ÑY™[™\œÉË	ÓZYšY[\œÉË	Ñ›ÜØ\™É×_CBˆÚÜÙ[V×CBˆYˆZÙJ›ÛKŠNƒBˆ]˜Z[X›OVÜ›Üˆ[ˆÜ›Ý\ÖÜ›ÛWHYˆ›Ý[ˆÚÜÙ[—CBˆ›Üˆ[ˆ]˜Z[X›VÎ›—N˜ÚÜÙ[‹˜\[™
-
-CBˆZÙJ	ÑÛØ[ÙY\\œÉËJNÝZÙJ	ÑY™[™\œÉË
-NÝZÙJ	ÓZYšY[\œÉËÊNÝZÙJ	Ñ›ÜØ\™ÉËÊCBˆ›Üˆ[ˆÛÜY
-ÛÛÙ^O\ØÛÜ™K™]™\œÙOUYJNƒBˆYˆ[ŠÚÜÙ[ŠOLLN˜œ™XZÃBˆYˆ›Ý[ˆÚÜÙ[ˆ[™ÉÜ›ÛI×HOIÑÛØ[ÙY\\œÉÎ˜ÚÜÙ[‹˜\[™
-
-CBˆZÙJ	ÑÛØ[ÙY\\œÉËJCBˆ›Üˆ[ˆÛÜY
-ÛÛÙ^O\ØÛÜ™K™]™\œÙOUYJNƒBˆYˆ[ŠÚÜÙ[ŠOLLÎ˜œ™XZÃBˆYˆ›Ý[ˆÚÜÙ[Ž˜ÚÜÙ[‹˜\[™
-
-CBˆ\ÜÙ\[ŠÚÜÙ[ŠOOLLÈ[™[ŠÜÉØ\ØÚZI×H›Üˆ[ˆÚÜÙ[ŸJOOLLÃBˆ›Üˆ[ˆÛÛƒBˆ\ÉØ\ØÚZI×NÝÛÜ™Ï[‹œÜ]
-
-NÛX™[[ˆYˆ[ŠŠOLMH[ÙH
-ÛÜ™ÖÌVÌJÉËˆ	ÊÉÈ	Ëš›Ú[ŠÛÜ™ÖÌN—JJNÜÉÛX™[	×O[X™[ÎŒMWCBˆÛXœË˜\[™
-ÉØÛX‰Î™–ÉØÛX‰×K	ØÛÝ[žIÎ™–ÉØÛÝ[žI×K	ÜÛÝ\˜ÙIÎ™–ÉÜÛÝ\˜ÙI×K	ØY][Û˜[ÜÛÝ\˜ÙIÎ™‹™Ù]
-	ØY][Û˜[ÜÛÝ\˜ÙIÊK	Ù]IÎ™–ÉÙ]I×K	ØÛØXÚ	Î™–ÉØÛØXÚ	×K	Ü^Y\œÉÎ˜ÚÜÙ[‹	ÜÜ]XY	ÎœÛÜY
-ÛÛÙ^O\ØÛÜ™K™]™\œÙOUYJ_JCB™\ÚÏXž]X\œ˜^J
-ÛÝ\˜ÙKÉÛÜšYÚ[˜[ÜÙXÝÜ‹Z[XYÙ\ËÙ\ÚÌK˜Y‰ÊKœ™XYØž]\Ê
-JNÚ[™[ÜžOZœÛÛ‹›ØYÊ\™ÜË›^[Ý]œ™XYÝ^
-[˜ÛÙ[™ÏIÝ]‹N	ÊJNÛX\[™ÏV×CB™›Üˆ[žH[ˆ[™[ÜžNƒBˆYˆ›Ý[žVÉÛ˜[YI×K™[™ÝÚ]
-	Ë\ÉÊN˜ÛÛ[YCBˆ]OXž]X\œ˜^J
-ÛÝ\˜ÙKÉÛÜšYÚ[˜[Ù\ÚÌIËÙ[žVÉÛ˜[YI×JKœ™XYØž]\Ê
-JNØÛÝ[\ÝXÝ[œXÚ×Ùœ›ÛJ	Ï’IË]JVÌCBˆÛÝ[žO^ÉÙ[™Û\Ú\ÉÎ‰ÑS‘ÉË	ÜÜZ[‹\ÉÎ‰ÑTÔ	Ë	ÙÙ\›X[‹\ÉÎ‰ÑÑT‰Ë	Ú][K\ÉÎ‰ÒUIË	Ùœ˜[˜ÙK\ÉÎ‰Ñ”IßK™Ù]
-[žVÉÛ˜[YI×JCBˆÜ™\VØÈ›ÜˆÈ[ˆÛXœÈYˆÖÉØÛÝ[žI×OOXÛÝ[žWJÖØÈ›ÜˆÈ[ˆÛXœÈYˆÖÉØÛÝ[žI×HOXÛÝ[žWHYˆÛÝ[žH[ÙHÛXœÃBˆ˜[Y\ÏV×CBˆ›ÜˆH[ˆ˜[™ÙJÛÝ[
-NƒBˆÛX[Ü™\–ÚILÌ—NÜÝ\\ÝXÝ[œXÚ×Ùœ›ÛJ	Ï’IË]K
-ÚJŒÌŠVÌNÙ[™\ÝXÝ[œXÚ×Ùœ›ÛJ	Ï’IË]K
-ÊJÌJJŒÌŠVÌHYˆJÌOÛÝ[[ÙH[Š]JNØ\ÜÙ\[™\Ý\MMBˆYˆ]
-]Ú^™KÊN™]VØ]˜]
-ÜÚ^™WOX\ØÚZWÛ˜[YJÊK™[˜ÛÙJ
-VÎœÚ^™KLWK›\Ý
-Ú^™K‰×	ÊCBˆ]
-
-ÚJŒÌ‹ŽÛX–ÉØÛX‰×JNÜ]
-Ý\ŒÛX–ÉØÛX‰×JNÜ]
-Ý\
-ÌŒŒÛX–ÉØÛØXÚ	×HÜˆ	Ñ]\›ÜHŒ‰ÊCBˆYˆ›Ùš[\ÌŒN™]VÜÝ\
-ÍœÝ\
-ÍLOXž]\ÊÚ]ÊÛX–ÉØÛX‰×JJCBˆ^Y\—ØÛÝ[\ÝXÝ[œXÚ×Ùœ›ÛJ	Ï’	Ë]KÝ\
-ÍŠVÌCBˆ\ÜÙ\[ŠÛX–ÉÜÜ]XY	×JO\^Y\—ØÛÝ[
-ÛX–ÉØÛX‰×K[ŠÛX–ÉÜÜ]XY	×JK^Y\—ØÛÝ[
-CBˆ]˜Z[X›O[\Ý
-ÛX–ÉÜÜ]XY	×JCBˆ›Üˆˆ[ˆÛÜY
-˜[™ÙJ^Y\—ØÛÝ[
-KÙ^O[[X™HŽ››Ý]VÜÝ\
-ÍL
-ÚŠŒŽ
-ÌNJNƒBˆ]\Ý\
-ÍL
-ÚŠŒŽÜ›ÛOVÉÑÛØ[ÙY\\œÉË	ÑY™[™\œÉË	ÓZYšY[\œÉË	Ñ›ÜØ\™É×VÛZ[Š]VØ]
-ÌM—KÊWCBˆ[™^
-
-›Üˆ[ˆ]˜Z[X›HYˆÉÜ›ÛI×OO\›ÛJK]˜Z[X›VÌJNØ]˜Z[X›Kœ™[[Ý™J
-NÜ]
-]M‹ÉÛX™[	×JCBˆYˆ›Ùš[\ÌŒN™]VØ]
-ÌNN˜]
-Ì×OXž]\Ê]šX]\Ê[ˆÛX–ÉÜ^Y\œÉ×JJCBˆ˜[Y\Ë˜\[™
-ÛX–ÉØÛX‰×JCBˆ]Y[žVÉÜÙXÝÜ‰×JLLŽØ\ÜÙ\[Š]JOOY[žVÉÜÚ^™I×NÙ\ÚÖØ]˜]
-Û[Š]JWOY]NÛX\[™Ë˜\[™
-ÉÙš[IÎ™[žVÉÛ˜[YI×K	ØÛXœÉÎ›˜[Y\Ë	ÛÜšYÚ[˜[ÜÜ]XYÜÚ^™\×Ü™\Ù\™Y	Î•Y_JCBˆ
-Ý]Ù[žVÉÛ˜[YI×JKÜš]WØž]\Ê]JCBŠÝ]ÉÙ\ÚÌK˜Y‰ÊKÜš]WØž]\Ê\ÚÊCBŠÝ]ÉÜ›ÜÝ\œËšœÛÛ‰ÊKÜš]WÝ^
-œÛÛ‹™[\ÊÉÙY][Û‰Î‰Ñ]\›ÜHŒ‰Ë	Ý™\œÚ[Û‰Î‰ÌŒ	ÈYˆ›Ùš[\Ì[ÙH	ÌŒŒIÈYˆ›Ùš[\ÌŒH[ÙH	ÌŒŒ	Ë	Ø\×ÛÙ‰Î‰ÌŒ‹LLKLL	Ë	ÜÙ[XÝ[Û‰Î‰ÌÌˆÝ\˜]Y]\›ÜX[ˆÛXœÎÈ]™\žHÜšYÚ[˜[›ÜÝ\ˆÛÝ™[˜[YYœ›ÛH™\ÙX\˜ÚYÜ]XYÉË	Ü˜][™ÜÉÎ‰ÙY]ÜšX[^Y\ˆ›Ùš[\Ë›ÝÙ™šXÚX[˜][™ÜÉÈYˆ›Ùš[\ÌŒH[ÙH	ÛÜšYÚ[˜[Ø[Y\^H]šX]\È™\Ù\™YÈ›ÝÝ\œ™[Ù™šXÚX[˜][™ÜÉË	ØÛXœÉÎ˜ÛXœË	ÜXÚÜÉÎ›X\[™ßK[œÝ\™WØ\ØÚZOQ˜[ÙK[™[LŠJÉ×‰Ë[˜ÛÙ[™ÏIÝ]‹N	ÊCB˜\ÜÙ\[Š\ÚÊOONLLLŒB˜Ú[™ÙY^ÚKËÍLLˆ›ÜˆK
-KŠH[ˆ[[Y\˜]Jš\
-\ÚË
-ÛÝ\˜ÙKÉÛÜšYÚ[˜[ÜÙXÝÜ‹Z[XYÙ\ËÙ\ÚÌK˜Y‰ÊKœ™XYØž]\Ê
-JJHYˆHOXŸCB˜[ÝÙY\Ù]
-
-CB™›ÜˆH[ˆ[™[ÜžNƒBˆYˆVÉÛ˜[YI×K™[™ÝÚ]
-	Ë\ÉÊN˜[ÝÙY\]J˜[™ÙJVÉÜÙXÝÜ‰×KVÉÜÙXÝÜ‰×JÊVÉÜÚ^™I×JÍLLJKËÍLLŠJCB˜\ÜÙ\Ú[™ÙYX[ÝÙYBŠÝ]ÉÝ™\šYšXØ][Û‹Y]KšœÛÛ‰ÊKÜš]WÝ^
-œÛÛ‹™[\ÊÉØÛXœÉÎŒÌ‹	Ù™X]\™YÜ^Y\—ÜÙ[XÝ[ÛœÉÎœÝ[J[ŠÖÉÜ^Y\œÉ×JH›ÜˆÈ[ˆÛXœÊK	ÜXÚÜ×Ý\]Y	Î›[ŠX\[™ÊK	ÜØ[YWÙš[WÛ[™Ý×Ø[™ÛÙ™œÙ]ÉÎ•YK	ÛÛ›WÝ\×ÜÙXÝÜœ×ØÚ[™ÙY	Î•YK	ÜÚLM‰Îš\ÚX‹œÚLMŠ\ÚÊKš^YÙ\Ý
-
-_K[™[LŠJÉ×‰ÊCBœš[
-	ÔTÔÎˆÌˆ™\ÙX\˜ÚYÛXœËMˆ^Y\ˆÙ[XÝ[ÛœË[X[HXÚÜÈ\]Y][˜Ú[™ÙY\ÚÈÙ™œÙ]ÉÊCB
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from modern_profiles24 import kits,attributes
+profiles24=True
+profiles21=True
+parser=argparse.ArgumentParser(description='Rebuild local European edition files from a locally imported original disk and the published roster snapshot.')
+parser.add_argument('--original-dir',type=Path,required=True,help='private imported original directory containing sector-images/disk1.adf and extracted disk1/*.tms')
+parser.add_argument('--layout',type=Path,default=ROOT/'data/european-2026/disk-layout.json')
+parser.add_argument('--rosters',type=Path,default=ROOT/'data/european-2026/rosters-source.json')
+parser.add_argument('--out',type=Path,required=True,help='private output directory for generated edition files')
+args=parser.parse_args()
+original=args.original_dir.resolve();source=original.parent;out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
+facts=json.loads(args.rosters.read_text(encoding='utf-8'));assert len(facts)==32 and all(len(f['players'])>=13 for f in facts)
+supplements={
+ 'Manchester City':('52919--man-city',{'Defenders':['J. Bah','K. Braithwaite','J. Wilson-Esbrand'],'Midfielders':['F. Samba'],'Forwards':['R. McAidoo','Allan','Jeremy Monga']}),
+ 'Bayer Leverkusen':('50109--leverkusen',{'Defenders':['Ben Hawighorst'],'Midfielders':['K. DoÄŸanay','Montrell Culbreath','G. Minutillo'],'Forwards':['D. Buck']}),
+ 'Napoli':('50136--napoli',{'Goalkeepers':['C. Pugliese','D. Spinelli'],'Defenders':['C. Lieto','C. Garofalo'],'Midfielders':['F. BaridÃ³','A. Chiummariello','M. Melnyk'],'Forwards':['Dinis Rodrigues','M. Pereyra']}),
+ 'AS Roma':('50137--roma',{'Defenders':['F. Nardin','M. Mannini','E. Lulli'],'Midfielders':['A. Di Nunzio'],'Forwards':['A. Arena','L. Paratici','M. Camara']})}
+for f in facts:
+ if f['club'] in supplements:
+  slug,roles=supplements[f['club']];f['additional_source']='https://www.uefa.com/nationalassociations/teams/'+slug+'/squad/'
+  for role,names in roles.items():
+   for name in names:
+    if not any(p['name']==name for p in f['players']):f['players'].append({'name':name,'role':role,'matches':0,'goals':0})
+def ascii_name(s):
+ for a,b in {'Ã¸':'o','Ã˜':'O','Å':'L','Å‚':'l','Ä±':'i','ÃŸ':'ss','â€™':"'"}.items():s=s.replace(a,b)
+ return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode()
+def clean(s):
+ words=s.split()
+ if len(words)>=4 and len(words[-2])<=3 and words[-2].endswith('.') and words[-1].lower()==words[-3].lower():words=words[:-2]
+ for k in range(len(words)//2,0,-1):
+  if ' '.join(words[:-k]).lower().endswith(' '.join(words[-k:]).lower()):words=words[:-k];break
+ if len(words)>2 and '.' in words[-1] and words[-1].split('.')[-1].lower()==words[-2].lower():words.pop()
+ if len(words)>2 and words[-1].endswith('.') and len(words[-1])<=3:words.pop()
+ return ' '.join(words)
+favorites=['Mbappe','Vinicius','Rodrygo','Bellingham','Valverde','Courtois','Yamal','Raphinha','Pedri','Gavi','Kounde','Haaland','Foden','Cherki','Doku','Saka','Rice','Odegaard','Saliba','Gyokeres','Salah','Wirtz','Isak','Van Dijk','Palmer','Fernandez','Caicedo','Cunha','Fernandes','Sesko','Gordon','Tonali','Guimaraes','Watkins','Rogers','Solanke','Maddison','Kane','Olise','Musiala','Kimmich','Guirassy','Adeyemi','Brandt','Grimaldo','Schick','Boniface','Nusa','Diomande','Yildiz','Martinez','Thuram','Calhanoglu','Leao','Pulisic','Modric','Vlahovic','Koopmeiners','McTominay','Lukaku','De Bruyne','Dybala','Soule','Dovbyk','Lookman','De Ketelaere','Retegui','Dembele','Doue','Vitinha','Kvaratskhelia','Greenwood','Hojbjerg','Minamino','Akliouche','Pavlidis','Rafa','Samu','Varela','Hjulmand','Trincao','Suarez','Saibari','Veerman','Osimhen','Sane','Torres','Alvarez','Griezmann','Nico Williams','Oihan Sancet','Gerard Moreno','Mikautadze']
+clubs=[]
+preferred={
+'Real Madrid':['Courtois','Militao','Rudiger','Huijsen','Alexander-Arnold','Bellingham','Valverde','Tchouameni','Camavinga','Mbappe','Vinicius','Rodrygo','Lunin'],
+'FC Barcelona':['Joan Garcia','Kounde','Cubarsi','Balde','Cancelo','Pedri','de Jong','Gavi','Olmo','Yamal','Raphinha','Gabriel Jesus','Szczesny'],
+'Manchester City':['Donnarumma','Dias','Guehi','Gvardiol','Lewis','Foden','Cherki','Fernandez','Doku','Haaland','Semenyo','Ndiaye'],
+'Arsenal':['Raya','Saliba','Gabriel','Timber','Calafiori','Rice','Odegaard','Eze','Zubimendi','Saka','Gyokeres','Martinelli','Arrizabalaga'],
+'Liverpool':['Alisson','Van Dijk','Konate','Kerkez','Frimpong','Gravenberch','Mac Allister','Szoboszlai','Wirtz','Salah','Isak','Gakpo','Mamardashvili'],
+'Bayern Munich':['Neuer','Upamecano','Tah','Davies','Stanisic','Kimmich','Musiala','Pavlovic','Olise','Kane','Diaz','Jackson','Urbig'],
+'Paris Saint-Germain':['Chevalier','Hakimi','Marquinhos','Pacho','Mendes','Vitinha','Neves','Ruiz','Dembele','Kvaratskhelia','Doue','Ramos'],
+'Inter Milan':['Sommer','Martinez','Bastoni','Akanji','Bisseck','Dimarco','Barella','Calhanoglu','Sucic','Thuram','Bonny','Esposito'],
+'Chelsea':['Sanchez','Colwill','James','Gusto','Cucurella','Palmer','Caicedo','Fernandez','Neto','Delap','Estevao','Joao Pedro'],
+'Manchester United':['Lammens','De Ligt','Martinez','Yoro','Dalot','Fernandes','Mainoo','Mbeumo','Amad','Cunha','Sesko'],
+'Atletico Madrid':['Oblak','Gimenez','Le Normand','Hancko','Llorente','Barrios','Baena','Koke','Alvarez','Griezmann','Sorloth'],
+'AS Roma':['Svilar','Ndicka','Mancini','Celik','Angelino','Kone','Cristante','Pellegrini','Dybala','Soule','Dovbyk'],
+'Atalanta':['Carnesecchi','Scalvini','Hien','Djimsiti','Bellanova','Ederson','De Roon','Pasalic','De Ketelaere','Lookman','Scamacca'],
+'Napoli':['Meret','Di Lorenzo','Buongiorno','Rrahmani','Spinazzola','McTominay','De Bruyne','Lobotka','Anguissa','Lukaku','Hojlund','Neres'],
+'AC Milan':['Maignan','Tomori','Pavlovic','Gabbia','Estupinan','Modric','Rabiot','Fofana','Pulisic','Leao','Gimenez'],
+'Juventus':['Vicario','Bremer','Kalulu','Kelly','Cambiaso','Koopmeiners','McKennie','Douglas Luiz','Yildiz','Kolo Muani','Conceicao','Woltemade']}
+preferred.update({
+'Athletic Club':['Unai Simon','Daniel Vivian','Yeray Alvarez','Aitor Paredes','Laporte','Oihan Sancet','Benat Prados','Unai Gomez','Nico Williams','Inaki Williams','Alex Berenguer'],
+'Villarreal':['Luiz Junior','Gulacsi','Juan Foyth','Renato Veiga','Sergi Cardona','Logan Costa','Santi Comesana','Pape Gueye','Alberto Moleiro','Gerard Moreno','Mikautadze','Nicolas Pepe'],
+'Newcastle United':['Nick Pope','Ramsdale','Fabian Schar','Sven Botman','Livramento','Lewis Hall','Bruno Guimaraes','Joelinton','Nico Gonzalez','Elanga','Barnes','Wissa','Osula'],
+'Aston Villa':['Suzuki','Matty Cash','Pau Torres','Wan-Bissaka','Lindelof','Kamara','Onana','McGinn','Rogers','Tielemans','Watkins','Abraham','Jackson'],
+'Tottenham':['Kinsky','Dubravka','Danso','Romero','Van de Ven','Porro','Senesi','Tonali','Maddison','Fernandes','Bergvall','Simons','Solanke','Richarlison','Tel'],
+'Borussia Dortmund':['Kobel','Anton','Schlotterbeck','Ryerson','Svensson','Gadou','Brandt','Jobe Bellingham','Nmecha','Chukwuemeka','Guirassy','Fabio Silva','Inacio'],
+'Bayer Leverkusen':['Flekken','Tapsoba','Quansah','Medina','Guela Doue','Aleix Garcia','Tillman','Maza','Fernandez','Schick','Diaby','Moreira'],
+'RB Leipzig':['Vandevoordt','Orban','Lukeba','Raum','Henrichs','Nusa','Seiwald','Ouedraogo','Baumgartner','Romulo','Gruda','Gomis'],
+'Eintracht Frankfurt':['Atubolu','Zetterer','Koch','Theate','Kristensen','Brown','Chaibi','Hojlund','Aseko','Uzun','Knauff','Burkardt','Ebnoutalib'],
+'Marseille':['de Lange','Aguerd','Pavard','Balerdi','Garcia','Hojbjerg','Weah','Abdelli','Greenwood','Gouiri','Paixao','Maupay'],
+'AS Monaco':['Hradecky','Kohn','Vanderson','Dier','Kehrer','Sane','Salisu','Zakaria','Camara','Golovin','Minamino','Akliouche','Balogun','Abline'],
+'Benfica':['Trubin','Soares','Tomas Araujo','Antonio Silva','Bah','Dahl','Lenglet','Sudakov','Barrenechea','Barreiro','Aursnes','Rafa Silva','Pavlidis','Schjelderup'],
+'FC Porto':['Diogo Costa','Claudio Ramos','Bednarek','Kiwior','Alberto Costa','Varela','Rosario','Veiga','Samu','Pepe','Borja Sainz'],
+'Sporting CP':['Rui Silva','Goncalo Inacio','Diomande','Quaresma','Fresneda','Debast','Hjulmand','Doumbia','Morita','Trincao','Catamo','Suarez','Rafael Nel'],
+'PSV Eindhoven':['Kovar','Olij','Dest','Geertruida','Flamingo','Obispo','Sano','Schouten','Mijnans','Til','Perisic','van Bommel','Boadu','Plea'],
+'Galatasaray':['Cakir','Guvenc','Sanchez','Bardakci','Jakobs','Elmali','Sallai','Sara','Torreira','Batrakov','Akgun','Sane','Osimhen','Leao']})
+preferred['Atletico Madrid']=[s.replace('Llorente','Marcos Llorente').replace('Barrios','Pablo Barrios') for s in preferred['Atletico Madrid']]
+for f in facts:
+ pool=[]
+ for p in f['players']:
+  p=dict(p);p['name']=clean(p['name']);p['ascii']=ascii_name(p['name']);
+  key=lambda n:(n.split()[0][0].lower(),n.split()[-1].lower())
+  if not any(q['ascii']==p['ascii'] or key(q['ascii'])==key(p['ascii']) for q in pool):pool.append(p)
+ def score(p):
+  prefs=preferred.get(f['club'],[])
+  hits=[i for i,v in enumerate(prefs) if v.lower() in p['ascii'].lower()]
+  return (10000-min(hits)*40 if hits else 0)+p['matches']*10+(p['goals'] if p['role']!='Goalkeepers' else 0)
+ groups={role:sorted([p for p in pool if p['role']==role],key=score,reverse=True) for role in ['Goalkeepers','Defenders','Midfielders','Forwards']}
+ chosen=[]
+ def take(role,n):
+  available=[p for p in groups[role] if p not in chosen]
+  for p in available[:n]:chosen.append(p)
+ take('Goalkeepers',1);take('Defenders',4);take('Midfielders',3);take('Forwards',3)
+ for p in sorted(pool,key=score,reverse=True):
+  if len(chosen)>=11:break
+  if p not in chosen and p['role']!='Goalkeepers':chosen.append(p)
+ take('Goalkeepers',1)
+ for p in sorted(pool,key=score,reverse=True):
+  if len(chosen)>=13:break
+  if p not in chosen:chosen.append(p)
+ assert len(chosen)==13 and len({p['ascii'] for p in chosen})==13
+ for p in pool:
+  n=p['ascii'];words=n.split();label=n if len(n)<=15 else (words[0][0]+'. '+' '.join(words[1:]));p['label']=label[:15]
+ clubs.append({'club':f['club'],'country':f['country'],'source':f['source'],'additional_source':f.get('additional_source'),'date':f['date'],'coach':f['coach'],'players':chosen,'squad':sorted(pool,key=score,reverse=True)})
+disk=bytearray((source/'original/sector-images/disk1.adf').read_bytes());inventory=json.loads(args.layout.read_text(encoding='utf-8'));mapping=[]
+for entry in inventory:
+ if not entry['name'].endswith('.tms'):continue
+ data=bytearray((source/'original/disk1'/entry['name']).read_bytes());count=struct.unpack_from('>I',data)[0]
+ country={'english.tms':'ENG','spain.tms':'ESP','german.tms':'GER','italy.tms':'ITA','france.tms':'FRA'}.get(entry['name'])
+ order=[c for c in clubs if c['country']==country]+[c for c in clubs if c['country']!=country] if country else clubs
+ names=[]
+ for i in range(count):
+  club=order[i%32];start=struct.unpack_from('>I',data,4+i*32)[0];end=struct.unpack_from('>I',data,4+(i+1)*32)[0] if i+1<count else len(data);assert end-start>=414
+  def put(at,size,s):data[at:at+size]=ascii_name(s).encode()[:size-1].ljust(size,b'\0')
+  put(8+i*32,28,club['club']);put(start,20,club['club']);put(start+20,20,club['coach'] or 'Europe 2026')
+  if profiles21:data[start+44:start+50]=bytes(kits(club['club']))
+  player_count=struct.unpack_from('>H',data,start+42)[0]
+  assert len(club['squad'])>=player_count,(club['club'],len(club['squad']),player_count)
+  available=list(club['squad'])
+  for j in sorted(range(player_count),key=lambda j:not data[start+50+j*28+18]):
+   at=start+50+j*28;role=['Goalkeepers','Defenders','Midfielders','Forwards'][min(data[at+16],3)]
+   p=next((p for p in available if p['role']==role),available[0]);available.remove(p);put(at,16,p['label'])
+   if profiles21:data[at+19:at+27]=bytes(attributes(p,p in club['players']))
+  names.append(club['club'])
+ at=entry['sector']*512;assert len(data)==entry['size'];disk[at:at+len(data)]=data;mapping.append({'file':entry['name'],'clubs':names,'original_squad_sizes_preserved':True})
+ (out/entry['name']).write_bytes(data)
+(out/'disk1.adf').write_bytes(disk)
+(out/'rosters.json').write_text(json.dumps({'edition':'Europe 2026','version':'0.24' if profiles24 else '0.21' if profiles21 else '0.20','as_of':'2026-11-10','selection':'32 curated European clubs; every original roster slot renamed from researched squads','ratings':'editorial player profiles, not official ratings' if profiles21 else 'original gameplay attributes preserved; not current official ratings','clubs':clubs,'packs':mapping},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+assert len(disk)==901120
+changed={i//512 for i,(a,b) in enumerate(zip(disk,(source/'original/sector-images/disk1.adf').read_bytes())) if a!=b}
+allowed=set()
+for e in inventory:
+ if e['name'].endswith('.tms'):allowed.update(range(e['sector'],e['sector']+(e['size']+511)//512))
+assert changed<=allowed
+(out/'verification-data.json').write_text(json.dumps({'clubs':32,'featured_player_selections':sum(len(c['players']) for c in clubs),'packs_updated':len(mapping),'same_file_lengths_and_offsets':True,'only_tms_sectors_changed':True,'sha256':hashlib.sha256(disk).hexdigest()},indent=2)+'\n')
+print('PASS: 32 researched clubs, 416 player selections, all team packs updated at unchanged disk offsets')

@@ -1,27 +1,22 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çYœ›ÛH]Xˆ[\Ü]š[\Ü\™Ü\œÙKÜÝ‚”“ÓÕT]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[ÖÌ—BœX\™Ü\œÙK\™Ý[Y[\œÙ\Š\ØÜš\[ÛIÐ\HHX›\ÚY™Y™\™YH\Ü^H˜[Y\ÈÈHš]˜]HÜšYÚ[˜[X\Ý\‹™^ÛÜK‰ÊBœ˜YØ\™Ý[Y[
-	ËK[X\Ý\‰Ë\OT]™\]Z\™YUYK[IÜš]˜]HÜšYÚ[˜[MŒMMXž]HX\Ý\‹™^œ›ÛHH\Ù\‹[ÝÛ™YTˆ[\Ü	ÊBœ˜YØ\™Ý[Y[
-	ËK\™Y™\™Y\ÉË\OT]Y˜][T“ÓÕÉÙ]KÙ]\›ÜX[‹LŒ‹Ü™Y™\™Y\Ë˜ÜÝ‰ÊBœ˜YØ\™Ý[Y[
-	ËK[Ý]	Ë\OT]™\]Z\™YUYK[IÜš]˜]HÝ]][Ù\›‹ÛX\Ý\‹™^	ÊB˜O\œ\œÙWØ\™ÜÊ
-NÛÜšYÚ[˜[XK›X\Ý\‹œ™XYØž]\Ê
-BšYˆ[ŠÜšYÚ[˜[
-HOLMŒMMœ˜Z\ÙHÞ\Ý[Q^]
-	ÛX\Ý\‹™^]\Ý™H^XÝHMŒMMž]\ÉÊB›[Ù\›Xž]X\œ˜^JÜšYÚ[˜[
-BÚ]Kœ™Y™\™Y\Ë›Ü[Š[˜ÛÙ[™ÏIÝ]‹N\ÚYÉË™]Û[™OIÉÊH\ÈŽ‚ˆ›ÝÜÏ[\Ý
-ÜÝ‹‘XÝ™XY\Š‹[[Z]\IÎÉÊJBšYˆ[Š›ÝÜÊHOLMŽœ˜Z\ÙHÞ\Ý[Q^]
-	Ñ^XÝHMˆ™Y™\™YH˜[YHÛÝÈ\™H™\]Z\™Y	ÊB™›ÜˆK›ÝÈ[ˆ[[Y\˜]J›ÝÜÊN‚ˆYˆ[
-›ÝÖÉÒQ	×JHOZNœ˜Z\ÙHÞ\Ý[Q^]
-	Ô™Y™\™YHQÈ]\Ý™HÛÛYÝ[Ý\È[™Ü™\™Yœ›ÛH™\›ÉÊBˆÛ\›ÝÖÉÓÜšYÚ[˜[ÛÝ	×K™[˜ÛÙJ	Ø\ØÚZIÊNÛX™[\›ÝÖÉÓX™[	×K™[˜ÛÙJ	Ø\ØÚZIÊBˆYˆ›ÝÛÜˆ[ŠX™[
-O›[ŠÛ
-Nœ˜Z\ÙHÞ\Ý[Q^]
-‰Ô™Y™\™YHX™[\ÈÛÈÛ™È›ÜˆÛÝÚ_IÊBˆÚÙ[[Û
-Ø‰×	ÎØÛÝ[[ÜšYÚ[˜[˜ÛÝ[
-ÚÙ[ŠBˆYˆÛÝ[OLNœ˜Z\ÙHÞ\Ý[Q^]
-‰ÓÜšYÚ[˜[™Y™\™YHÛÝÚ_H]\ÝØØÝ\ˆ^XÝHÛ˜ÙNÈ›Ý[™ØÛÝ[IÊBˆ][ÜšYÚ[˜[š[™^
-ÚÙ[ŠNÛ[Ù\›–Ø]˜]
-Û[ŠÛ
-JÌWO[X™[›\Ý
-[ŠÛ
-K‰È	ÊJØ‰×	Â˜K›Ý]œ\™[›ZÙ\Š\™[ÏUYK^\ÝÛÚÏUYJNØK›Ý]Üš]WØž]\Ê[Ù\›ŠBœš[
-	ÕÜ›ÝHš]˜]H[Ù\›‹ÛX\Ý\‹™^ˆMˆ™Y™\™YHšY[ÈÚ[™ÙYÛÙHž]\È[ÝXÚY‰ÊCB
+from pathlib import Path
+import argparse,csv
+ROOT=Path(__file__).resolve().parents[2]
+p=argparse.ArgumentParser(description='Apply the published referee display names to a private original master.dex copy.')
+p.add_argument('--master',type=Path,required=True,help='private original 161654-byte master.dex from the user-owned IPF import')
+p.add_argument('--referees',type=Path,default=ROOT/'data/european-2026/referees.csv')
+p.add_argument('--out',type=Path,required=True,help='private output modern/master.dex')
+a=p.parse_args();original=a.master.read_bytes()
+if len(original)!=161654:raise SystemExit('master.dex must be exactly 161654 bytes')
+modern=bytearray(original)
+with a.referees.open(encoding='utf-8-sig',newline='') as f:
+ rows=list(csv.DictReader(f,delimiter=';'))
+if len(rows)!=16:raise SystemExit('Exactly 16 referee name slots are required')
+for i,row in enumerate(rows):
+ if int(row['ID'])!=i:raise SystemExit('Referee IDs must be contiguous and ordered from zero')
+ old=row['OriginalSlot'].encode('ascii');label=row['Label'].encode('ascii')
+ if not old or len(label)>len(old):raise SystemExit(f'Referee label is too long for slot {i}')
+ token=old+b'\0';count=original.count(token)
+ if count!=1:raise SystemExit(f'Original referee slot {i} must occur exactly once; found {count}')
+ at=original.index(token);modern[at:at+len(old)+1]=label.ljust(len(old),b' ')+b'\0'
+a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_bytes(modern)
+print('Wrote private modern/master.dex: 16 referee fields changed, code bytes untouched.')

@@ -1,102 +1,73 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ‘Y]ÜšX[ÛØ[H›Ùš[\Ëˆ›ÈÛZ[HÙˆÙ™šXÚX[ÛXÙ[œÙY^Y\ˆ˜][™ÜËˆˆˆ‚š[\Ü\ÚX‹™BˆÈ[]H[™XÙ\È[™Ú^\ÚYÛˆ\\È\™HHÜšYÚ[˜[ÛØ[HÚ]Y]Üˆ›Ü›X]‚ˆÈZ[‹HÝš\\ËˆÛÜËÈÛÛ˜\Ý[™ÈÛY]™\Ë[™\ËHXYÛÛ˜[‚’ÒUÏ^Âˆ	Ô™X[XYšY	ÎŠ
-K	ÑÈ˜\˜Ù[Û˜IÎŠKKJK	Ð]]XÛÈXYšY	ÎŠKJKˆ	Ð]]XÈÛX‰ÎŠKJK	Õš[\œ™X[	ÎŠL‹L‹
-K	ÓX[˜Ú\Ý\ˆÚ]IÎŠ‹
-Kˆ	Ð\œÙ[˜[	ÎŠKÊK	Ó]™\œÛÛ	ÎŠKK
-K	ÐÚ[ÙXIÎŠKK
-Kˆ	ÓX[˜Ú\Ý\ˆ[š]Y	ÎŠKË
-K	Ó™]ØØ\ÝH[š]Y	ÎŠËJK	Ð\ÝÛˆš[IÎŠ‹ÊKˆ	ÕÝ[š[IÎŠK
-K	Ð˜^Y\›ˆ][šXÚ	ÎŠKK
-K	Ð›Ü\ÜÚXHÜ][™	ÎŠL‹Ë
-Kˆ	Ð˜^Y\ˆ]™\šÝ\Ù[‰ÎŠKË
-K	ÔˆZ\šYÉÎŠKÊK	ÑZ[˜XÚœ˜[šÙ\	ÎŠËKJKˆ	Ò[\ˆZ[[‰ÎŠKËJK	ÐPÈZ[[‰ÎŠKËJK	Ò]™[\ÉÎŠËJK	Ó˜\ÛIÎŠ‹
-Kˆ	ÐTÈ›ÛXIÎŠL‹
-K	Ð][[IÎŠKËJK	Ô\š\ÈØZ[QÙ\›XZ[‰ÎŠKK
-Kˆ	ÓX\œÙZ[IÎŠ‹
-K	ÐTÈ[Û˜XÛÉÎŠKJK	Ð™[™šXØIÎŠK
-K	ÑÈÜÉÎŠKJKˆ	ÔÜÜ[™ÈÔ	ÎŠMKŠK	ÔÕˆZ[™Ý™[‰ÎŠKJK	ÑØ[]\Ø\˜^IÎŠL‹K
-_B‘’QSÏVÉÜXÙIË	ÜÝ[Z[˜IË	ØYÙÜ™\ÜÚ[Û‰Ë	Ü™\Ú[Y[˜ÙIË	Ü\ÜÚ[™ÉË	ÜÚÛÝ[™ÉË	ÝXÚÛ[™ÉË	ÚÙY\[™É×BˆÈ\ÙH\™HY]ÜšX[›Ùš[\ËØ[Xœ˜]YÈHÜšYÚ[˜[[™Ú[™Kˆ›Ý\ˆX›XÂˆÈPHYÙ\È[™›Ü›YYHXÙKÜÚÛÝ[™ËÜ\ÜÈÛÛ˜\ÝË›ÝH[È˜][™ÜÈ[\Ü‚”ÕT”Ï^Âˆ	ÓX˜\IÎŠM‹ËŒKÍËLKŽKJK	ÒX[[™	ÎŠËLËÌKL‹ËJKˆ	ÖX[X[	ÎŠ‹ÎŒKËÎ
-K	ÒØ[™IÎŠKÌKMË
-Kˆ	Õš[šXÚ]\ÉÎŠMKŽK‹‹Ì
-K	Ð™[[™Ú[IÎŠL‹Î‹ËKÎK
-Kˆ	Õ˜[™\™IÎŠM‹ÍË‹Ë‹
-K	Ô›ÙžYÛÉÎŠÎKËËKKÍK
-Kˆ	ÔYšIÎŠÍËËMKKLKÌËÌË
-K	Ô˜\[šIÎŠLK‹ŽL‹
-Kˆ	ÔØZØIÎŠ‹MÌËKKMK
-K	ÔšXÙIÎŠÍKMÎK‹ÌK
-Kˆ	ÓÙYØX\™	ÎŠÌ‹ËNKL‹ÎKË
-K	ÔØ[X˜IÎŠ‹‹ÍKKÍ‹ÎLK
-Kˆ	ÔØ[Z	ÎŠKKMKÍKËLË
-K	ÕÚ\‰ÎŠKËKLËLK
-Kˆ	Ò\ØZÉÎŠ‹ÎKÍËÍËËÌK
-K	Õ˜[ˆZšÉÎŠÍË‹KMÍKNLK
-Kˆ	Ô[Y\‰ÎŠÎÎK‹‹KË‹
-K	ÐØZXÙYÉÎŠÎKLKËÎKLKË
-Kˆ	Ðœ[›È™\›˜[™\ÉÎŠÌËLKÍÍL‹Ž
-K	ÑÝZ[X\˜Y\ÉÎŠÌËK‹KËÌKK
-Kˆ	ÕØ]Ú[œÉÎŠ‹KŒ‹ÎKÍ‹KË
-K	ÔÛÛ[šÙIÎŠÎK‹Ì‹Ì‹ËK
-Kˆ	Ó]\ÚX[IÎŠ‹‹‹‹ËKLK
-K	ÓÛ\ÙIÎŠ‹‹ŽK‹
-Kˆ	ÒÚ[[ZXÚ	ÎŠŽKMÍLŽKK
-K	ÑÝZ\˜\ÜÞIÎŠÍ‹ÎÌLËËÎ
-Kˆ	ÐY^Y[ZIÎŠMKÎËÌ‹Í‹
-K	ÑÜš[X[ÉÎŠÎKËKËÎÍ‹
-Kˆ	ÔØÚXÚÉÎŠÌ‹ÍKŒKÌËÌ‹
-K	Ó\ØIÎŠLÍKKŒKÍ‹ÎÌ‹
-Kˆ	ÖZ[^‰ÎŠÍË‹ŽK‹‹ÌË
-K	Ó]]\›ÉÎŠ‹ËK‹ÎL
-Kˆ	Õ\˜[IÎŠËŽKLÍK‹
-K	ÐØ[[›ÙÛIÎŠKÌKÌ‹LKÍK
-Kˆ	ÓX[ÉÎŠMÎ‹ËKŽ
-K	Ô[\ÚXÉÎŠ‹Ë‹‹
-Kˆ	Ó[ÙšXÉÎŠÍËMŒKL‹ÍŽ
-K	ÓXÕÛZ[˜^IÎŠÍËLK‹LÍ‹Î
-Kˆ	ÑHœ^[™IÎŠKÍ‹ËÍL‹ŒK
-K	ÑX˜[IÎŠÍKÌNËËÌË
-Kˆ	ÔÛÝ[IÎŠËÍ‹ÎŒK‹ÎKÌ‹
-K	ÑHÙ][Y\™IÎŠÎKÎKMÍ‹‹‹
-Kˆ	Ñ[X™[IÎŠL‹ÎK‹ÍK
-K	Õš][šIÎŠÎLKŒKLKÍKÍK
-Kˆ	ÒÝ˜\˜]ÚÚ[XIÎŠËMKÌËKË
-K	ÑÜ™Y[ÛÛÙ	ÎŠ‹ÍË‹ÍÎKÌ‹
-Kˆ	ÐZÛ[ÝXÚIÎŠ‹Î‹ÍËË
-K	Ô]›Y\ÉÎŠÎËŽKËÍKÍK
-Kˆ	ÔØ[]IÎŠÎKÍL‹KËÍK
-K	Ò[X[™	ÎŠÌKKKÎKNK
-Kˆ	Õš[˜Ø[ÉÎŠËÎK‹‹KÎ
-K	ÔØZX˜\šIÎŠKŒ‹KËKŒË
-Kˆ	ÓÜÚ[Z[‰ÎŠLKKÎKÎK
-K	ÔØ[™IÎŠLÍ‹Ë‹ËÍ
-Kˆ	Ð[˜\™^‰ÎŠ‹ŽÌË‹ËLK
-K	ÑÜšY^›X[›‰ÎŠÍK‹ŒËÌËËË
-Kˆ	ÓšXÛÈÚ[X[\ÉÎŠMKËÎKÍ‹
-K	ÓÚZ[ˆØ[˜Ù]	ÎŠÎÎNÍË‹‹LK
-Kˆ	ÑÙ\˜\™[Ü™[›ÉÎŠÌKÍŒÍ‹ËK‹
-Kˆ	ÐÛÝ\Ú\ÉÎŠK‹Ì‹‹ÌKNŒKLŠK	ÑÛ›˜\[[XIÎŠL‹ËÍKK‹NL
-Kˆ	Ð[\ÜÛÛ‰ÎŠNÌKÎŒŒËL
-K	Ó™]Y\‰ÎŠMËK‹KŒËKÊKˆ	ÓXZYÛ˜[‰ÎŠNÌ‹ÎKŒJK	ÔÛÛ[Y\‰ÎŠËŽÌÌËÍ‹MËŒŠKˆ	ÓØ›ZÉÎŠKËÍKKNŒ‹
-K	ÔÝš[\‰ÎŠL‹ŽÍ‹ÎKŽNŒ‹J_B™YˆÚ]ÊÛXŠN‚ˆÛYORÒUÖØÛX—NØ]Ø^OJËË
-HYˆÛYVÌH[ˆ
-LŠH[ÙH
-
-Bˆ™]\›ˆ\Ý
-ÛYJØ]Ø^JB™Yˆ]šX]\Ê^Y\‹™X]\™YQ˜[ÙJN‚ˆ›ÛO\^Y\–ÉÜ›ÛI×NÛ˜[YO\^Y\–ÉØ\ØÚZI×NÛX]Ú\Ï\^Y\‹™Ù]
-	ÛX]Ú\ÉË
-Bˆ˜\ÙO^ÉÑÛØ[ÙY\\œÉÎ–ÍLËKÍ‹Í‹ŒKÍ—K	ÑY™[™\œÉÎ–ÍÌKÎÌKÌÎKK	ÓZYšY[\œÉÎ–ÍÍKKŒÌËKKK	Ñ›ÜØ\™ÉÎ–ÎKÍ‹LÌ‹Ì‹ÎKÍK_VÜ›ÛWBˆÈÛX[]\›Z[š\ÝXÈY™™\™[˜Ù\ÎÈØœÙ\™Y]\›ÜX[ˆ\X\˜[˜Ù\È\Ý[™ÝZ\ÚˆÈ\ÝX›\ÚY^Y\œÈœ›ÛH\ÜË]\ÙY™\Ù\™\Ëˆ\È\È[ˆ\Ý[X]K›Ý]™H›Ü›K‚ˆÚYJÈYˆ™X]\™Y[ÙHLÊJÊˆYˆX]Ú\ÏMˆ[ÙH
-BˆÙYYZ\ÚX‹œÚLMŠ˜[YK™[˜ÛÙJ
-JK™YÙ\Ý
-
-Bˆ˜[Y\ÏVÛX^
-KZ[ŠMŠÊÚYYˆH›Ý[ˆ
-‹ÊH[ÙH
-JÜÙYYÚWIMKLŠJH›ÜˆKˆ[ˆ[[Y\˜]J˜\ÙJWBˆYˆ›ÛOOIÑÛØ[ÙY\\œÉÎ˜[Y\ÖÍ×O[Z[ŠL‹˜\ÙVÍ×JÜÚY
-Bˆ›Üˆœ˜YÛY[›Ùš[H[ˆÕT”Ëš][\Ê
-N‚ˆYˆ™KœÙX\˜Ú
-‰×‰ÊÜ™K™\ØØ\Jœ˜YÛY[
-JÜ‰×‰Ë˜[YK™K’JN˜[Y\Ï[\Ý
-›Ùš[JNØœ™XZÂˆÈÝÜ™HZYÚž]\È[ˆXÛÙYTÈÜ™\ŽˆXÙKÜÝ[Z[˜KØYÙÜ™\ÜÚ[Û‹Ü™\Ú[Y[˜ÙKˆÈ\ÜÚ[™ËÜÚÛÝ[™ËÝXÚÛ[™ËÚÙY\[™ËˆÙY\H[™Ú[™H]Ø^Hœ›ÛHž]HÝ™\™›ÝË‚ˆ[˜ÛÙYVÛX^
-ÌZ[ŠŒŒŒ
-ÌŠŠJH›Üˆˆ[ˆ˜[Y\×Bˆ^Y\–ÉÙÛØ[Ü›Ùš[I×O^ÉÜØØ[WÌÎNIÎ™XÝ
-š\
-’QSË˜[Y\ÊJK	Øž]\ÉÎ™[˜ÛÙY	ÚÚ[™	Î‰ÙY]ÜšX[\Ý[X]IßBˆ™]\›ˆ[˜ÛÙY
+"""Editorial Goal! profiles. No claim of official/licensed player ratings."""
+import hashlib,re
+# Palette indices and six design types are the original Goal! kit editor format.
+# 0 plain, 1 stripes, 2 hoops, 3 contrasting sleeves, 4 halves, 5 diagonal.
+KITS={
+ 'Real Madrid':(4,4,0),'FC Barcelona':(9,1,1),'Atletico Madrid':(4,9,1),
+ 'Athletic Club':(9,4,1),'Villarreal':(12,12,0),'Manchester City':(2,4,0),
+ 'Arsenal':(9,4,3),'Liverpool':(9,9,0),'Chelsea':(1,1,0),
+ 'Manchester United':(9,7,0),'Newcastle United':(4,7,1),'Aston Villa':(8,2,3),
+ 'Tottenham':(4,1,0),'Bayern Munich':(9,9,0),'Borussia Dortmund':(12,7,0),
+ 'Bayer Leverkusen':(9,7,0),'RB Leipzig':(4,9,3),'Eintracht Frankfurt':(7,9,1),
+ 'Inter Milan':(1,7,1),'AC Milan':(9,7,1),'Juventus':(4,7,1),'Napoli':(2,4,0),
+ 'AS Roma':(8,12,0),'Atalanta':(1,7,1),'Paris Saint-Germain':(1,9,0),
+ 'Marseille':(4,2,0),'AS Monaco':(9,4,5),'Benfica':(9,4,0),'FC Porto':(1,4,1),
+ 'Sporting CP':(4,15,2),'PSV Eindhoven':(9,4,1),'Galatasaray':(12,9,4)}
+FIELDS=['pace','stamina','aggression','resilience','passing','shooting','tackling','keeping']
+# These are editorial profiles, calibrated to the original engine. Four public
+# EA pages informed the pace/shooting/pass contrasts, not a bulk ratings import.
+STARS={
+ 'Mbappe':(96,83,61,77,80,91,29,9),'Haaland':(87,80,88,93,71,92,47,9),
+ 'Yamal':(86,78,40,61,87,84,38,8),'Kane':(65,80,70,84,85,94,47,8),
+ 'Vinicius':(95,84,48,69,82,86,30,8),'Bellingham':(80,92,78,86,87,85,79,8),
+ 'Valverde':(88,96,77,86,88,83,82,8),'Rodrygo':(88,79,43,67,81,85,35,8),
+ 'Pedri':(77,87,55,65,91,73,73,8),'Raphinha':(91,88,66,68,84,88,52,8),
+ 'Saka':(88,86,54,73,85,85,55,8),'Rice':(75,94,78,85,86,70,89,8),
+ 'Odegaard':(72,87,58,65,92,79,67,8),'Saliba':(82,82,75,89,76,38,91,8),
+ 'Salah':(89,85,55,75,83,90,43,8),'Wirtz':(81,83,45,64,90,83,51,8),
+ 'Isak':(86,79,48,77,77,87,31,8),'Van Dijk':(77,82,81,94,75,58,91,8),
+ 'Palmer':(78,79,42,66,89,87,46,8),'Caicedo':(79,91,84,83,79,51,87,8),
+ 'Bruno Fernandes':(73,91,74,74,92,84,68,8),'Guimaraes':(73,89,82,81,87,71,81,8),
+ 'Watkins':(86,89,62,79,76,85,43,8),'Solanke':(79,86,72,84,72,83,45,8),
+ 'Musiala':(86,82,46,66,87,85,51,8),'Olise':(86,80,42,68,89,86,44,8),
+ 'Kimmich':(69,94,84,74,90,69,85,8),'Guirassy':(76,78,70,90,67,87,38,8),
+ 'Adeyemi':(95,78,48,67,72,80,36,8),'Grimaldo':(79,87,65,67,88,78,76,8),
+ 'Schick':(72,75,60,85,70,87,32,8),'Nusa':(90,75,41,61,76,78,32,8),
+ 'Yildiz':(84,77,42,69,82,82,33,8),'Lautaro':(82,87,85,86,78,88,50,8),
+ 'Thuram':(88,83,69,90,74,85,42,8),'Calhanoglu':(65,84,71,72,90,81,75,8),
+ 'Leao':(94,78,42,83,80,85,28,8),'Pulisic':(88,82,47,64,82,84,42,8),
+ 'Modric':(64,77,54,61,92,74,68,8),'McTominay':(77,91,82,90,74,82,78,8),
+ 'De Bruyne':(65,76,67,74,92,84,61,8),'Dybala':(75,70,40,58,87,87,33,8),
+ 'Soule':(83,76,38,61,82,79,32,8),'De Ketelaere':(79,79,54,76,82,82,48,8),
+ 'Dembele':(92,79,42,64,84,88,35,8),'Vitinha':(78,91,61,64,91,75,75,8),
+ 'Kvaratskhelia':(87,84,55,73,84,85,43,8),'Greenwood':(86,77,42,74,78,85,32,8),
+ 'Akliouche':(82,78,44,64,82,77,47,8),'Pavlidis':(78,83,69,83,74,85,35,8),
+ 'Samu':(84,79,74,92,65,83,35,8),'Hjulmand':(71,89,85,84,79,58,85,8),
+ 'Trincao':(83,79,40,66,82,81,38,8),'Saibari':(84,85,62,81,83,81,63,8),
+ 'Osimhen':(91,85,78,88,65,88,39,8),'Sane':(90,76,40,67,82,83,34,8),
+ 'Alvarez':(86,88,68,73,82,87,51,8),'Griezmann':(75,82,63,70,87,87,67,8),
+ 'Nico Williams':(94,81,40,67,79,80,36,8),'Oihan Sancet':(78,78,58,77,82,82,51,8),
+ 'Gerard Moreno':(71,74,60,76,83,85,42,8),
+ 'Courtois':(49,66,32,86,71,18,21,92),'Donnarumma':(52,67,35,89,66,18,24,90),
+ 'Alisson':(58,70,40,85,78,20,23,90),'Neuer':(57,65,42,81,84,23,25,87),
+ 'Maignan':(58,70,42,84,79,20,24,89),'Sommer':(47,68,30,73,76,17,20,86),
+ 'Oblak':(45,67,34,85,65,18,22,88),'Svilar':(52,68,36,79,68,18,22,85)}
+def kits(club):
+ home=KITS[club];away=(7,7,0) if home[0] in (4,12) else (4,4,0)
+ return list(home+away)
+def attributes(player,featured=False):
+ role=player['role'];name=player['ascii'];matches=player.get('matches',0)
+ base={'Goalkeepers':[53,65,36,76,64,20,25,76],'Defenders':[71,78,70,81,70,44,79,8],'Midfielders':[75,81,60,73,80,65,65,8],'Forwards':[81,76,50,72,72,79,35,8]}[role]
+ # Small deterministic differences; observed European appearances distinguish
+ # established players from less-used reserves. This is an estimate, not live form.
+ shift=(3 if featured else -3)+(2 if matches>=6 else 0)
+ seed=hashlib.sha256(name.encode()).digest()
+ values=[max(5,min(94,v+(shift if i not in (2,7) else 0)+seed[i]%5-2)) for i,v in enumerate(base)]
+ if role=='Goalkeepers':values[7]=min(92,base[7]+shift)
+ for fragment,profile in STARS.items():
+  if re.search(r'\b'+re.escape(fragment)+r'\b',name,re.I):values=list(profile);break
+ # Store eight bytes in decoded TMS order: pace/stamina/aggression/resilience,
+ # passing/shooting/tackling/keeping. Keep the engine away from byte overflow.
+ encoded=[max(30,min(220,20+2*v)) for v in values]
+ player['goal_profile']={'scale_0_99':dict(zip(FIELDS,values)),'bytes':encoded,'kind':'editorial estimate'}
+ return encoded
