@@ -1,2 +1,111 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈ™XZ[[™ÈHÚ[™İÜÈKŒŒL[™[™›ÚYKŒHÜÃBƒB•\È™\ÜÚ]ÜH›İÈ[˜ÛY\ÈH›Ú™Xİ[İÛ™Yœ›Û[™Tˆ[\ÜÜ˜\\‹Üİ[[YKÙ]šXÙH[Ù[Ë[™›ÚY˜]˜KÒ“’H[YÜ˜][Û‹[™HÙ[™\šXÈİ]XÈÛÙHÙ[™\˜]Ü‹ˆÙ[™\˜]YÛØ[H[œİXİ[ÛˆÛÙH\È›İ[˜ÛYYˆ]]\İ™HÙ[™\˜]YØØ[Hœ›ÛHHZ[\‰ÜÈİÛˆ[›[ÙYšYYÛØ[HŒKŒHÔÈNMÈ[XYÙ\ËˆÈ›İÛÜHØ[YH[XYÙ\ËXÛÙYX\İ\‹™^š[\ËÙXİÜˆ[XYÙ\ËÙ[™\˜]YÊÊËÛØš™XİËØ]™Hİ]\ËËİ˜XÙHX\ÈÜˆSHÛ˜\ÚİÈ[È\È™\ÜÚ]ÜKƒBƒBˆÈÈ™[X\ÙHØÛÜCBƒB‹HÚ[™İÜÈKŒŒLˆ›Ü™\›\ÜÈ[ØÜ™Y[ˆHY˜][ÛÛ™šYİ\˜X›H\ÜXİ˜][È[™HX]Ú[™È™XÛÛ\][˜Ú\ˆÙ][™ÜËƒB‹H[™›ÚYKŒNˆT“MZ[Ú]Hš]™H›ÜÜÙY™XÛÛ\XÚY]™[Y[È]™[È[™Ø]™KÜ™\İ[YH[YÚXš[]H[\ËƒB‹HHÚ[™İÜÈ[™[™›ÚYœ›Û[™È\ÙHÙ\\˜]HÜİ[YÜ˜][ÛœËˆ[™›ÚY	ÜÈÑÈÙ\ÜÚ[Ûˆ[™Ù™ˆ[™MˆÚPˆ˜]]™HXœ˜\H[YÛ›Y[\™H[™›ÚY[Û›KƒBƒBˆÈÈ[›™YÛÛ\Û™[È[™XÙ[œÚ[™ÃBƒBŸÛÛ\Û™[[ˆÈÛİ\˜ÙH]šY[˜ÙH[™[Z]ÈBŸKKHKKHKKHBŸ™XÛÛ\XÚY]™[Y[ÈÑÈM™˜˜MŒY™M˜ØØ˜ÎØÌMLMÍXÌÙMX\È\ÈH™\šYšYYØØ[ÑÈÚXÚÛİ][™H˜[YH[ˆØİ[Y[][Û‹ÔÑËU™\šYšXØ][Û‹LLKšœÛÛ˜ˆ™]Z[ˆ]ÈPÑS”ÑH[™H[™Y˜ÚY]›ÜËØÒ”ÓÓˆ›İXÙ\ËˆHÑÈXÙ[œÙH\›Z]È\ÙHÚ]HØ[YH[™\ˆ]È\›\È[™Ù\\˜][H™\İšXİÈ][˜Ú\ˆ\ÙKˆBŸĞTÒ[YÈ›Üˆ[™›ÚYœ›ÙTÛÛZ[KØØ\Ú[YØÛÛ[Z]YØŒLL™˜ŒXL˜LLŒÌLLXÍ™˜X™LLXM˜\™Ü\KØØ\Ú[YË]™YKšœÛÛ˜[œÈH[Ûİ\˜ÙH™YKˆH[™›ÚYZ[XØÙ\È\È^XİÚ]ÚXÚÛİ]ÜˆÚXÚÜÈ[ˆ[œXÚÙYÛİ\˜ÙH™YHYØZ[œİHÛÛ[Z]YÚ]›Ø‹İ™YH\Ú\ËˆÙY\HÛÛ\]HÔÈXÛÙ\ˆXœ˜\HXÙ[˜ÙKˆ]˜\œÈØ[H[™ÛÛ[Y\˜ÚX[\›ÙXİØXİ]š]H\ÙKˆBŸĞTÒ[YÈ›ÜˆÚ[™İÜÈ^\İ[™ÈØ\Ú[YË™[ˆHÚ[™İÜÈXÚØYÙHHİ\œ™[™\È™XÛÜ™ÈH]›È™\šYšXX›HZ[ÙËÛİ\˜ÙH\ÚÜˆÛÛ\[\ˆ™XÚ\HZ[™È]š[˜\HÈH[™›ÚYÛİ\˜ÙH[‹ˆÈ›İÛZ[H]X\[™ËˆHØØ[HZ[™\XÙ[Y[]\İ™HXYHœ›ÛHH\›Z]YÛİ\˜ÙHÚXÚÛİ][™˜[Y]YYØZ[œİH[\Ü\ˆ™Y›Ü™H\ÙKˆBƒB•HĞTÒ[YÈÛİ\˜ÙH[ˆÙ\È›İ]Ù[ˆ›İ™HH›İ™[˜[˜ÙHÙˆHÚ[™İÜÈˆH›Ú™Xİ\È\İšX]Yš]˜][KÛ›Û‹XÛÛ[Y\˜ÚX[H[™\ˆHXÛÙ\‰ÜÈİ]Y\›\ËˆHÛİ\˜ÙH[™[›İXÙH]\İXØÛÛ\[H[H[ÙYšYYXÛÙ\ˆZ[ƒBƒBˆÈÈØØ[[œ]™\\˜][ÛƒBƒBŒKˆÙY\HÛÈÜšYÚ[˜[š[\ÈÛØ[Ñ\ÚÌ[ÙŒ‹š\˜[™ÛØ[Ñ\ÚÌ›ÙŒ‹š\˜[ˆHš]˜]HÛÜšÚ[™È›Û\‹ˆ^H\™H™]™\ˆİÛ›ØYYH\ÙHZ[ØÜš\ËƒBŒ‹ˆZ[Üˆ›İšYHHĞTÒ[YÈXÛÙ\ˆ›ÜˆH\™Ù]]›Ü›Kˆ›Üˆ[™›ÚYÚXÚÈİ]H^Xİ[ˆX›İ™H[™™]Z[ˆHÛÛ\]HÛİ\˜ÙH\˜Ú]™H[™PÑSÑKˆ›ÜˆÚ[™İÜË\ÙHHØØ[ˆHÜšYÚ[˜[Ûİ\˜ÙK]ËXš[˜\HX\[™È\È™\Ù[H[™\šYšYYƒBŒËˆ\ÙHHš]˜]HÛİ\˜ÙKYÙ[™\˜][Ûˆ[\Ü\ˆÈ˜[Y]H[™XÛÙH›İØØ[[XYÙ\ÈÚ]İ]\Z[™ÈH™[X\ÙHY][Ûˆ]ÚˆZ[][ˆ[ˆš\İX[İY[È]™[Ü\ˆİÙ\”Ú[Ú]ÛÛ›ÛÙÛÈÜİ˜ÊÊÌMÈÑRØÈÒZ[YÜ˜][Û‹ÜÚ\™YÛÛËÚ[\ÜÛÜšYÚ[˜[Ù›Ü—Ü]Ú˜ÜÑ™N‘—ÛØ[\š]˜]W[\ÜSÜšYÚ[˜[Q›Ü‹T]Ú™^X[ˆ[ˆ—ÛØ[\š]˜]W[\ÜSÜšYÚ[˜[Q›Ü‹T]Ú™^H—ÛØ[\š]˜]WÛØ[Ñ\ÚÌ[ÙŒ‹š\ˆ—ÛØ[\š]˜]WÛØ[Ñ\ÚÌ›ÙŒ‹š\ˆ—ÛØ[\š]˜]WØ\Ú[YË™—ÛØ[\š]˜]W[\ÜYˆHš]™HXÛÙY˜\ÙHš[\È]\İİ^Hš]˜]KƒBˆYˆ[İH]™HØØ[HÙ[™\˜]Y[Ù\›ˆY][Ûˆš[\Ë™\\™HHš]˜]H[Ù\›˜›Û\ˆÛÛZ[š[™ÈX\İ\‹™^\ÚÌK˜Y˜[™[İ\ˆ][œZÙ]˜Üİ˜ˆœ›ÛHHØ[YH]™[Ü\ˆÚ[ÛÛ\[HÛÛËÛXZÙWÙY][Û—Ü]Ú˜ÜÚ]ÛÛ›ÛÙÛÈÜİ˜ÊÊÌMÈÑRØÈÛÛËÛXZÙWÙY][Û—Ü]Ú˜ÜÑ™N‘—ÛØ[\š]˜]WXZÙKQÛØ[QY][Û‹T]Ú™^X[ˆ[ƒBƒBˆİÙ\œÚ[Bˆ—ÛØ[\š]˜]WXZÙKQÛØ[QY][Û‹T]Ú™^HBˆ—ÛØ[\š]˜]W[\ÜYÜšYÚ[˜[\ÚÌWX\İ\‹™^Bˆ—ÛØ[\š]˜]W[\ÜYÜšYÚ[˜[ÙXİÜ‹Z[XYÙ\×\ÚÌK˜YˆBˆ—ÛØ[\š]˜]W[Ù\›—X\İ\‹™^Bˆ—ÛØ[\š]˜]W[Ù\›—\ÚÌK˜YˆBˆ—ÛØ[\š]˜]W[Ù\›—Y][Û‹œ]ÚBˆBƒBˆH]ÚÙ[™\˜]ÜˆÛ›H[˜ÛÙ\ÈH[NÈ]Ù\È›İ™XÜ™X]HH[Ù\›ˆ›Üİ\ˆš[˜\šY\ÈÜˆİ\œ™[X[H]KˆÜÙH]\İ[™XYH^\İØØ[KˆH™\ÜÚ]ÜHÙ\È›İ[˜ÛYH]›ÜšY]\HØ[YKY\š]™YY][Ûˆ]HÜˆH[Ù[™\˜]Üˆ›Üˆ]ÛÈ[ˆ^Xİ[Ù\›‹YY][Ûˆ™XZ[İ[™YYÈHX]Ú[™ÈØØ[\ÜÙ]È[™ÔÕ‹ƒBKˆ[œİ[ÛÛËØÛÙYÙ[‹Ü™\]Z\™[Y[ËÜ™X]HHØØ[Z\ÜÚ[™Ë\ÙXİÜˆ™\ÜÚ]ÛÛËØÛÙYÙ[‹ÛZ\ÜÚ[™×ÜÙXİÜ—Ü™\ÜœX[ˆ[ˆÛÛËØÛÙYÙ[‹Ù\ØÛİ™\—Üİ\\œXYØZ[œİ[İ\ˆš]˜]H[\ÜY›ÙÜ˜[H[™\ÚÈ^[ØYËˆ™]šY]ÈHØ[™Y]HÜÈ[™™\X]\ØÛİ™\HÚ]HØØ[[œ]ØÙ[˜\š[ÜÈ™\]Z\™YH[İ\ˆ[[™YZ[ˆÙ[™\˜]H[˜ÜÚ]ÛÛËÙÙ[™\˜]WÛØØ[ÚÙ\›™[œXˆÙY\HÈX\[œİXİ[ÛˆÛ˜\ÚİËÙ[™\˜]YÊÊË[[\›YYX]HSH[XYÙ\Ë[™ÛÛ\[YÙ\›™[Øš™XİÈİ]ÚYHHÚXÚÛİ]ˆHÙ[™\˜]Üˆ\È]\›Z[š\İXÈ›ÜˆHİ\YYØØ[›ÙÜ˜[KX\Û˜\ÚİÈ[™[›™YØ\İÛ™H™\œÚ[ÛÈHÚÜİ\\˜XÙH\È›İH[YØ[YHÛÙHÛİ™\˜YÙHÛZ[KƒBƒBˆÈÈÚ[™İÜÈœ›Û[™Z[BƒB•\ÙH[ˆš\İX[İY[È]™[Ü\ˆİÙ\”Ú[]ÛˆËH[›™Y™XÛÛ\XÚY]™[Y[ÈÑÈÚXÚÛİ]]È™[X\ÙHÓUİ]XÈXœ˜\KHØØ[Ù[™\˜]Y[˜Ü[™HØØ[XÛÙ\ˆƒBƒB˜İÙ\œÚ[Bœ]ÛˆÛÛËØZ[İÚ[™İÜËœHBˆKZÙ\›™[\Ûİ\˜ÙH—ÛØ[\š]˜]WÙ\›™[[˜ÜBˆK\ÙÈ—\×™XÛÛ\XÚY]™[Y[ÈBˆK\ÙË[Xˆ—\×™XÛÛ\XÚY]™[Y[×Z[™[X\ÙW›ØXÚY]™[Y[Ë›XˆBˆKXØ\Ú[YÈ—ÛØ[\š]˜]WXÛÙ\—Ø\Ú[YË™BˆK[İ]—ÛØ[\š]˜]WZ[Ú[™İÜÃB˜BƒB•HØÜš\ÛÛ\[\ÈHX›XÈÚ[™İÜÈœ›Û[™[™Üİ[Ù[Ë[šÜÈHØØ[Ù[™\˜]Y˜[œÛ][Ûˆ[™[›™YÑË[™Üš]\ÈHZ[™\ÜÚ][œ]\Ú\ËˆHXÛÙ\ˆ\ÈÛÜYY™\ÚYHH^Xİ]X›KˆXÚØYÙHØØ[H[\ÜY\Ù\ˆ]HÛ›H[ÈHš]˜]H\İÚ[œİ[›Û\ÈÈ›İÛÛ[Z]]ƒBƒBˆÈÈ[™›ÚYT“MZ[BƒB”İ\H[™›ÚYÛÛ[X[™[[™HÛÛÈ
-Z[]ÛÛÈÍJKTHÍK‘ÈŒÌ‘ÈMËHØ[YHØØ[Ù[™\˜]Y[˜ÜH^XİÑÈÚXÚÛİ]HØØ[T“MĞTÒ[YÈXœ˜\KÜÛİ\˜ÙH\˜Ú]™KÛXÙ[œÙK[™Hš]˜]H[Ù\›˜›Û\ˆÜ™X]YX›İ™KˆZ[HT“MXÛÙ\ˆœ›ÛHH^XİĞTÒ[YÈ[ˆÚ]ÛÛËØZ[ØØ\Ú[Y×Ø[™›ÚYœXƒBƒB˜İÙ\œÚ[Bœ]ÛˆÛÛËØZ[ØØ\Ú[Y×Ø[™›ÚYœHBˆK\Ûİ\˜ÙH—\×Ø\Ú[YÈBˆK[™È—[™›ÚY™×ÌŒŒMLŒBˆK[İ]—ÛØ[\š]˜]WXÛÙ\ƒB˜BƒB•HXÛÙ\ˆØÜš\ÚXÚÜÈH^XİÛİ\˜ÙHÛÛ[Z][™[Z]ÈHÛİ\˜ÙH\˜Ú]™KXÙ[˜ÙHÛÜH[™\Ú™\Üˆ[ˆZ[[™›ÚYƒBƒB˜İÙ\œÚ[Bœ]Ûˆ[YÜ˜][Û‹Ø[™›ÚYØZ[œHBˆKZ™È—[™›ÚY™ËLMÈBˆKXZ[]ÛÛÈ—[™›ÚYZ[]ÛÛ×ÍKŒŒBˆK\]›Ü›H—[™›ÚY]›Ü›\×[™›ÚYLÍHBˆK[™È—[™›ÚY™×ÌŒŒMLŒBˆKZÙ\›™[\Ûİ\˜ÙH—ÛØ[\š]˜]WÙ\›™[[˜ÜBˆK[[Ù\›‹Y]KY\ˆ—ÛØ[\š]˜]W[Ù\›ˆBˆKXØ\Ú[YÈ—ÛØ[\š]˜]WXÛÙ\—X˜Ø\Ú[XYÙKœÛÈBˆKXØ\Ú[YË\Ûİ\˜ÙKX\˜Ú]™H—ÛØ[\š]˜]WXÛÙ\—Ø\Ú[YË\Ûİ\˜ÙKš\BˆKXØ\Ú[YË[XÙ[œÙH—ÛØ[\š]˜]WXÛÙ\—PÑSÑKBˆKXXÚY]™[Y[Ë\ÙÈ—\×™XÛÛ\XÚY]™[Y[ÈBˆK]ÛÜšËY\ˆ—ÛØ[\š]˜]WZ[[™›ÚYBˆK[İ]]—ÛØ[\š]˜]WZ[ÓĞS]ŒKŒKX[™›ÚYX\›M˜\ÃB˜BƒB”Ù]ÓĞSÒÑVTÕÔ‘XÓĞSÒÑVTÕÔ‘WĞSPTØÓĞSÒÑVTÕÔ‘WÔTÔÕÓÔ‘[™ÓĞSÒÑVWÔTÔÕÓÔ‘[ˆHØØ[Z[[š\›Û›Y[ˆHÚYÛš[™ÈÙ^H[™Ü™Y[X[È\™H›İİÜ™Y[ˆH™\ÜÚ]ÜKˆ\ÈØÜš\XZÙ\È[ˆTÈÚ]İ]ÜšYÚ[˜[Ø[YHš[\ÎÈš\œİ][˜Ú[\ÜÈH\Ù\‰ÜÈİÛˆÛÜY\Ëˆ]ÚXÚÜÈHTÈ\˜Ú]™KMˆÚPˆ[YÛ›Y[ÚYÛ˜]\™H[™Ø[YKY]HXœÙ[˜ÙK[ˆ™XÛÜ™ÈÒKLMˆ[ˆZ[\™\ÜX\›M]KšœÛÛ˜ƒBƒBˆÈÈ™\šYšXØ][Ûˆ›İ[™\CBƒB•H™\ÜÚ]ÜHÛÛZ[œÈÜİ[]™[ØœÙ\™\ˆ\İÈ[™H™[X\ÙHX[šY™\İËˆHÛX[‹\›ÛÛK[™]ËY[™™XZ[\ÈÛ›HÛÛ™š\›YYY\ˆHXZ[Z[™\ˆ[œÈ›İÛÛ[X[™ÈÚ]š]˜]HØØ[[œ]È[™ÛÛ\\™\ÈHİ]]™Z]š[Üˆ[™ÚXÚÜİ[\ËˆHİ\œ™[X›XÈÚ[™İÜÈØ[››İY]™H]šX]YÈH[›™YĞTÒ[YÈÛİ\˜ÙKˆ›ÈÛZ[H\ÈXYH\™H]HX›XÈ™\È[Û™HØ[ˆ™YÙ[™\˜]HHš]˜]HØ[YH˜[œÛ][ÛˆÚ]İ]HZ[\‰ÜÈİÛˆÛÙK\]Ø\\™\ËƒB
+# Rebuilding the Windows 1.0.10 and Android 1.0.9 ports
+
+This repository now includes the project-owned frontend, IPF import wrapper, host runtime/device models, Android Java/JNI integration, and the generic static code generator. Generated Goal! instruction code is not included. It must be generated locally from the builder's own unmodified Goal! v1.1 SPS 1817 images. Do not copy game images, decoded `master.dex` files, sector images, generated C++/objects, save states, PC/trace maps or RAM snapshots into this repository.
+
+## Release scope
+
+- Windows 1.0.10: borderless fullscreen by default, configurable aspect ratio and the matching RecompLauncher settings.
+- Android 1.0.9: ARM64 build with the five proposed Recomp Achievements events and save/resume eligibility rules.
+- The Windows and Android frontends use separate host integrations. Android's SDK session handoff and 16 KiB native library alignment are Android-only.
+
+## Pinned components and licensing
+
+| Component | Pin / source | Evidence and limits |
+| --- | --- | --- |
+| Recomp Achievements SDK | `e4646fba61fe46442ccbc87c1690a74dd9b73de5` | This is the verified local SDK checkout and the value in `Documentation/SDK-Verification-109.json`. Retain its LICENSE and the bundled rcheevos/cJSON notices. The SDK license permits use with a Game under its terms and separately restricts launcher use. |
+| CAPSImg for Android | `FrodeSolheim/capsimg` commit `ed4cb0912fb1a2a0d5203111c6f6abd50d411b56` | `third_party/capsimg-tree.json` pins the full source tree. The Android build accepts this exact Git checkout or checks an unpacked source tree against the committed Git blob/tree hashes. Keep the complete SPS Decoder Library licence. It bars sale and commercial-product/activity use. |
+| CAPSImg for Windows | x64 DLL in the Windows 1.0.10 preview package; SHA-256 `BAC2D4507CD8CAE40ACAED0D83A566310DF721C734B081F59633F32ABA2BE189` | The DLL matches the binary in the locally available `capsimage-modern.zip`; its `Version.txt` says `5.1.3-master`. The [FS-UAE CAPSImg archive index](https://fs-uae.net/files/CAPSImg/Master/5.1.3-master/) lists a Windows x86-64 package of the same version dated 2021-11-10. The local archive was not retained with its original URL and its hash has not been compared with that public package, so this is a strong version match, not a byte-for-byte origin proof. The DLL passed the private IPF import check. The Android source pin below has `BASEVERSION.FS` 5.1.1 and does not establish this DLL's source provenance or build recipe. |
+
+The CAPSImg source pin does not itself prove the provenance of the Windows DLL. The project is distributed privately/non-commercially under the decoder's stated terms. The source and full notice must accompany any modified decoder build.
+
+## Local input preparation
+
+1. Keep the two original files `Goal_Disk1of2.ipf` and `Goal_Disk2of2.ipf` in a private working folder. They are never downloaded by these build scripts.
+2. Build or provide the CAPSImg decoder for the target platform. For Android, check out the exact pin above and retain the complete source archive and `LICENCE.txt`. For Windows, the tested 5.1.3-master DLL is identified above, but its source commit and build recipe remain unverified.
+3. Use the private source-generation importer to validate and decode both local images without applying the release edition patch. Build it in an x64 Visual Studio Developer PowerShell with `cl /nologo /std:c++17 /EHsc /Iintegration/shared tools/import_original_for_patch.cpp /Fe:D:\goal-private\Import-Original-For-Patch.exe`, then run `D:\goal-private\Import-Original-For-Patch.exe D:\goal-private\Goal_Disk1of2.ipf D:\goal-private\Goal_Disk2of2.ipf D:\goal-private\capsimg.dll D:\goal-private\imported`. The five decoded base files must stay private.
+4. Recreate the European edition without adding game data to the repository. The public roster snapshot is dated 2026-11-10; player profiles are editorial estimates. First extract the nine TMS files from your private imported disk, then generate the private edited disk and CSV:
+
+   ```powershell
+   python tools/data/extract_tms.py `
+     --disk1 D:\goal-private\imported\original\sector-images\disk1.adf `
+     --out D:\goal-private\imported\original\disk1
+   python tools/data/generate_european_edition.py `
+     --original-dir D:\goal-private\imported\original `
+     --out D:\goal-private\modern
+   python tools/data/generate_referee_master.py `
+     --master D:\goal-private\imported\original\disk1\master.dex `
+     --out D:\goal-private\modern\master.dex
+   python tools/data/write_data_pack.py `
+     --edition-dir D:\goal-private\modern `
+     --output D:\goal-private\modern\Datenpaket.csv
+   ```
+
+   The generated CSV matches `defaults/Datenpaket.csv`. Compile the patch writer from an x64 Visual Studio Developer PowerShell:
+
+   ```powershell
+   cl /nologo /std:c++17 /EHsc /Iintegration/windows tools/make_edition_patch.cpp /Fe:D:\goal-private\Make-Goal-Edition-Patch.exe
+   ```
+
+   Then run:
+
+   ```powershell
+   D:\goal-private\Make-Goal-Edition-Patch.exe `
+     D:\goal-private\imported\original\disk1\master.dex `
+     D:\goal-private\imported\original\sector-images\disk1.adf `
+     D:\goal-private\modern\master.dex `
+     D:\goal-private\modern\disk1.adf `
+     D:\goal-private\modern\edition.patch
+   ```
+
+   The generator uses only your private imported files, the public roster snapshot and the public scripts. It writes the binary patch locally; do not commit generated disk images, master files, sector data or the patch.
+5. Install `tools/codegen/requirements.txt`, create the local missing-sector report with `tools/codegen/missing_sector_report.py`, then run `tools/codegen/discover_startup.py` against your private imported program and disk payloads. Review the candidate PCs and repeat discovery with the local input scenarios required by your intended build. Generate `full.cpp` with `tools/generate_local_kernel.py`. Keep the PC map, instruction snapshots, generated C++, all intermediate RAM images, and compiled kernel objects outside the checkout. The generator is deterministic for the supplied local program, map, snapshots and pinned Capstone version; a short startup trace is not a full-game code coverage claim.
+
+## Windows frontend build
+
+Use an x64 Visual Studio Developer PowerShell, Python 3, the pinned Recomp Achievements SDK checkout, its Release x64 `/MT` static library, the local generated `full.cpp`, and a local x64 decoder DLL:
+
+```powershell
+python tools/build_windows.py `
+  --kernel-source D:\goal-private\kernel\full.cpp `
+  --sdk D:\deps\RecompAchievements `
+  --sdk-lib D:\deps\RecompAchievements\build\Release\rl_achievements.lib `
+  --capsimg D:\goal-private\decoder\capsimg.dll `
+  --out D:\goal-private\build\windows
+```
+
+The script compiles the public Windows frontend and host models, links the local generated translation and pinned SDK, and writes a build report with input hashes. The decoder is copied beside the executable. Package locally imported user data only into a private test/install folder; do not commit it.
+
+## Android ARM64 build
+
+Supply Android command-line tools (build-tools 35), API 35, NDK r30, JDK 17, the same local generated `full.cpp`, the exact SDK checkout, a local ARM64 CAPSImg library/source archive/license, and the private `modern` folder created above. Build the ARM64 decoder from the exact CAPSImg pin with `tools/build_capsimg_android.py`:
+
+```powershell
+python tools/build_capsimg_android.py `
+  --source D:\deps\capsimg `
+  --ndk D:\Android\ndk\30.0.1492268 `
+  --out D:\goal-private\decoder
+```
+
+The decoder script checks the exact source commit and emits a source archive, licence copy and hash report. Then build Android:
+
+```powershell
+python integration/android/build.py `
+  --jdk D:\Android\jdk-17 `
+  --build-tools D:\Android\build-tools\35.0.0 `
+  --platform D:\Android\platforms\android-35 `
+  --ndk D:\Android\ndk\30.0.1492268 `
+  --kernel-source D:\goal-private\kernel\full.cpp `
+  --modern-data-dir D:\goal-private\modern `
+  --capsimg D:\goal-private\decoder\libcapsimage.so `
+  --capsimg-source-archive D:\goal-private\decoder\capsimg-source.zip `
+  --capsimg-license D:\goal-private\decoder\LICENCE.txt `
+  --achievements-sdk D:\deps\RecompAchievements `
+  --work-dir D:\goal-private\build\android `
+  --output D:\goal-private\build\GOAL-v1.0.9-android-arm64.apk
+```
+
+Set `GOAL_KEYSTORE`, `GOAL_KEYSTORE_ALIAS`, `GOAL_KEYSTORE_PASSWORD` and `GOAL_KEY_PASSWORD` in the local build environment. The signing key and credentials are not stored in the repository. This script makes an APK without original game files; first launch imports the user's own copies. It checks the APK archive, 16 KiB alignment, signature and game-data absence, then records SHA-256 in `build-report-arm64-v8a.json`.
+
+## Verification boundary
+
+The repository contains host-level observer tests and the release manifests. A clean-room, end-to-end rebuild is only confirmed after a maintainer runs both commands with private local inputs and compares the output behavior and checksums. The current public Windows DLL cannot yet be attributed to the pinned CAPSImg source. No claim is made here that the public repo alone can regenerate the private game translation without the builder's own code-path captures.

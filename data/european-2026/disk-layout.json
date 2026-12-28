@@ -1,0 +1,919 @@
+[
+  {
+    "name": "disk1.dsk",
+    "directory_offset": 1024,
+    "sector": 6,
+    "size": 0,
+    "missing_sectors": [],
+    "status": "disk_identifier"
+  },
+  {
+    "name": "master.dex",
+    "directory_offset": 1040,
+    "sector": 6,
+    "size": 161654,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "24c8e90367038bcacee98ae80f0ba50155e12e474955271a693b2a0443c0d82f"
+  },
+  {
+    "name": "fonts.dat",
+    "directory_offset": 1056,
+    "sector": 322,
+    "size": 5548,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "edea57b354dd1abc41635f207ab4e64c0b847d9fed021aa4ea7867ed913e5816"
+  },
+  {
+    "name": "text.eng",
+    "directory_offset": 1072,
+    "sector": 333,
+    "size": 6493,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "4a5c696a9374f03060919d00e482ff45d5b9551818facdcce20f537b19488f7a"
+  },
+  {
+    "name": "text.fre",
+    "directory_offset": 1088,
+    "sector": 346,
+    "size": 7347,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7ac53abcbcae0e2737664afce97f272e39dfc43eac2dee14be055d536d56c1da"
+  },
+  {
+    "name": "text.ger",
+    "directory_offset": 1104,
+    "sector": 361,
+    "size": 7406,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0cd1df698f2dceeda87ff7cef2ad807995394343c5d727503f8ce2c7063460ec"
+  },
+  {
+    "name": "text.ita",
+    "directory_offset": 1120,
+    "sector": 376,
+    "size": 7534,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "e65c5e77b17f19c68660fa02a1bd4a60583581b89e8afe247eaf7472a935eb50"
+  },
+  {
+    "name": "text.spa",
+    "directory_offset": 1136,
+    "sector": 391,
+    "size": 7274,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "e755d65841180b4c860c4b92b9c9e430cebab25ca72bc3a116be9922e5f222d8"
+  },
+  {
+    "name": "text.nor",
+    "directory_offset": 1152,
+    "sector": 406,
+    "size": 6822,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "43b1a493c73aef88a0dba46a35a1f578bccc1bacc00cdab3161a857d29117ae7"
+  },
+  {
+    "name": "abox.men",
+    "directory_offset": 1168,
+    "sector": 420,
+    "size": 132,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "cf3ccefdf04b444ddee177af5a8e4d5b43863f1157ed7e6c6e94283aef20931d"
+  },
+  {
+    "name": "allteams.men",
+    "directory_offset": 1184,
+    "sector": 421,
+    "size": 2862,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "fa07153a48d99e8a226d522624a96082b9c0a89edb2e51b0b12a3a2f50b8fd2e"
+  },
+  {
+    "name": "arcade.men",
+    "directory_offset": 1200,
+    "sector": 427,
+    "size": 1896,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "f0a50f9ef6655f226249305c5c2714fcd4999d2383f51a8a804f072245c8f989"
+  },
+  {
+    "name": "cup.men",
+    "directory_offset": 1216,
+    "sector": 431,
+    "size": 3072,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1a3e156cd0b2f4f3280f0493141a0b669ba7cb5d35676e176cbf97cb459b18e2"
+  },
+  {
+    "name": "descup.men",
+    "directory_offset": 1232,
+    "sector": 437,
+    "size": 1308,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "53276ca868c14104d1137615cb23cbcadf2819b6cf250769c84afa2e0aae9d0d"
+  },
+  {
+    "name": "desleag.men",
+    "directory_offset": 1248,
+    "sector": 440,
+    "size": 1266,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "5d6283884d93e8c9bc005c6f130375d948a865ddcb72b67444e523fa9eed30e0"
+  },
+  {
+    "name": "dialog.men",
+    "directory_offset": 1264,
+    "sector": 443,
+    "size": 216,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "d9007bc4a1d7b344bc9be1356ae6779f6204c6acbddbc13e0c7607ee79ee67fe"
+  },
+  {
+    "name": "dialog2.men",
+    "directory_offset": 1280,
+    "sector": 444,
+    "size": 216,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3904d2d6292378222e8b19b62737d278672b8a732ed1674ecf3896a2661bdb46"
+  },
+  {
+    "name": "edteam.men",
+    "directory_offset": 1296,
+    "sector": 445,
+    "size": 720,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "c714c0eee396f098bff1fb68f6a4d0aef5e086163715ea57498e919a5a76dbf1"
+  },
+  {
+    "name": "enterbox.men",
+    "directory_offset": 1312,
+    "sector": 447,
+    "size": 258,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0d9312c53acd87e7d796914d3a6f2259fe7c82cb9c4319818410d605e40f9cfa"
+  },
+  {
+    "name": "exchoice.men",
+    "directory_offset": 1328,
+    "sector": 448,
+    "size": 174,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "a4dfd78d679ceab6652ef67b52bd72a32a21c2ab115506ce5898aa9f90ea61e9"
+  },
+  {
+    "name": "fselect.men",
+    "directory_offset": 1344,
+    "sector": 449,
+    "size": 930,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "27b94f1c987f834230090b3ad29e7e51688b16e4d48bec5dd265cfe32c36261f"
+  },
+  {
+    "name": "kitdes.men",
+    "directory_offset": 1360,
+    "sector": 451,
+    "size": 2400,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1d377f916b29fe6dd9083138c2dc38db1d22266da2852cb84d8e80dbc41f7c6a"
+  },
+  {
+    "name": "language.men",
+    "directory_offset": 1376,
+    "sector": 456,
+    "size": 510,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "da6c76c5886a6eca74f5889f4a650b5714d586b4cc09f225303e1a67f24be906"
+  },
+  {
+    "name": "lcup.men",
+    "directory_offset": 1392,
+    "sector": 457,
+    "size": 468,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "b8c6eb47f1dd4872d1bb72818fd0f26665210da7eae52ac7ef9014d0e430ebc0"
+  },
+  {
+    "name": "league.men",
+    "directory_offset": 1408,
+    "sector": 458,
+    "size": 6222,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7c80b234582cff24fa67dc3decc6f6c3310ac50f7a13375fca086cab88a6538c"
+  },
+  {
+    "name": "matstat.men",
+    "directory_offset": 1424,
+    "sector": 471,
+    "size": 300,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "ce4573c1952c366fb1ad16a2b4b7ea73008a12e9c5d719c63d24e2caf349530a"
+  },
+  {
+    "name": "mstart.men",
+    "directory_offset": 1440,
+    "sector": 472,
+    "size": 216,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7ae7d7dc1373005cde4e81e6984087ad46e731001ff139842e8d5541541bce03"
+  },
+  {
+    "name": "mstat.men",
+    "directory_offset": 1456,
+    "sector": 473,
+    "size": 720,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "e32c1d2fa1458adf90a43a84122da9f94342db91ef1b1d180128b1483aecfa99"
+  },
+  {
+    "name": "mtoss.men",
+    "directory_offset": 1472,
+    "sector": 475,
+    "size": 426,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "bb462bac0749626d1c95bd210d637613b69e71d3ce376675d6448a3bd6b75c96"
+  },
+  {
+    "name": "options.men",
+    "directory_offset": 1488,
+    "sector": 476,
+    "size": 2316,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "5db4d56575e8ed55352816a8042aa6165c6efd5fbb1553b50f2e37644575a155"
+  },
+  {
+    "name": "pickref.men",
+    "directory_offset": 1504,
+    "sector": 481,
+    "size": 888,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "5f98bc167708991c6aeeffee6b68109c2103821051b00f797fd0657f6bc51ce8"
+  },
+  {
+    "name": "pickview.men",
+    "directory_offset": 1520,
+    "sector": 483,
+    "size": 216,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "a0877267609c6d44b632608ed75b9fcc29e12acb8954f06692bcc8f628ee0dcf"
+  },
+  {
+    "name": "plyrstat.men",
+    "directory_offset": 1536,
+    "sector": 484,
+    "size": 1266,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3707af3a3915b9569f4fd9a54bdf0b0cae65b94fb02eaeda2d5c6e30e199f367"
+  },
+  {
+    "name": "practice.men",
+    "directory_offset": 1552,
+    "sector": 487,
+    "size": 636,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0e054a9a5af0831e523fab3c6215c04987572d70b2f81fa436075ced0829c3e6"
+  },
+  {
+    "name": "repdata.men",
+    "directory_offset": 1568,
+    "sector": 489,
+    "size": 1098,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "94890b13398634560f711122e12f7bf2c968efea9634f6cca1576a635a28662b"
+  },
+  {
+    "name": "replist.men",
+    "directory_offset": 1584,
+    "sector": 492,
+    "size": 1224,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "8e533545d3941d8360b0dece90b5adcb08e4e8e38fd9d7a734aec27508e4a8e7"
+  },
+  {
+    "name": "report.men",
+    "directory_offset": 1600,
+    "sector": 495,
+    "size": 2022,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1e0cd27ff6816e7eb8182fc79f911beb0e9f5f20ec5f52854cb7f2c3c5187cf4"
+  },
+  {
+    "name": "selteams.men",
+    "directory_offset": 1616,
+    "sector": 499,
+    "size": 258,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3f663279ca3195254362c86c26c21b597e025cd36369e56e7b04450fcd4bce8e"
+  },
+  {
+    "name": "singmatc.men",
+    "directory_offset": 1632,
+    "sector": 500,
+    "size": 762,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "f277c103ffc6cb2f0cbc6d9bc702220d00fbac142a236ff455c42fea094057d0"
+  },
+  {
+    "name": "slctteam.men",
+    "directory_offset": 1648,
+    "sector": 502,
+    "size": 300,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "31452bf7f556b529893df2180e7ddde011c5552ccc9211c274c30d5837fab656"
+  },
+  {
+    "name": "squad.men",
+    "directory_offset": 1664,
+    "sector": 503,
+    "size": 2274,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0d7c8f6ece3d35b3758128e8464211ae599f96e24a98d2eb03b8385c3854dd0f"
+  },
+  {
+    "name": "substac.men",
+    "directory_offset": 1680,
+    "sector": 508,
+    "size": 174,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "d3dcdebd6e4789fab11197e3696d85012d90707a8ab1cef7edc70f3e5fb56cd0"
+  },
+  {
+    "name": "tactopt.men",
+    "directory_offset": 1696,
+    "sector": 509,
+    "size": 468,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0f239831935ec721b4aa6e326abd53fe9e811f3541e0f65d06643d7d85737d50"
+  },
+  {
+    "name": "testopt.men",
+    "directory_offset": 1712,
+    "sector": 510,
+    "size": 636,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "ef61c4eb38ced7bb8fc88e134dd474b5f272ad61608c1842b5e772b82e423c86"
+  },
+  {
+    "name": "totalsqd.men",
+    "directory_offset": 1728,
+    "sector": 512,
+    "size": 4080,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "f7f7535d96d84e227a2a79bfcf7eceaddc7d58bfd213a6c3844a269db32dcf62"
+  },
+  {
+    "name": "wipedisk.men",
+    "directory_offset": 1744,
+    "sector": 520,
+    "size": 468,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "d507d732e0cd3c0ce87ef9b2633232a856c813353575a797786cd333cec25d06"
+  },
+  {
+    "name": "keeper.iff",
+    "directory_offset": 1760,
+    "sector": 521,
+    "size": 18918,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "99737ed67a0e8dbb0b641e50688661903b1b8b88844e27f206a305ae7d5af310"
+  },
+  {
+    "name": "keeperwb.iff",
+    "directory_offset": 1776,
+    "sector": 558,
+    "size": 13830,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1c268c578b9ff9ab85693ebf3d36c77c078686f2c8165a64508aa216da06d166"
+  },
+  {
+    "name": "tinykp.iff",
+    "directory_offset": 1792,
+    "sector": 586,
+    "size": 9516,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "5f02f1a30eee519d9352c6a0dbde57e66604f863a6ef9b852ff3979b962d6471"
+  },
+  {
+    "name": "tinykpwb.iff",
+    "directory_offset": 1808,
+    "sector": 605,
+    "size": 6944,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1461b85511b6122a129da153b598d3557ff11458b6ca60204a50ed4865fe728f"
+  },
+  {
+    "name": "tiny1.iff",
+    "directory_offset": 1824,
+    "sector": 619,
+    "size": 8488,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "56c973754e0705fdb99afed56e434be3c18c147a78c7213e0bf30b84fb6d276b"
+  },
+  {
+    "name": "tiny2.iff",
+    "directory_offset": 1840,
+    "sector": 636,
+    "size": 7616,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "ab9ec29c227e61fde0cde636fe7e8202e4df6c8aed9b7915400f347018305b7d"
+  },
+  {
+    "name": "ball.spr",
+    "directory_offset": 1856,
+    "sector": 651,
+    "size": 1760,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "363dd789c07e7ef29674adb810c23c1fd5a4c191c6114bc0b5fb38f67ec4ae5d"
+  },
+  {
+    "name": "shadow.spr",
+    "directory_offset": 1872,
+    "sector": 655,
+    "size": 320,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "703af9fccc905226055dd5bdb4d0334658830773c49bec0a5978c6858263b611"
+  },
+  {
+    "name": "bongo1.abs",
+    "directory_offset": 1888,
+    "sector": 656,
+    "size": 1420,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "906512d37da328112c7899fc0babb9a67cd2b33eed21240487e6b3fc7b3eb47b"
+  },
+  {
+    "name": "bongo3.abs",
+    "directory_offset": 1904,
+    "sector": 659,
+    "size": 2348,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3f940f6e0eb662483469139d8fe3da8c03ba3bdcfb3183219b0d0e6c756e5741"
+  },
+  {
+    "name": "bounce1.abs",
+    "directory_offset": 1920,
+    "sector": 664,
+    "size": 702,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "764f334d7c10c09eae3a5775eef2a6f0af73a63be71f15ba04093416611ce7b1"
+  },
+  {
+    "name": "chant10.abs",
+    "directory_offset": 1936,
+    "sector": 666,
+    "size": 11358,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7e9e05755d8915e2320fe9baf5cbfe7938d1bd8b68a7c576458b9a503f91bb1b"
+  },
+  {
+    "name": "chant4.abs",
+    "directory_offset": 1952,
+    "sector": 689,
+    "size": 7550,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "173f36437c4a269f27890a3213439f1e3d6ac66742d72726f8f609922bdd9ddd"
+  },
+  {
+    "name": "chant7.abs",
+    "directory_offset": 1968,
+    "sector": 704,
+    "size": 10978,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7ff98a9381599e40f6a0eaaadc5666e25f0319525cac00e6515fdb56ee9d01c0"
+  },
+  {
+    "name": "cheersv2.abs",
+    "directory_offset": 1984,
+    "sector": 726,
+    "size": 19840,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "f151063acde3079d09abed3232b365042fee8d99bd13d77cb348441e33275ae4"
+  },
+  {
+    "name": "hitpost1.abs",
+    "directory_offset": 2000,
+    "sector": 765,
+    "size": 2172,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "f06bc77940b8159c44fd3a71a9d6fb0f50d6928109b08735194d00bab9b40b69"
+  },
+  {
+    "name": "hitpost3.abs",
+    "directory_offset": 2016,
+    "sector": 770,
+    "size": 4980,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "9eb78b3b9555573e89da43769f748a3a01c2eb749751b7a2e4bc6d295765609c"
+  },
+  {
+    "name": "horn5.abs",
+    "directory_offset": 2032,
+    "sector": 780,
+    "size": 3192,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "29818dbf105b79290a2858b06bdb6fbf26009ec3276c440cd17d02e4cd173653"
+  },
+  {
+    "name": "kick1.abs",
+    "directory_offset": 2048,
+    "sector": 787,
+    "size": 1594,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "56885d895e2da51717d142bbbc67463fd0369f9be47911b932d6088fcb363309"
+  },
+  {
+    "name": "nearclap.abs",
+    "directory_offset": 2064,
+    "sector": 791,
+    "size": 20106,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "6c0a8b293b726c4366c657f8b3eb2344897aff589d53339a30232e2aa8b8a24b"
+  },
+  {
+    "name": "ouch.abs",
+    "directory_offset": 2080,
+    "sector": 831,
+    "size": 1682,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3fc5b0bff3f4ae215d40d5377c11c8f7e7f085c87452ad67295074504601c933"
+  },
+  {
+    "name": "score1.abs",
+    "directory_offset": 2096,
+    "sector": 835,
+    "size": 14188,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "4062715c2c4d6056c679f470c9cf8dd002987377f338dad3418b443ba0421380"
+  },
+  {
+    "name": "whistle4.abs",
+    "directory_offset": 2112,
+    "sector": 863,
+    "size": 814,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "c63c3c735d1340156c921b7eff87a1d49f1e90fe4b4b268838c4839130c0f1f3"
+  },
+  {
+    "name": "whistles.abs",
+    "directory_offset": 2128,
+    "sector": 865,
+    "size": 9484,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0e342bb1ec84051caf654cf6d487300b54f58218a706ce2076dbaf41d76a5a20"
+  },
+  {
+    "name": "4-2-4.tac",
+    "directory_offset": 2144,
+    "sector": 884,
+    "size": 6080,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "76293f0d675e72ffb49347e90adca7fa08896d11b4fef0401449abf124f222f0"
+  },
+  {
+    "name": "4-3-3.tac",
+    "directory_offset": 2160,
+    "sector": 896,
+    "size": 6080,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3291883fa251741fa2536809ae8b03c801011b56a7846cfdafc103f6bdda398f"
+  },
+  {
+    "name": "4-4-2.tac",
+    "directory_offset": 2176,
+    "sector": 908,
+    "size": 6080,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "62944c8fb81301e358648c4f884263b674ed6c5a545cbad695f238a71e767865"
+  },
+  {
+    "name": "5-3-2.tac",
+    "directory_offset": 2192,
+    "sector": 920,
+    "size": 6080,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "b1ec4e36bca04d4eb3bc291286c75cc4e5cc4ae92eb4cd8dec699167c6df771f"
+  },
+  {
+    "name": "arcade.tms",
+    "directory_offset": 2208,
+    "sector": 932,
+    "size": 896,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "480c3b411220f0bb4861c8621985aab4ffe742a1b2994d4a8cc1ceb4ed49a0e6"
+  },
+  {
+    "name": "english.tms",
+    "directory_offset": 2224,
+    "sector": 934,
+    "size": 19660,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3edc6768d3b076bda3719fbd0bc1a93d7dd46d65af8b0078f7f47fa76461b1cd"
+  },
+  {
+    "name": "european.tms",
+    "directory_offset": 2240,
+    "sector": 973,
+    "size": 22984,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "ca0442e57bcd9ef847a8daf7ba21daf053a989fceedcd6e8b072e46e126b0def"
+  },
+  {
+    "name": "france.tms",
+    "directory_offset": 2256,
+    "sector": 1018,
+    "size": 13124,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "226072cd54f3c7a789ebddab89f663214c0777040a2e18ecfac893d56f887d68"
+  },
+  {
+    "name": "german.tms",
+    "directory_offset": 2272,
+    "sector": 1044,
+    "size": 13912,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7fad505cbe95338d414ffb37d719e8eeb49d4c9347eb5f615298eaf3190ebbf8"
+  },
+  {
+    "name": "italy.tms",
+    "directory_offset": 2288,
+    "sector": 1072,
+    "size": 13128,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1ebbc82413153ee90bda9f1cae91ea8b687198c98bcdda50e37f59141e06f9d0"
+  },
+  {
+    "name": "national.tms",
+    "directory_offset": 2304,
+    "sector": 1098,
+    "size": 17636,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "1ec93a00111d1aaa31e2301afa774df8d256c6de4572c1799be0c8b4e8984701"
+  },
+  {
+    "name": "scotland.tms",
+    "directory_offset": 2320,
+    "sector": 1133,
+    "size": 8324,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0ed3b905ea26ac933d1f307d1b2ac7a9cc9ca322fe2f3afe253eb87d9e1fde32"
+  },
+  {
+    "name": "spain.tms",
+    "directory_offset": 2336,
+    "sector": 1150,
+    "size": 14944,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "7e64fa3e169c5b90d2d6f82c355043b89489bf7e7845ad35674cfde7195c388d"
+  },
+  {
+    "name": "adiball.iff",
+    "directory_offset": 2352,
+    "sector": 1180,
+    "size": 2112,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "254eadeafc88ed0b05294ec8fe41cb142f3554f56ea8873751a9cde6b4f1641c"
+  },
+  {
+    "name": "kit1bico.iff",
+    "directory_offset": 2368,
+    "sector": 1185,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "fac9fe6ee51bb7d16a2562c3e58719adde2c47771b80b14af38044ca4602eb5f"
+  },
+  {
+    "name": "kit1ico.iff",
+    "directory_offset": 2384,
+    "sector": 1187,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "9f8543621c3192db6e92f230dcba39aaf9eb9b9f556aed39d2ae7c3b29d44a8e"
+  },
+  {
+    "name": "kit2bico.iff",
+    "directory_offset": 2400,
+    "sector": 1189,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "5d932fc49b3028baa154ccabbe62b72cb8fb8db63c5f8d6a8718680540e94d3f"
+  },
+  {
+    "name": "kit2ico.iff",
+    "directory_offset": 2416,
+    "sector": 1191,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "ab060c047641c5e12b3c512c97cece42a9a09c7122d274ae358b66ec3de6a6de"
+  },
+  {
+    "name": "kit3bico.iff",
+    "directory_offset": 2432,
+    "sector": 1193,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "17278e646b33d83576dbb1fc49fba116b54271566ef19939deb27e9f4ae5f679"
+  },
+  {
+    "name": "kit3ico.iff",
+    "directory_offset": 2448,
+    "sector": 1195,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "706114d4455b876a87e2a33e33dcc03a4d544d4d8e7bd255cab03536b1205acb"
+  },
+  {
+    "name": "kit4bico.iff",
+    "directory_offset": 2464,
+    "sector": 1197,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "700a3183a5acc4e7889735381801bba9056447f977ecd60604016c8ab4de6d71"
+  },
+  {
+    "name": "kit4ico.iff",
+    "directory_offset": 2480,
+    "sector": 1199,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "dec3d0b3b23d5ffebd97d5c0765f48319634f7b3327aee7b60fc8169a7b91d21"
+  },
+  {
+    "name": "kit5bico.iff",
+    "directory_offset": 2496,
+    "sector": 1201,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "398dbe9935b794654aca83ea5d4be9cee3392cc8bdea2a19f89a6be9d1c65f9e"
+  },
+  {
+    "name": "kit5ico.iff",
+    "directory_offset": 2512,
+    "sector": 1203,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "3adac04a5d4b50a98b401f447efde0bbbb6534201ba4ed40842a60f9a36d438c"
+  },
+  {
+    "name": "kit6bico.iff",
+    "directory_offset": 2528,
+    "sector": 1205,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "0af70ac68c14b33d4f175a59bcded3a1d84204f6c01351e9ed2e5e4a84b97a3f"
+  },
+  {
+    "name": "kit6ico.iff",
+    "directory_offset": 2544,
+    "sector": 1207,
+    "size": 592,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "2a1a6ed495b4a6817f90b4104069fcb88d6c61af4a0852c9452e91e8db448b38"
+  },
+  {
+    "name": "goal.iff",
+    "directory_offset": 2560,
+    "sector": 1209,
+    "size": 8640,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "96303808744f8c31ca138837ac947f730a4498231f8dfb00ca382067b459a177"
+  },
+  {
+    "name": "lasttitl.iff",
+    "directory_offset": 2576,
+    "sector": 1226,
+    "size": 17160,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "e7c241ce209a7ddb0fd15a20a9c418dd7ab1284778165e52e2fc618c0b41a347"
+  },
+  {
+    "name": "logo.iff",
+    "directory_offset": 2592,
+    "sector": 1260,
+    "size": 2034,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "6a7f61c0359d9a7d6846d1c985621cea35b9aaf560d9caa4a3b6423ecab87be9"
+  },
+  {
+    "name": "presents.iff",
+    "directory_offset": 2608,
+    "sector": 1264,
+    "size": 838,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "2054ccb13798ce881e3bd3c28ec86ec2fd9e626ea6ea750f48b9064e24e8ff0a"
+  },
+  {
+    "name": "virgin1.iff",
+    "directory_offset": 2624,
+    "sector": 1266,
+    "size": 4876,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "b6bc967206867268c5567617251f5cac1fcf0121702605bfbdce29f35d5f208d"
+  },
+  {
+    "name": "kickoff.pc",
+    "directory_offset": 2640,
+    "sector": 1276,
+    "size": 128306,
+    "missing_sectors": [],
+    "status": "verified",
+    "sha256": "324ce28694e8575f2c5cfc52e13a185b8f621c2b05d5876369af40c07682a6cd"
+  }
+]

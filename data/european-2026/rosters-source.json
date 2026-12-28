@@ -1,0 +1,7470 @@
+[
+  {
+    "club": "Real Madrid",
+    "id": 50051,
+    "country": "ESP",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/",
+    "date": "2026-11-10",
+    "title": "Real Madrid | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50051--real-madrid/squad/)",
+    "players": [
+      {
+        "name": "Thibaut Courtois",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 7
+      },
+      {
+        "name": "Andriy Lunin",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sergio Mestre",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Javi Navarro",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Illia Voloshyn",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Raúl Asencio",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Éder Militão",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Dean Huijsen",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Ibrahima Konaté",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Marc Cucurella",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Álvaro Carreras",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Antonio Rüdiger",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Denzel Dumfries",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jesús Fortea",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joan Martínez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mario Rivas",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jude Bellingham",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Eduardo Camavinga",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Federico Valverde",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Aurélien Tchouaméni",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Arda Güler",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Bernardo Silva",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Yan Diomande",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Thiago Pitarch",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jorge Cestero",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Diego Villalba",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel Valero",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sergio Martínez",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Vinícius Júnior",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Endrick",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Kylian Mbappé",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Rodrygo",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Carlos Espí",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Brahim Díaz",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Yáñez",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "José Mourinho"
+  },
+  {
+    "club": "FC Barcelona",
+    "id": 50080,
+    "country": "ESP",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/",
+    "date": "2026-11-10",
+    "title": "Barcelona | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50080--barcelona/squad/)",
+    "players": [
+      {
+        "name": "Joan García",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 6
+      },
+      {
+        "name": "Wojciech Szczęsny",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dominik Livaković",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eder Aller",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Iker Rodriguez",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Cancelo",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Alejandro Balde",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Pau Cubarsí",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Xavi Espart",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 1
+      },
+      {
+        "name": "Andreas Christensen",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Gerard Martín",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jules Koundé",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Eric García",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Pesquer",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Landry Farré",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Guillem Victor",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alex Campos",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Brian Fariñas",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Gavi",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Pedri",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Rodri",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Frenkie de Jong De Jong",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Marc Bernal",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Orian Goren",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pedro Villar",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fermín López",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Gabriel Jesus",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Lamine Yamal",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Raphinha",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 4
+      },
+      {
+        "name": "Karim Adeyemi",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Anthony Gordon",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Dani Olmo",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jesse Bisiwu",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hamza Abdelkarim",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Shane Kluivert",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Hansi Flick"
+  },
+  {
+    "club": "Atletico Madrid",
+    "id": 50124,
+    "country": "ESP",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50124--atleti/squad/",
+    "date": "2026-11-10",
+    "title": "Atleti | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50124--atleti/squad/)",
+    "players": [
+      {
+        "name": "Juan Musso",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jan Oblak",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 5
+      },
+      {
+        "name": "Salvador Esquivel",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alvaro Moreno",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Rubio",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Olarieta",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dávid Hancko",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Marc Pubill",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Cristian Romero",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Alejandro Grimaldo",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Robin Le Normand",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Romeo Hueso",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jorge Domínguez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dani Martínez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Arnau Solà",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Gil",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Cristian Grant",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Perez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Adrian Almeida",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pablo Pan",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Adrián Martínez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "David Arza",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Obed Vargas",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Mendoza",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Johnny Cardoso",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Koke",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Kang-in Lee",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Pablo Barrios",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Álex Baena",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Marcos Llorente",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Morten Hjulmand",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Taufyk Zanzi",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jorge Castillo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ruben Gomez",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "David Fernandez",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alexander Sørloth",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ademola Lookman",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Jonathan David",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Arnau Ortiz",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Julián Alvarez",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Giuliano Simeone",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Sergio Esteban",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Llorente",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jesus Barrios",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Abdou Kemo Badji",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joel Sanchez",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gonzalo Gross",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Diego Simeone"
+  },
+  {
+    "club": "Athletic Club",
+    "id": 50125,
+    "country": "ESP",
+    "source": "https://www.uefa.com/nationalassociations/teams/50125/squad/",
+    "date": "2026-11-10",
+    "title": "Athletic Club | UEFA.com (https://www.uefa.com/nationalassociations/teams/50125/squad/)",
+    "players": [
+      {
+        "name": "Unai Simón",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alex Padilla",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mikel Santos",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Unai Egiluz",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Andoni Gorosabel",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Vivian",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Aitor Paredes",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Yeray Álvarez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jesús Areso",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Aymeric Laporte",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hugo Rincón",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Yuri Berchiche",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Adama Boiro",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Iker Monreal",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Louis-Jean",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Unai Vencedor",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Beñat Prados",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oihan Sancet",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Iñigo Ruiz De Galarreta",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mikel Jauregizar",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alejandro Rego",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Robert Navarro",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Beñat Gerenabarrena",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Peio Canales",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Selton Sánchez",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alex Berenguer",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Iñaki Williams I. Williams",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nico Williams N. Williams",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gorka Guruzeta",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Maroan Sannadi",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nico Serrano",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Álvaro Djaló",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Elijah Gift",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Asier Hierro",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Villarreal",
+    "id": 70691,
+    "country": "ESP",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/70691--villarreal/squad/",
+    "date": "2026-11-10",
+    "title": "Villarreal | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/70691--villarreal/squad/)",
+    "players": [
+      {
+        "name": "Luiz Júnior",
+        "role": "Goalkeepers",
+        "matches": 1,
+        "goals": 1
+      },
+      {
+        "name": "Rubén Gómez",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Péter Gulácsi",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 13
+      },
+      {
+        "name": "Yakiv Kinareikin",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pablo Polo",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Logan Costa",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alex Freeman",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Pau Navarro",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Juan Foyth",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Renato Veiga",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Santiago Mouriño",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Carlos Romero",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Sergi Cardona",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Diatta Alassane",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Alberto Moleiro",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Santi Comesaña",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Carlos Macià",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Pape Gueye",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Tani Oluwaseyi",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Nathan Saliba",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nizar El Jmili",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joselillo Gaitán",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mahamoud Barry",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "César Bonafé",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alvaro Alcaide",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Moussa Traore",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gerard Moreno",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Georges Mikautadze",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Ilias Akhomach",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tajon Buchanan",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nicolas Pépé",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ayoze Pérez",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Douga Fofana",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Iñigo Pérez"
+  },
+  {
+    "club": "Manchester City",
+    "id": 52919,
+    "country": "ENG",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52919--man-city/squad/",
+    "date": "2026-11-10",
+    "title": "Man City | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52919--man-city/squad/)",
+    "players": [
+      {
+        "name": "Gianluigi Donnarumma",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 7
+      },
+      {
+        "name": "Marcus Bettinelli",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gerónimo Rulli",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Max-Edgar Chabot",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rúben Dias",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Marc Guéhi",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Rayan Aït-Nouri",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Vitor Reis",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Joško Gvardiol",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Abdukodir Khusanov",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kaden Braithwaite",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Rico Lewis",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Elliot Anderson",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Mateo Kovačić",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Rayan Cherki",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Jeremy Doku",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Enzo Fernández",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Matheus Nunes",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Ayyoub Bouaddi",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nico O’Reilly",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Phil Foden",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 3
+      },
+      {
+        "name": "Floyd Samba",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Iliman Ndiaye",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Erling Haaland",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 5
+      },
+      {
+        "name": "Allan Elias",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Antoine Semenyo",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ryan McAidoo",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      }
+    ],
+    "coach": "Enzo Maresca"
+  },
+  {
+    "club": "Arsenal",
+    "id": 52280,
+    "country": "ENG",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/",
+    "date": "2026-11-10",
+    "title": "Arsenal | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52280--arsenal/squad/)",
+    "players": [
+      {
+        "name": "David Raya",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Kepa Arrizabalaga",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Illan Meslier",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Khari Ranson",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jack Porter",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jack Talbot",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "William Saliba",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Cristhian Mosquera",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Ben White",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Piero Hincapié",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ezri Konsa",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Riccardo Calafiori",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Brayden Clarke",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Ogunnaike",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Josiah King",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Teshaun Murisa",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Abraham Owusu-Gyasi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Patrick Stachow",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Tahou",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hakeem Abubakar",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Elyon Mbala",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marli Salmon",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Sesay",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Martin Ødegaard",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Eberechi Eze",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Noni Madueke",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Mikel Merino",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kai Havertz",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Martín Zubimendi",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Bruno Guimarães",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Declan Rice",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Andre Annous",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ife Ibrahim",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Theo Julienne",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Louie Copley",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Myles Lewis-Skelly",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Max Dowman",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Brando Bailey-Joseph",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Maalik Hashi",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Saurap Sampang",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Emerson Nwaneri",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Charlie Purdy",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bukayo Saka",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Viktor Gyökeres",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Christos Tzolis",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ceadach O'Neill",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Louis Zečević-John",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marley Frohock",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bowen Phillips",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jayden Oba",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Mikel Arteta"
+  },
+  {
+    "club": "Liverpool",
+    "id": 7889,
+    "country": "ENG",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/",
+    "date": "2026-11-10",
+    "title": "Liverpool | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/7889--liverpool/squad/)",
+    "players": [
+      {
+        "name": "Alisson Becker",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 10
+      },
+      {
+        "name": "Giorgi Mamardashvili",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Freddie Woodman",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Vítězslav Jaroš",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bailey Hall",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joe Gomez",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Virgil van Dijk Van Dijk",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Jérémy Jacquet",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Milos Kerkez",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Conor Bradley",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Giovanni Leoni",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kostas Tsimikas",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Jeremie Frimpong",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Ronald Araújo",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Luke Chambers",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Isaac Mabaya",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joseph Bradshaw",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oliver O'Connor",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "DJ Esdaille",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Cameron Williams",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Pitt",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Wellity Lucky",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Florian Wirtz",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Dominik Szoboszlai",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Alexis Mac Allister",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Víctor Muñoz",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Ryan Gravenberch",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Abe",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Trey Nyoni",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "James McConnell",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "La'More Lee Forrester",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lewis Koumas",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Joseph Upton",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hadyn Murray-Holme",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Erik Farkas",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Prince Cisse",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alvin Ayman",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ben Trueman",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Michael Laffey",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Afolami Onanuga",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alexander Isak",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Cody Gakpo",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Hugo Ekitiké",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bradley Barcola",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Rio Ngumoha",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Jayden Danns",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Finn Inglethorpe",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Josh Sonni-Lambie",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Clae Ewing",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Andoni Iraola"
+  },
+  {
+    "club": "Chelsea",
+    "id": 52914,
+    "country": "ENG",
+    "source": "https://www.uefa.com/nationalassociations/teams/52914/squad/",
+    "date": "2026-11-10",
+    "title": "Chelsea FC | UEFA.com (https://www.uefa.com/nationalassociations/teams/52914/squad/)",
+    "players": [
+      {
+        "name": "Robert Sánchez",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Emiliano Martínez E. Martínez",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "T. Sharman-Lowe",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Penders",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "G. Słonina",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "C. Wiley",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Disasi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Benoît Badiashile",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marco Palestra",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Wesley Fofana",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Maxence Lacroix",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Levi Colwill",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Sarr",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jorrel Hato",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Reece James",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Malo Gusto",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pep Chavarría",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Aarón Anselmino",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Acheampong",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "O. Subuloye",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tosin Adarabioyo",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "K. Páez",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "V. Barco",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Enzo Fernández",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Cole Palmer",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jordan Henderson J. Henderson",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dário Essugo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Rogers",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Geovany Quenda",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Moises Caicedo M. Caicedo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "R. Watson",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Nicoll-Jazuli",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "O. Kellyman",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mykhailo Mudryk",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Roméo Lavia",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "David Fofana",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marc Guiu",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pedro Neto",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Pedro",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jamie Gittens",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Liam Delap",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nicolas Jackson",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Danny Welbeck",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "E. Emegha",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Estêvão",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Manchester United",
+    "id": 52682,
+    "country": "ENG",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52682--man-utd/squad/",
+    "date": "2026-11-10",
+    "title": "Man Utd | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52682--man-utd/squad/)",
+    "players": [
+      {
+        "name": "Senne Lammens",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 8
+      },
+      {
+        "name": "Karl Darlow",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tom Heaton",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dermot Mee",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Diogo Dalot",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Noussair Mazraoui",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Matthijs de Ligt De Ligt",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Harry Maguire",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Lisandro Martínez",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Patrick Dorgu",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Leny Yoro",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Luke Shaw",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Harry Amass",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Jaydan Kamason",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Armer",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Albert Mills",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mason Mount",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Bruno Fernandes",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Andrey Santos",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Youri Tielemans",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Carlos Baleba",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Manuel Ugarte",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ayden Heaven",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Kobbie Mainoo",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Jack Fletcher J. Fletcher",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jim Thwaites",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marcus Rashford",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Matheus Cunha",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Joshua Zirkzee",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Amad Diallo",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Bryan Mbeumo",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Tynan Thompson",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Benjamin Šeško",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 1
+      },
+      {
+        "name": "Shea Lacey",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      }
+    ],
+    "coach": "Michael Carrick"
+  },
+  {
+    "club": "Newcastle United",
+    "id": 59324,
+    "country": "ENG",
+    "source": "https://www.uefa.com/nationalassociations/teams/59324/squad/",
+    "date": "2026-11-10",
+    "title": "Newcastle United FC | UEFA.com (https://www.uefa.com/nationalassociations/teams/59324/squad/)",
+    "players": [
+      {
+        "name": "Nick Pope",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Horníček",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "E. Jaouen",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mark Gillespie",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Harris",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tino Livramento",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lewis Hall",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sven Botman",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fabian Schär",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Malick Thiaw",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dan Burn",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Amar Dedić",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Pivaš",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leo Shahar",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "O. Diabate",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nico González",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joelinton",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Bamba",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Harvey Barnes",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Steur",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jacob Murphy J. Murphy",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Joe Willock",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jacob Ramsey",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lewis Miley",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Miley",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Y. Wissa",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "William Osula",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "B. Touré",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Anthony Elanga",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matias Fernandez-Pardo",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nick Woltemade",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "K. Thompson",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "V. Salia",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Neave",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Mills",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Aston Villa",
+    "id": 52683,
+    "country": "ENG",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52683--aston-villa/squad/",
+    "date": "2026-11-10",
+    "title": "Aston Villa | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52683--aston-villa/squad/)",
+    "players": [
+      {
+        "name": "Zion Suzuki",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 6
+      },
+      {
+        "name": "Marco Bizot",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "James Wright",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Owen Asemota",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sam Lewis",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Theo Houston",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rhys Oakley",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jack Allan",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jayden Garthwaite",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matty Cash",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Victor Lindelöf",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Taylor Harwood-Bellis",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tyrone Mings",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Pau Torres",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ian Maatsen",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Lamare Bogarde",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Aaron Wan-Bissaka",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Vincely Mudame",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Travis Patterson",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Harry Pinnell",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leon Routh",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "TJ Carroll",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ashton McWilliams",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Teddie Bloomfield",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Clay Atkins",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Farid Addey",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "MJ Lyeli",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kairi Ketebu",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Curtis Mitchell",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ross Barkley",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "John McGinn",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Boubacar Kamara",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Leon Goretzka",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "João Gomes",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Johan Manzambi",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Lennon Moss",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "George Hemmings",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Cole Brannigan",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Fortes",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Vinnie Hayward",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Keilan Quinn",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Woody Burgess",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jahmi Kellyman",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Olly Lloyd",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lennon Melhuish",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Emiliano Buendía",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Nicolas Jackson",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Alejandro Garnacho",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Tammy Abraham",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Ibrahim Mbaye",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jamaldeen Jimoh-Aloba",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alysson",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Erin Orebowale",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rory Wilson",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alfie Lynskey",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mason Cotcher",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Trai-Varn Mulley",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Max Jenner",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tay'Veon Smithen",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oscar Johnson",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jack McGrath",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Markie Meade",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Adediran",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oliver Bindley",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Josh Blake",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rio Hammond",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Unai Emery"
+  },
+  {
+    "club": "Tottenham",
+    "id": 1652,
+    "country": "ENG",
+    "source": "https://www.uefa.com/nationalassociations/teams/1652/squad/",
+    "date": "2026-11-10",
+    "title": "Tottenham Hotspur | UEFA.com (https://www.uefa.com/nationalassociations/teams/1652/squad/)",
+    "players": [
+      {
+        "name": "Antonín Kinský",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Martin Dúbravka",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Brandon Austin",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Gunter",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Andy Robertson",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kevin Danso",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tosin Adarabioyo",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marcos Senesi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. van Hecke",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Destiny Udogie",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pedro Porro",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kōta Takai",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ben Davies B. Davies",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Micky van de Ven Van de Ven",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Souza",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "X. Simons",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Conor Gallagher",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "James Maddison",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Archie Gray",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Bergvall",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sandro Tonali",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mateus Fernandes",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mohammed Kudus",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dejan Kulusevski",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mykhailo Mudryk",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pape Sarr",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Bentancur",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "C. Olusesi",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Williams-Barnett",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Richarlison",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mathys Tel",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Savinho",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dominic Solanke",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Omar Marmoush",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Wilson Odobert",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dane Scarlett",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Moore",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Bayern Munich",
+    "id": 50037,
+    "country": "GER",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50037--bayern-munchen/squad/",
+    "date": "2026-11-10",
+    "title": "Bayern München | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50037--bayern-munchen/squad/)",
+    "players": [
+      {
+        "name": "Manuel Neuer",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Sven Ulreich",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jannis Bärtl",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "David Poder-Stiube",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jonas Urbig",
+        "role": "Goalkeepers",
+        "matches": 1,
+        "goals": 3
+      },
+      {
+        "name": "Dayot Upamecano",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Minjae Kim",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jonathan Tah",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Nathaniel Brown",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Hiroki Ito H. Ito",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Sacha Boey",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Cassiano Kiala",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Filip Pavić",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Josip Stanišić",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Joshua Kimmich",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Tom Bischof",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Jamal Musiala",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 1
+      },
+      {
+        "name": "Michael Olise",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Alphonso Davies",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Konrad Laimer",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Ismael Saibari",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Erblin Osmani",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bara Sapoko Ndiaye",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Lennart Karl",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Aleksandar Pavlović",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Tim Binder",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "David Daiber",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Serge Gnabry",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Harry Kane",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Luis Díaz",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Bastian Assomo",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Noah Codjo-Evora",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Maycon Cardozo",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Vincent Kompany"
+  },
+  {
+    "club": "Borussia Dortmund",
+    "id": 52758,
+    "country": "GER",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52758--dortmund/squad/",
+    "date": "2026-11-10",
+    "title": "B. Dortmund | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52758--dortmund/squad/)",
+    "players": [
+      {
+        "name": "Gregor Kobel",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 5
+      },
+      {
+        "name": "Patrick Drewes",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Silas Ostrzinski",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alexander Meyer",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Waldemar Anton",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Nico Schlotterbeck",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ramy Bensebaini",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Joane Gadou",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Svensson",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Julian Ryerson",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kauã Prates",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Filippo Mane",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jan Luca Riedl",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Adje",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Luca Reggiani",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jobe Bellingham",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Felix Nmecha",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Carney Chukwuemeka",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ethan Nwaneri",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Marcel Sabitzer",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Joey Veerman",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Enzo Dos Santos",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mussa Kaba",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Serhou Guirassy",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Maximilian Beier",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Konstantinos Karetsas",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Fábio Silva",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Samuele Inácio",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Mathis Albert",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Niko Kovač"
+  },
+  {
+    "club": "Bayer Leverkusen",
+    "id": 50109,
+    "country": "GER",
+    "source": "https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/",
+    "date": "2026-11-10",
+    "title": "Leverkusen | Squad | UEFA Europa League 2026/27 | UEFA.com (https://www.uefa.com/uefaeuropaleague/clubs/50109--leverkusen/squad/)",
+    "players": [
+      {
+        "name": "Mark Flekken",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Janis Blaswich",
+        "role": "Goalkeepers",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Niklas Lomb",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Facundo Medina",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Miguel Gutiérrez",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jarell Quansah",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Loïc Badé",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Edmond Tapsoba",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Vázquez",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Guéla Doué G. Doué",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ben Hawighorst",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Equi Fernández",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Jonas Hofmann",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 2
+      },
+      {
+        "name": "Robert Andrich",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Malik Tillman",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Aleix García",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Eliesse Ben Seghir",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Ibrahim Maza",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Montrell Culbreath",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel Minutillo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Afonso Moreira",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Patrik Schick",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Moussa Diaby",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nathan Tella",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Christian Kofane",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      }
+    ],
+    "coach": "Carles Martínez"
+  },
+  {
+    "club": "RB Leipzig",
+    "id": 2603790,
+    "country": "GER",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/2603790--leipzig/squad/",
+    "date": "2026-11-10",
+    "title": "Leipzig | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/2603790--leipzig/squad/)",
+    "players": [
+      {
+        "name": "Ørjan Nyland",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Maarten Vandevoordt",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 11
+      },
+      {
+        "name": "Franz Hantschmann",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Janos Kanyai",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Elian Hähner",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Abdoul Kone",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Willi Orbán",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lukas Klostermann",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "David Raum",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Castello Lukeba",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Max Finkgräfe",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Benjamin Henrichs",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Maxime Estève",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ezechiel Banzuzi",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Antonio Nusa",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Assan Ouédraogo",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Nicolas Seiwald",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Christoph Baumgartner",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ridle Baku",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Rocco Reitz",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Neil El Aynaoui",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Christopher Nkunku",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Benno Kaltefleiter",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Viggo Gebel",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Brajan Gruda",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Johan Bakayoko",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tidiam Gomis",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Rômulo Cardoso",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      }
+    ],
+    "coach": "Martín Demichelis"
+  },
+  {
+    "club": "Eintracht Frankfurt",
+    "id": 50072,
+    "country": "GER",
+    "source": "https://www.uefa.com/nationalassociations/teams/50072/squad/",
+    "date": "2026-11-10",
+    "title": "Eintracht Frankfurt | UEFA.com (https://www.uefa.com/nationalassociations/teams/50072/squad/)",
+    "players": [
+      {
+        "name": "N. Atubolu",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Zetterer",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jens Grahl",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Šiljević",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kauã Santos",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Elias Baum",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Brassier",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Arthur Theate",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Robin Koch",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Otávio",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Timothy Chandler",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "K. Kosugi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nnamdi Collins",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Maluze",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Niels Nkounkou",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Etse",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oscar Højlund",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fares Chaibi",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "N. Aséko",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hugo Larsson",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ritsu Doan",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Raphael Onyedika",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mario Götze",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Arrhov",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Can Uzun",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ansgar Knauff",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jonathan Burkardt",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Y. Ebnoutalib",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jean-Matteo Bahoya",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Amaimouni-Echghouyab",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Pimpong",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jessic Ngankam",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Inter Milan",
+    "id": 50138,
+    "country": "ITA",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50138--inter/squad/",
+    "date": "2026-11-10",
+    "title": "Inter | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50138--inter/squad/)",
+    "players": [
+      {
+        "name": "Josep Martínez",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 6
+      },
+      {
+        "name": "Raffaele Di Gennaro",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ivan Provedel",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "John Stones",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Manuel Akanji",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Benjamin Pavard",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Carlos Augusto",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Yann Bisseck",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Federico Dimarco",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Francesco Stante",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leonardo Bovio",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mattia Marello",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alessandro Bastoni",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Djed Spence",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Aleksandar Stanković",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Piotr Zieliński",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Petar Sučić",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Andy Diouf",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Hakan Çalhanoğlu",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Curtis Jones",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Henrikh Mkhitaryan",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nicolò Barella",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Marcus Thuram M. Thuram",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lautaro Martínez L. Martínez",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 2
+      },
+      {
+        "name": "Luis Henrique",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Ange-Yoan Bonny",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Mattia Mosconi",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matteo Lavelli",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pio Esposito P. Esposito",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 1
+      }
+    ],
+    "coach": "Cristian Chivu"
+  },
+  {
+    "club": "AC Milan",
+    "id": 50058,
+    "country": "ITA",
+    "source": "https://www.uefa.com/uefaeuropaleague/clubs/50058--milan/squad/",
+    "date": "2026-11-10",
+    "title": "Milan | Squad | UEFA Europa League 2026/27 | UEFA.com (https://www.uefa.com/uefaeuropaleague/clubs/50058--milan/squad/)",
+    "players": [
+      {
+        "name": "Pietro Terracciano",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mike Maignan",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 3
+      },
+      {
+        "name": "Matteo Pittarella",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lèo-Paul Bouyer",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lorenzo Torriani",
+        "role": "Goalkeepers",
+        "matches": 2,
+        "goals": 4
+      },
+      {
+        "name": "Pervis Estupiñán",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Koni De Winter",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Sankhoun Diawara",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Fikayo Tomori",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Strahinja Pavlović",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Davide Bartesaghi",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Mario Gila",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Filippo Terracciano",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Emanuele Borsani",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matteo Gabbia",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nirash Perera",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ruben Loftus-Cheek",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Adrien Rabiot",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Luka Modrić",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Omari Hutchinson",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Diego Moreira",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Christian Comotto",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Ardon Jashari",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lorenzo Ossola",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Luca Menon",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Silvano Vos",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alexis Saelemaekers",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Alphadjo Cisse",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Yunus Musah",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Gonçalo Ramos",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Christian Pulišić",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Samuel Chukwueze",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Francesco Camarda",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      }
+    ],
+    "coach": "Ruben Amorim"
+  },
+  {
+    "club": "Juventus",
+    "id": 50139,
+    "country": "ITA",
+    "source": "https://www.uefa.com/uefaeuropaleague/clubs/50139--juventus/squad/",
+    "date": "2026-11-10",
+    "title": "Juventus | Squad | UEFA Europa League 2026/27 | UEFA.com (https://www.uefa.com/uefaeuropaleague/clubs/50139--juventus/squad/)",
+    "players": [
+      {
+        "name": "Carlo Pinsoglio",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Guglielmo Vicario",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 4
+      },
+      {
+        "name": "Neto",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Riccardo Radu",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Raffaele Huli",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Zeki Çelik",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 2
+      },
+      {
+        "name": "Bremer",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Federico Gatti",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lloyd Kelly",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Pierre Kalulu",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Andrea Cambiaso",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Jhon Lucumi",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Juan Cabal",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Filippo Pagnucco",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Niccolò Rizzo",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Francesco Verde",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Teun Koopmeiners",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Douglas Luiz",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kerim Alajbegović",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Weston McKennie",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Pape Sarr",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Augusto Owusu",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Francisco Conceição",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Randal Kolo Muani",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Kenan Yıldız",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jeremie Boga",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Jeff Ekhator",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Nick Woltemade",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Nicolás González",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Arman Durmiši",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Destiny Elimoghale",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Antonio Merola",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Luciano Spalletti"
+  },
+  {
+    "club": "Napoli",
+    "id": 50136,
+    "country": "ITA",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50136--napoli/squad/",
+    "date": "2026-11-10",
+    "title": "Napoli | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50136--napoli/squad/)",
+    "players": [
+      {
+        "name": "Alex Meret",
+        "role": "Goalkeepers",
+        "matches": 3,
+        "goals": 7
+      },
+      {
+        "name": "Claudio Pugliese",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nikita Contini",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Vanja Milinković-Savić V. Milinković-Savić",
+        "role": "Goalkeepers",
+        "matches": 2,
+        "goals": 4
+      },
+      {
+        "name": "David Spinelli",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Benoît Badiashile",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Amir Rrahmani Am. Rrahmani",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Rafa Marín",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Mathías Olivera",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Giovanni Di Lorenzo",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Sam Beukema",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Leonardo Spinazzola",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Claudio Lieto",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Billy Gilmour",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Scott McTominay",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 3
+      },
+      {
+        "name": "Kevin De Bruyne",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Andrea Chiummariello",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Stanislav Lobotka",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Frank Anguissa",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "David Neres",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Rasmus Højlund",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lorenzo Lucca",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Matteo Politano",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Giovane",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Antonio Vergara",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Alisson Santos",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Noa Lang",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      }
+    ],
+    "coach": "Massimiliano Allegri"
+  },
+  {
+    "club": "AS Roma",
+    "id": 50137,
+    "country": "ITA",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/",
+    "date": "2026-11-10",
+    "title": "Roma | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50137--roma/squad/)",
+    "players": [
+      {
+        "name": "Devis Vasquez",
+        "role": "Goalkeepers",
+        "matches": 1,
+        "goals": 3
+      },
+      {
+        "name": "Giorgio De Marzi",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Pierluigi Gollini",
+        "role": "Goalkeepers",
+        "matches": 2,
+        "goals": 4
+      },
+      {
+        "name": "Devyne Rensch",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Konstantinos Koulierakis",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Evan N'Dicka",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nahuel Molina",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Mario Hermoso",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Gianluca Mancini",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Leonardo Balerdi",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Wesley França",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Emanuele Lulli",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Daniele Ghilardi",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Bryan Cristante",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Lorenzo Pellegrini",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Marten de Roon De Roon",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Manu Koné",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Niccolò Pisilli",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Alessandro Di Nunzio",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Santiago Castro",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Donyell Malen",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Matías Soulé",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Paulo Dybala",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Antonio Arena",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Mora",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      }
+    ],
+    "coach": "Gian Piero Gasperini"
+  },
+  {
+    "club": "Atalanta",
+    "id": 52816,
+    "country": "ITA",
+    "source": "https://www.uefa.com/nationalassociations/teams/52816--atalanta/squad/",
+    "date": "2026-11-10",
+    "title": "Atalanta BC | UEFA.com (https://www.uefa.com/nationalassociations/teams/52816--atalanta/squad/)",
+    "players": [
+      {
+        "name": "Francesco Rossi",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "T. Pompei",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marco Carnesecchi",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Sonzogni",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marco Sportiello",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "P. Vismara",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Albert Navarro",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "I. Isoa",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Odilon Kossounou",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Isak Hien",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mitchel Bakker",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Raoul Bellanova",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sead Kolašinac",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "T. Kristensen",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "R. Obrić",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Giorgio Scalvini",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Mirra",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "L. Bernasconi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Plaia",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Honest Ahanor",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Davide Zappacosta",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "F. Steffanoni",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Bonanomi",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ibrahim Sulemana I. Sulemana",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mario Pašalić",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lazar Vujadin Samardžić",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Éderson",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Marten de Roon De Roon",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Franck Kessie",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Idele",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "D. Pounga",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Levak",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "F. Cassa",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Manzoni",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nicola Zalewski",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gianluca Gaetano",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eljif Elmas",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kamaldeen Sulemana K. Sulemana",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gianluca Scamacca",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Rowe",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Charles De Ketelaere",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Giacomo Raspadori",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "T. De Nipoti",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nikola Krstović",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Paris Saint-Germain",
+    "id": 52747,
+    "country": "FRA",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/52747--paris/squad/",
+    "date": "2026-11-10",
+    "title": "Paris | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/52747--paris/squad/)",
+    "players": [
+      {
+        "name": "Alessandro Longoni",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Chevalier",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matvei Safonov",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 5
+      },
+      {
+        "name": "Arthur Vignaud",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Adam Mouak",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Arthur Bar",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Achraf Hakimi",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Beraldo",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Marquinhos",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Illia Zabarnyi",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Digne",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Hernández L. Hernández",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Nuno Mendes",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "David Boly",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 1
+      },
+      {
+        "name": "Willian Pacho",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Fabián Ruiz",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Maghnes Akliouche",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Vitinha",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Senny Mayulu",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Dro Fernández",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Warren Zaïre-Emery",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "João Neves",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Ferran Torres",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 3
+      },
+      {
+        "name": "Ousmane Dembélé",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 3
+      },
+      {
+        "name": "Désiré Doué",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 3
+      },
+      {
+        "name": "Mika Godts",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Quentin Ndjantou",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      }
+    ],
+    "coach": "Luis Enrique"
+  },
+  {
+    "club": "Marseille",
+    "id": 52748,
+    "country": "FRA",
+    "source": "https://www.uefa.com/uefaeuropaleague/clubs/52748--marseille/squad/",
+    "date": "2026-11-10",
+    "title": "Marseille | Squad | UEFA Europa League 2026/27 | UEFA.com (https://www.uefa.com/uefaeuropaleague/clubs/52748--marseille/squad/)",
+    "players": [
+      {
+        "name": "Jeffrey de Lange De Lange",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 6
+      },
+      {
+        "name": "Jelle van Neck Van Neck",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ibrahim Gomis",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Théo Vermot",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "CJ Egan-Riley",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Derek Cornelius",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Bamo Meïté",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Nayef Aguerd",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ulisses Garcia",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Emerson",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Alexi Koum",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Rayan Ouro Bang Na",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Hilan Hamzaoui",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Anis Doubal",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Paolo Trigano",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kelyann Bezahaf",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Tochukwu Nnadi",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Angel Gomes",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Himad Abdelli",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Geoffrey Kondogbia",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Timothy Weah",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Pierre-Emile Højbjerg",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Nouhoum Kamissoko",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Tadjidine Mmadi",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Yanis Sellami",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Amine Harit",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Max Corbon",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Alexandre Issanga",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Amine Gouiri",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Neal Maupay",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Igor Paixão",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Faris Moumbagna",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Antoine Valero",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Keyliane Abdallah",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Said Remadnia",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mathis Clement",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ugo Kadmiri",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Bruno Génésio"
+  },
+  {
+    "club": "AS Monaco",
+    "id": 50023,
+    "country": "FRA",
+    "source": "https://www.uefa.com/nationalassociations/teams/50023--monaco/squad/",
+    "date": "2026-11-10",
+    "title": "AS Monaco | UEFA.com (https://www.uefa.com/nationalassociations/teams/50023--monaco/squad/)",
+    "players": [
+      {
+        "name": "Lukas Hrádecký",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Philipp Köhn",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "J. Stawiecki",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Yann Lienard",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Filipe Luís",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Vanderson",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eric Dier",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jordan Teze",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Thilo Kehrer",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "C. Mawissa",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Flávio Nazinho",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mohammed Salisu",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Sané",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Denis Zakaria",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Aleksandr Golovin",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lamine Camara",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Idumbo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Takumi Minamino",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "P. Cabral",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mamadou Coulibaly",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "E. Diop",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Assab",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Nibombé",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "A. Soubeir",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "S. Benzahra",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "I. Touré",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Detourbet",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Folarin Balogun",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "M. Abline",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mika Biereth",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "P. Brunner",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ansu Fati",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "O. Konaté",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": ""
+  },
+  {
+    "club": "Benfica",
+    "id": 50147,
+    "country": "POR",
+    "source": "https://www.uefa.com/uefaeuropaleague/clubs/50147--benfica/squad/",
+    "date": "2026-11-10",
+    "title": "Benfica | Squad | UEFA Europa League 2026/27 | UEFA.com (https://www.uefa.com/uefaeuropaleague/clubs/50147--benfica/squad/)",
+    "players": [
+      {
+        "name": "Anatoliy Trubin",
+        "role": "Goalkeepers",
+        "matches": 6,
+        "goals": 5
+      },
+      {
+        "name": "Samuel Soares",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Diogo Ferreira",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Arnas Voitinovičius",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Leonardo Lopes",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Clément Lenglet",
+        "role": "Defenders",
+        "matches": 7,
+        "goals": 1
+      },
+      {
+        "name": "Alessandro Circati",
+        "role": "Defenders",
+        "matches": 5,
+        "goals": 0
+      },
+      {
+        "name": "Alexander Bah",
+        "role": "Defenders",
+        "matches": 7,
+        "goals": 1
+      },
+      {
+        "name": "Samuel Dahl",
+        "role": "Defenders",
+        "matches": 7,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel Índio",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Souffian El Karouani",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Tomás Araújo",
+        "role": "Defenders",
+        "matches": 8,
+        "goals": 1
+      },
+      {
+        "name": "João Fonseca",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Banjaqui",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "José Neto",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Rui Silva",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Enzo Barrenechea",
+        "role": "Midfielders",
+        "matches": 7,
+        "goals": 0
+      },
+      {
+        "name": "Fredrik Aursnes",
+        "role": "Midfielders",
+        "matches": 5,
+        "goals": 1
+      },
+      {
+        "name": "Georgiy Sudakov",
+        "role": "Midfielders",
+        "matches": 10,
+        "goals": 1
+      },
+      {
+        "name": "Manu Silva",
+        "role": "Midfielders",
+        "matches": 5,
+        "goals": 0
+      },
+      {
+        "name": "Leandro Barreiro",
+        "role": "Midfielders",
+        "matches": 6,
+        "goals": 1
+      },
+      {
+        "name": "João Palhinha",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Figueiredo",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Gonçalo Moreira",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Martim Ferreira",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Tiago Freitas",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dodi Lukébakio",
+        "role": "Forwards",
+        "matches": 7,
+        "goals": 2
+      },
+      {
+        "name": "Jakub Kamiński",
+        "role": "Forwards",
+        "matches": 6,
+        "goals": 1
+      },
+      {
+        "name": "Vangelis Pavlidis",
+        "role": "Forwards",
+        "matches": 8,
+        "goals": 8
+      },
+      {
+        "name": "Andreas Schjelderup",
+        "role": "Forwards",
+        "matches": 9,
+        "goals": 1
+      },
+      {
+        "name": "Jhon Durán",
+        "role": "Forwards",
+        "matches": 8,
+        "goals": 3
+      },
+      {
+        "name": "Gianluca Prestianni",
+        "role": "Forwards",
+        "matches": 8,
+        "goals": 5
+      },
+      {
+        "name": "Rafa Silva",
+        "role": "Forwards",
+        "matches": 8,
+        "goals": 5
+      },
+      {
+        "name": "Claudio Echeverri",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Anísio Cabral",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Olívio Tomé",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Francisco Silva",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eduardo Fernandes",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Marco Silva"
+  },
+  {
+    "club": "FC Porto",
+    "id": 50064,
+    "country": "POR",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50064--porto/squad/",
+    "date": "2026-11-10",
+    "title": "Porto | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50064--porto/squad/)",
+    "players": [
+      {
+        "name": "Cláudio Ramos",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Costa",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Afonso",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gonçalo Ribeiro",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Diogo Costa",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 7
+      },
+      {
+        "name": "Jakub Kiwior",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Jan Bednarek",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Zaidu Sanusi",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Nehuén Pérez",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Alberto Costa",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Souza",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Martim Fernandes",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Luis Gomes",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Francisco Moura",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Martim Cunha",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Martim Chelmik",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Victor Froholdt",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Pablo Rosario",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Inbeom Hwang",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Alan Varela",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Seko Fofana",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Tiago Silva",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bernardo Lima",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Teixeira",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "William Gomes",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Samu",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 2
+      },
+      {
+        "name": "Gabriel Veiga",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Pepê",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Borja Sainz",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "André Silva",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Santiago Giménez",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Duarte Cunha",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "André Miranda",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Oskar Pietuszewski",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Mateus Mide",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Francesco Farioli"
+  },
+  {
+    "club": "Sporting CP",
+    "id": 50149,
+    "country": "POR",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50149--sporting-cp/squad/",
+    "date": "2026-11-10",
+    "title": "Sporting CP | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50149--sporting-cp/squad/)",
+    "players": [
+      {
+        "name": "Rui Silva",
+        "role": "Goalkeepers",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Kaique Pereira",
+        "role": "Goalkeepers",
+        "matches": 2,
+        "goals": 3
+      },
+      {
+        "name": "Diego Callai",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "William Lodmell",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Gouveia",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Guilherme Pires",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Francisco Silva",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sergi Altimira",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Zeno Debast",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Giorgos Vagiannidis",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Moncef Zekri",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Iván Fresneda",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Gonçalo Inácio",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Francisco Cabeçana",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Muniz",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Diego Coxi",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "João Rijo",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Dias",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Bruno Ramos",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ibrahima Ba",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Andre Machado",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Alves",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Costa",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Salvador Blopa",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Denilson Santos",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eduardo Quaresma",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Daniel Ciesielski",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Atanásio",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rafael Mota",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Afonso Lee",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Duarte Tomás",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Dominguez",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Silas Andersen",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "João Simões",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Zalazar",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 1
+      },
+      {
+        "name": "Maximiliano Araújo",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Pedro Lima",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Micael Sanhá",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Diego Farinha",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rayhan Momade",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Flávio Gonçalves",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Sandro Gambôa",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ivanildo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rafael Camacho",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Martim Almeida",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eduardo Felicíssimo",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Victor Bastianele",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Issa Doumbia",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 2
+      },
+      {
+        "name": "Leonardo Varela",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Samuel Justo",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fotis Ioannidis",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Rafael Nel",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Geny Catamo",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Nuno Santos",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Nestory Irankunda",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Jesse Derry",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Luis Guilherme",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Chris Grombahi",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rodrigo Rodrigues",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Mauro Couto",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sandro Ferreira",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel Silva",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Miguel Almeida",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Luis Suárez",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Martim Ribeiro",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Tiago Fernandes"
+  },
+  {
+    "club": "PSV Eindhoven",
+    "id": 50062,
+    "country": "NED",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50062--psv/squad/",
+    "date": "2026-11-10",
+    "title": "PSV | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50062--psv/squad/)",
+    "players": [
+      {
+        "name": "Nick Olij",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Matěj Kovář",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Tijn Smolenaars",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Stijn Kuijsten",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jim Aerts",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kane Aerts",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Lutsharel Geertruida",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Yarek Gasiorowski",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Armando Obispo",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ryan Flamingo",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Sergiño Dest",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Mauro Júnior",
+        "role": "Defenders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Filip Kostić",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kiliann Sildillia",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Michael Bresser",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Wessel Kuhn",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fabian Merién",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Floris Bos",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Madi Nsosemo",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Dyran Stam",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Brent Jonkers",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Rivas Manuhutu",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Kyano Penso",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ezechiel Siani Emaga",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jorvimar Martina",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Sébastien Ditmer",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Paul Wanner",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Guus Til",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Sven Mijnans",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Kodai Sano",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Ayoni Santos",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Amir Bouhamdi",
+        "role": "Midfielders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Shuryjano Cornecion",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Boet Mulders",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Gino Verhulst",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jaden de Guzman De Guzman",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Loek Schakenraad",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ivan Perišić",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ruben van Bommel Van Bommel",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Ricardo Pepi",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Sami Ouaissa",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Esmir Bajraktarević",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Mikkel Bro Hansen",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Dennis Man",
+        "role": "Forwards",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Sam Lammers",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Manuel Bahaty",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jairo Beerens",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Austyn Jones",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Fabio Kluit",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Liam van Nistelrooy Van Nistelrooy",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Samuel Dumbili",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Peter Bosz"
+  },
+  {
+    "club": "Galatasaray",
+    "id": 50067,
+    "country": "TUR",
+    "source": "https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/",
+    "date": "2026-11-10",
+    "title": "Galatasaray | Squad | UEFA Champions League 2026/27 | UEFA.com (https://www.uefa.com/uefachampionsleague/clubs/50067--galatasaray/squad/)",
+    "players": [
+      {
+        "name": "Uğurcan Çakır",
+        "role": "Goalkeepers",
+        "matches": 4,
+        "goals": 9
+      },
+      {
+        "name": "Günay Güvenç",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Jankat Yılmaz",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Enes Büyük",
+        "role": "Goalkeepers",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "El Chadaille Bitshiabu",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Ismail Jakobs",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Davinson Sánchez",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Roland Sallai",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Eren Elmalı",
+        "role": "Defenders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Abdülkerim Bardakcı",
+        "role": "Defenders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Dağhan Kahraman",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Cihan Akgün",
+        "role": "Defenders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Wilfried Singo",
+        "role": "Defenders",
+        "matches": 1,
+        "goals": 0
+      },
+      {
+        "name": "Gabriel Sara",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Lesley Ugochukwu",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "İlkay Gündoğan",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Lucas Torreira",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Oğulcan Yançel",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Eyüp Karasu",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Furkan Koçak",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Berat Luş",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Renato Nhaga",
+        "role": "Midfielders",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Onur Yıldız",
+        "role": "Midfielders",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Aleksei Batrakov",
+        "role": "Midfielders",
+        "matches": 4,
+        "goals": 4
+      },
+      {
+        "name": "Mario Lemina",
+        "role": "Midfielders",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Leroy Sané",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Yunus Akgün",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 1
+      },
+      {
+        "name": "Deniz Gül",
+        "role": "Forwards",
+        "matches": 2,
+        "goals": 0
+      },
+      {
+        "name": "Rafael Leão",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 0
+      },
+      {
+        "name": "Victor Osimhen",
+        "role": "Forwards",
+        "matches": 3,
+        "goals": 1
+      },
+      {
+        "name": "Arda Tagay",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      },
+      {
+        "name": "Barış Alper Yılmaz",
+        "role": "Forwards",
+        "matches": 4,
+        "goals": 0
+      },
+      {
+        "name": "Ada Yüzgeç",
+        "role": "Forwards",
+        "matches": 0,
+        "goals": 0
+      }
+    ],
+    "coach": "Okan Buruk"
+  }
+]
