@@ -1,14 +1,9 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃB™š[˜[Û\ÜÈÙ][™ÜÑ˜YÃBˆ›ÛÛX[ˆ[Ù\›‹ÛÛ›ÛËYÃBˆ[\ÜXİ›Û[YKXY›Û™KÚ^™KÜXÚ]KYšYÚKXÃBˆ›ÚY[İ™J›ÛÛX[ˆYY›Ø]Üš^›Û[›Ø]™\XØ[
-^ÃBˆ[SX]œ›İ[™
-Üš^›Û[
-NÚYŠYY
-[YSX]›X^
-X]›Z[ŠÍK
-JNÙ[ÙHšYÚSX]›X^
-KX]›Z[ŠL‹
-JNŞOSX]›X^
-X]›Z[ŠKX]œ›İ[™
-™\XØ[
-JJNÃBˆCBˆ›ÚY™\Ù]İXÚ
-
-^ÜÚ^™OLLÛÜXÚ]OMNÛYLLÜšYÚNLŞOMØÛÛ›ÛÏ]YNßCBŸCB
+package de.edremix.goal;
+final class SettingsDraft {
+ boolean modern,hd,controls,hud;
+ int aspect,volume,deadzone,size,opacity,left,right,y,tab;
+ void move(boolean leftPad,float horizontal,float vertical){
+  int x=Math.round(horizontal);if(leftPad)left=Math.max(8,Math.min(35,x));else right=Math.max(65,Math.min(92,x));y=Math.max(40,Math.min(85,Math.round(vertical)));
+ }
+ void resetTouch(){size=100;opacity=49;left=10;right=90;y=64;controls=true;}
+}

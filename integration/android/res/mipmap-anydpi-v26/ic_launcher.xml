@@ -1,1 +1,4 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çOY\]™KZXÛÛˆ[œÎ˜[™›ÚYHš‹ËÜØÚ[X\Ë˜[™›ÚY˜ÛÛKØ\ËÜ™\ËØ[™›ÚYƒBˆ˜XÚÙÜ›Ý[™[™›ÚY™˜]ØX›OHÛÛÜ‹ÙÛØ[ÚXÛÛ—Ø˜XÚÙÜ›Ý[™ˆÏƒBˆ›Ü™YÜ›Ý[™[œÙ][™›ÚYš[œÙ]HŒš]X\[™›ÚYœÜ˜ÏH˜]ØX›KÙÛØ[ÚXÛÛ—Ø\ˆ[™›ÚY™Ü˜]š]OH™š[ˆÏÚ[œÙ]Ù›Ü™YÜ›Ý[™ƒBØY\]™KZXÛÛƒB
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+ <background android:drawable="@color/goal_icon_background" />
+ <foreground><inset android:inset="24dp"><bitmap android:src="@drawable/goal_icon_art" android:gravity="fill" /></inset></foreground>
+</adaptive-icon>

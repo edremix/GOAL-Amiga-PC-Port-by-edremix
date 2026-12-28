@@ -1,8 +1,10 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃB™š[˜[Û\ÜÈİXÚ^[İ]ÃBˆİ]XÈ›Ø]×HÙ[ÛY]J›Ø]Ë›Ø][Ú^™K[Y[šYÚ[™\XØ[
-^ÃBˆ›Ø]˜Y]\ÏSX]›Z[ŠX]›Z[ŠÊ‹Œ‹
-‹ŒŠJœÚ^™KÌL‹X]›Z[ŠÊ‹ŒNY‹
-‹YŠJNÃBˆ›Ø]SX]›X^
-˜Y]\ËX]›Z[ŠË\˜Y]\ËÊ›YÌLŠJNÃBˆ›Ø]SX]›X^
-˜Y]\ËX]›Z[ŠË\˜Y]\ËÊœšYÚÌLŠJNÃBˆ›Ø]OSX]›X^
-˜Y]\ËX]›Z[Š\˜Y]\Ë
-™\XØ[ÌLŠJNÃBˆ™]\›ˆ™]È›Ø]×^Ş‹K˜Y]\ßNÃBˆCBŸCB
+package de.edremix.goal;
+final class TouchLayout {
+ static float[] geometry(float w,float h,int size,int left,int right,int vertical){
+  float radius=Math.min(Math.min(w*.08f,h*.28f)*size/100f,Math.min(w*.19f,h*.45f));
+  float x=Math.max(radius,Math.min(w-radius,w*left/100f));
+  float z=Math.max(radius,Math.min(w-radius,w*right/100f));
+  float y=Math.max(radius,Math.min(h-radius,h*vertical/100f));
+  return new float[]{x,z,y,radius};
+ }
+}

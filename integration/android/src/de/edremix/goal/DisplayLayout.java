@@ -1,12 +1,10 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃB™š[˜[Û\ÜÈ\Ü^S^[İ]ÃBˆİ]XÈ›Ø]×H›İ[™Ê[ÚY[ZYÚ[[ÙJ^ÃBˆYŠÚYLZYÚL
-\™]\›ˆ™]È›Ø]×^ÌNÃBˆYŠ[ÙOOL
-\™]\›ˆ™]È›Ø]×^ÌÚYZYÚNÃBˆ›Ø]˜][Ï[[ÙOOLOÍ‹ÌÎ›[ÙOOLÌM™‹ÎN›[ÙOOLÏÌÌ™‹ÎN›[ÙOOMOÌŒY‹ÎNŒÌŒ‹ÌMÃBˆ›Ø]Ï]ÚY]ËÜ˜][ÎÚYŠšZYÚ
-^ÚZZYÚİÏZ
-œ˜][ÎßCBˆ™]\›ˆ™]È›Ø]×^ÊÚY]ÊKÌ‹
-ZYÚZ
-KÌ‹
-ÚY
-İÊKÌ‹
-ZYÚ
-Ú
-KÌŸNÃBˆCBŸCB
+package de.edremix.goal;
+final class DisplayLayout {
+    static float[] bounds(int width,int height,int mode){
+        if(width<=0||height<=0)return new float[]{0,0,0,0};
+        if(mode==0)return new float[]{0,0,width,height};
+        float ratio=mode==1?4f/3:mode==2?16f/9:mode==3?32f/9:mode==5?21f/9:320f/256;
+        float w=width,h=w/ratio;if(h>height){h=height;w=h*ratio;}
+        return new float[]{(width-w)/2,(height-h)/2,(width+w)/2,(height+h)/2};
+    }
+}

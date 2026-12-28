@@ -1,105 +1,26 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBš[\Ü[™›ÚY˜ÛÛ[ÛÛ^ÃBš[\Ü[™›ÚY™Ü˜\XÜËŠŽÃBš[\Ü[™›ÚYšY]ËŠŽÃB™š[˜[Û\ÜÈÝXÚÙ][™ÜÔ™]šY]È^[™ÈšY]ÈÃBˆš]˜]Hš[˜[Ù][™ÜÑ˜Y˜YÜš]˜]Hš[˜[Z[[™]ÈZ[
-Z[S•WÐSPT×Ñ“QÊNÃBˆš]˜]H[Ú[\KLNÜš]˜]H›ÛÛX[ˆYYÜš]˜]H›Ø]Ü˜X–Ü˜X–NÃBˆÝXÚÙ][™ÜÔ™]šY]ÊÛÛ^ËÙ][™ÜÑ˜Y
-^ÜÝ\\ŠÊNÙ˜YYÜÙ]ÛÛ[\ØÜš\[ÛŠ•ÝXÚU\Ý[ˆ[HÜÚ][ÛšY\™[ˆšYZ[ˆŠNßCBˆÝ™\œšYH›ÝXÝY›ÚYÛ“YX\Ý\™J[Ë[
-^Ú[ÚYSYX\Ý\™TÜXË™Ù]Ú^™JÊNÜÙ]YX\Ý\™Y[Y[œÚ[ÛŠÚYX]›X^
-
-[
-JLL
-™Ù]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-K™[œÚ]JK
-[
-JÙ]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KšZYÚ^[Ê‹ŒŽŠJJNßCBˆš]˜]H›Ø]×H›Ý[™Ê
-^Ù›Ø]˜][ÏYÙ]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KÚY^[ËÊ›Ø]
-YÙ]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KšZYÚ^[ÎÙ›Ø]ÚYSX]›Z[ŠÙ]ÚY
-
-KÙ]ZYÚ
-
-Jœ˜][ÊKZYÚ]ÚYÜ˜][ÎÜ™]\›ˆ™]È›Ø]×^ÊÙ]ÚY
-
-K]ÚY
-KÌ‹
-Ù]ZYÚ
-
-KZZYÚ
-KÌ‹ÚYZYÚNßCBˆš]˜]H›Ø]×HÙ[ÛY]žJ
-^Ù›Ø]×HX›Ý[™Ê
-NÜ™]\›ˆÝXÚ^[Ý]™Ù[ÛY]žJ–Ì—K–Ì×K˜YœÚ^™K˜Y›Y˜YœšYÚ˜YžJNßCBˆÝ™\œšYH›ÝXÝY›ÚYÛ‘˜]ÊØ[˜\ÈÊ^ÃBˆ›Ø]×HX›Ý[™Ê
-NÙ›Ø]ÏX–Ì—KX–Ì×NØËœØ]™J
-NØË˜[œÛ]J–ÌK–ÌWJNÜœÙ]Ý[JZ[”Ý[K‘’S
-NÜœÙ]ÛÛÜŠÛÛÜ‹œ™ØŠËÊJNØË™˜]Ô›Ý[™™XÝ
-ËMM
-NÃBˆœÙ]Ý[JZ[”Ý[K”Õ“ÒÑJNÜœÙ]Ý›ÚÙUÚY
-KYŠ™Ù]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-K™[œÚ]JNÜœÙ]ÛÛÜŠÛÛÜ‹˜\™ØŠLŒÍKMKŒÍÊJNØË™˜]Ô™XÝ
-Ê‹Œ‹
-‹Œ‹Ê‹ŽM™‹
-‹ŽL™‹
-NØË™˜]Ó[™JËÌ‹
-‹Œ‹ËÌ‹
-‹ŽL™‹
-NØË™˜]ÐÚ\˜ÛJËÌ‹Ì‹
-‹ŒMÙ‹
-NÜœÙ]Ý[JZ[”Ý[K‘’S
-NÃBˆ›Ø]×HÏYÙ[ÛY]žJ
-NÙ›Ø]YÖÌ×NÜœÙ]ÛÛÜŠÛÛÜ‹˜\™ØŠ˜Y›ÜXÚ]JŒMKÌLŒ‹MÊJNØË™˜]ÐÚ\˜ÛJÖÌKÖÌ—K‹
-NØË™˜]ÐÚ\˜ÛJÖÌWKÖÌ—K‹
-NÃBˆœÙ]Ý[JZ[”Ý[K”Õ“ÒÑJNÜœÙ]ÛÛÜŠÛÛÜ‹œ™ØŠŒ‹M
-JNÜœÙ]Ý›ÚÙUÚY
-Ú[\LÌÎŒKYŠNØË™˜]ÐÚ\˜ÛJÖÌKÖÌ—K‹
-NØË™˜]ÐÚ\˜ÛJÖÌWKÖÌ—K‹
-NÜœÙ]Ý[JZ[”Ý[K‘’S
-NÃBˆœÙ]ÛÛÜŠÛÛÜ‹•ÒUJNÜœÙ]^[YÛŠZ[[YÛ‹ÑS•TŠNÜœÙ]^Ú^™JX]›X^
-LŠ™Ù]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KœØØ[Y[œÚ]KŠ‹ŒÎŠJNØË™˜]Õ^
-¸§&ˆ‹ÖÌKÖÌ—JÜŠ‹ŒM‹
-NÜœÙ]^Ú^™JX]›X^
-L
-™Ù]™\ÛÝ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KœØØ[Y[œÚ]KŠ‹ŒÌŠJNØË™˜]Õ^
-‘™]Y\ˆ‹ÖÌWKÖÌ—JÜŠ‹ŒL™‹
-NØËœ™\ÝÜ™J
-NÃBˆCBˆÝ™\œšYHX›XÈ›ÛÛX[ˆÛ•ÝXÚ]™[
-[Ý[Û‘]™[J^ÃBˆ›Ø]×HX›Ý[™Ê
-NÚ[XÝ[ÛYK™Ù]XÝ[Û“X\ÚÙY
-
-NÚYŠXÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÑÕÓŠ^Ù›Ø]×HÏYÙ[ÛY]žJ
-NÙ›Ø]YK™Ù]
-
-KX–ÌKOYK™Ù]J
-KX–ÌWNÙ›Ø]Y\Ý[˜ÙOJYÖÌJJŠYÖÌJJÊKYÖÌ—JJŠKYÖÌ—JKšYÚ\Ý[˜ÙOJYÖÌWJJŠYÖÌWJJÊKYÖÌ—JJŠKYÖÌ—JNÚYŠX]›Z[ŠY\Ý[˜ÙKšYÚ\Ý[˜ÙJO™ÖÌ×J™ÖÌ×JŒ‹ŒYŠ\™]\›ˆ˜[ÙNÛYY[Y\Ý[˜ÙOšYÚ\Ý[˜ÙNÜÚ[\YK™Ù]Ú[\’Y
-
-NÙÜ˜X–^YÖÛYYÌŒWNÙÜ˜X–O^KYÖÌ—NÙÙ]\™[
-
-Kœ™\]Y\Ý\Ø[ÝÒ[\˜Ù\ÝXÚ]™[
-YJNÚ[˜[Y]J
-NÜ™]\›ˆYNßCBˆYŠÚ[\
-\™]\›ˆ˜[ÙNÃBˆYŠXÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÓSÕ‘J^Ú[OYK™š[™Ú[\’[™^
-Ú[\ŠNÚYŠOL
-^Ù˜Y›[Ý™JYY
-K™Ù]
-JKX–ÌKYÜ˜X–
-JŒLØ–Ì—K
-K™Ù]JJKX–ÌWKYÜ˜X–JJŒLØ–Ì×JNÚ[˜[Y]J
-Nß\™]\›ˆYNßCBˆYŠXÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÕTXÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÐÐSÑS
-XÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÔÒS•T—ÕT	‰™K™Ù]Ú[\’Y
-K™Ù]XÝ[Û’[™^
-
-JOO\Ú[\ŠJ^ÜÚ[\KLNÙÙ]\™[
-
-Kœ™\]Y\Ý\Ø[ÝÒ[\˜Ù\ÝXÚ]™[
-˜[ÙJNÚ[˜[Y]J
-NÚYŠXÝ[ÛOS[Ý[Û‘]™[PÕSÓ—ÕT
-\\™›Ü›PÛXÚÊ
-NÜ™]\›ˆYNß\™]\›ˆYNÃBˆCBˆÝ™\œšYHX›XÈ›ÛÛX[ˆ\™›Ü›PÛXÚÊ
-^ÜÝ\\‹œ\™›Ü›PÛXÚÊ
-NÜ™]\›ˆYNßCBŸCB
+package de.edremix.goal;
+import android.content.Context;
+import android.graphics.*;
+import android.view.*;
+final class TouchSettingsPreview extends View {
+ private final SettingsDraft draft;private final Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);
+ private int pointer=-1;private boolean leftPad;private float grabX,grabY;
+ TouchSettingsPreview(Context c,SettingsDraft d){super(c);draft=d;setContentDescription("Touch-Tasten zum Positionieren ziehen");}
+ @Override protected void onMeasure(int w,int h){int width=MeasureSpec.getSize(w);setMeasuredDimension(width,Math.max((int)(110*getResources().getDisplayMetrics().density),(int)(getResources().getDisplayMetrics().heightPixels*.28f)));}
+ private float[] bounds(){float ratio=getResources().getDisplayMetrics().widthPixels/(float)getResources().getDisplayMetrics().heightPixels;float width=Math.min(getWidth(),getHeight()*ratio),height=width/ratio;return new float[]{(getWidth()-width)/2,(getHeight()-height)/2,width,height};}
+ private float[] geometry(){float[] b=bounds();return TouchLayout.geometry(b[2],b[3],draft.size,draft.left,draft.right,draft.y);}
+ @Override protected void onDraw(Canvas c){
+  float[] b=bounds();float w=b[2],h=b[3];c.save();c.translate(b[0],b[1]);p.setStyle(Paint.Style.FILL);p.setColor(Color.rgb(24,83,47));c.drawRoundRect(0,0,w,h,14,14,p);
+  p.setStyle(Paint.Style.STROKE);p.setStrokeWidth(1.5f*getResources().getDisplayMetrics().density);p.setColor(Color.argb(90,235,255,237));c.drawRect(w*.04f,h*.08f,w*.96f,h*.92f,p);c.drawLine(w/2,h*.08f,w/2,h*.92f,p);c.drawCircle(w/2,h/2,h*.17f,p);p.setStyle(Paint.Style.FILL);
+  float[] g=geometry();float r=g[3];p.setColor(Color.argb(draft.opacity*255/100,8,22,17));c.drawCircle(g[0],g[2],r,p);c.drawCircle(g[1],g[2],r,p);
+  p.setStyle(Paint.Style.STROKE);p.setColor(Color.rgb(240,202,94));p.setStrokeWidth(pointer>=0?3:1.5f);c.drawCircle(g[0],g[2],r,p);c.drawCircle(g[1],g[2],r,p);p.setStyle(Paint.Style.FILL);
+  p.setColor(Color.WHITE);p.setTextAlign(Paint.Align.CENTER);p.setTextSize(Math.max(12*getResources().getDisplayMetrics().scaledDensity,r*.38f));c.drawText("âœš",g[0],g[2]+r*.14f,p);p.setTextSize(Math.max(10*getResources().getDisplayMetrics().scaledDensity,r*.30f));c.drawText("Feuer",g[1],g[2]+r*.12f,p);c.restore();
+ }
+ @Override public boolean onTouchEvent(MotionEvent e){
+  float[] b=bounds();int action=e.getActionMasked();if(action==MotionEvent.ACTION_DOWN){float[] g=geometry();float x=e.getX()-b[0],y=e.getY()-b[1];float leftDistance=(x-g[0])*(x-g[0])+(y-g[2])*(y-g[2]),rightDistance=(x-g[1])*(x-g[1])+(y-g[2])*(y-g[2]);if(Math.min(leftDistance,rightDistance)>g[3]*g[3]*2.25f)return false;leftPad=leftDistance<rightDistance;pointer=e.getPointerId(0);grabX=x-g[leftPad?0:1];grabY=y-g[2];getParent().requestDisallowInterceptTouchEvent(true);invalidate();return true;}
+  if(pointer<0)return false;
+  if(action==MotionEvent.ACTION_MOVE){int i=e.findPointerIndex(pointer);if(i>=0){draft.move(leftPad,(e.getX(i)-b[0]-grabX)*100/b[2],(e.getY(i)-b[1]-grabY)*100/b[3]);invalidate();}return true;}
+  if(action==MotionEvent.ACTION_UP||action==MotionEvent.ACTION_CANCEL||(action==MotionEvent.ACTION_POINTER_UP&&e.getPointerId(e.getActionIndex())==pointer)){pointer=-1;getParent().requestDisallowInterceptTouchEvent(false);invalidate();if(action==MotionEvent.ACTION_UP)performClick();return true;}return true;
+ }
+ @Override public boolean performClick(){super.performClick();return true;}
+}

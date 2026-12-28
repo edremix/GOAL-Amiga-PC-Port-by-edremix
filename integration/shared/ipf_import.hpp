@@ -1,213 +1,116 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÜ˜YÛXHÛ˜ÙCBˆÚ[˜ÛYHœÚLM‹šƒBˆÚ[˜ÛYHš[\ÜÙ^XİYšƒBˆÚ[˜ÛYHš[\Ş\İ[OƒBˆÚ[˜ÛYHœİ™X[OƒBˆÚ[˜ÛYHİ^Ù\ƒBˆÚ[˜ÛYHÜİš[™ÏƒBˆÚ[˜ÛYH][]OƒBˆÚY™YˆÕÒSŒÌƒBˆÚY›™Yˆ“ÓRS“PVBˆÙYš[™H“ÓRS“PVBˆÙ[™YƒBˆÚ[˜ÛYHÚ[™İÜËšƒBˆÙ[ÙCBˆÚ[˜ÛYH˜Û‹šƒBˆÙ[™YƒB›˜[Y\ÜXÙHÛØ[[\ÜÃB›˜[Y\ÜXÙHœÏ\İ™š[\Ş\İ[NÃBš[›[™Hİ™XİÜZ[İˆ™XY
-ÛÛœİœÎœ]	ˆÚ^™WİX^[][ON
-ŒL
-ŒL
-^ÜİšYœİ™X[HŠİš[ÜÎ˜š[˜\_İš[ÜÎ˜]JNÚYŠYŠ]›İÈİœ[[YWÙ\œ›ÜŠØ[››İÜ[ˆÙ[XİY[XYÙHÜˆY][Ûˆ]ÚˆŠNØ]]ÈY‹[Ê
-NÚYŠZ[İ
-ŠO›X^[][J]›İÈİœ[[YWÙ\œ›ÜŠ‘š[H\ÈÛÈ\™ÙKˆŠNÜİ™XİÜZ[İˆŠÚ^™Wİ
-ŠK
-NÙ‹œÙYZÙÊ
-NÙ‹œ™XY
-™Z[\œ™]ØØ\İÚ\ŠŠ‹™]J
-JK‹œÚ^™J
-JNÚYŠYŠ]›İÈİœ[[YWÙ\œ›ÜŠ’[˜ÛÛ\]Hš[H™XYˆŠNÜ™]\›ˆßCBˆÜ˜YÛXHXÚÊ\ÚJCBœİXİ[XYÙR[™›ÈİZ[Ì—İ\K™[X\ÙK™]š\Ú[Û‹Z[˜Ş[[™\‹X^Ş[[™\‹Z[šXYX^XY]VÍ×K]›Ü›VÍNßNÃBœİXİ˜XÚÒ[™›ÈİZ[Ì—İ\KŞ[[™\‹XYÙXİÜ˜ÛÙXİÜœÚ^™NİZ[İ
-ˆ˜XÚØYİZ[Ì—İ˜XÚÛ[‹[Y[[İZ[Ì—İ
-ˆ[YXYÚ[Ì—İİ™\›\ßNÃBˆÜ˜YÛXHXÚÊÜ
-CB˜Û\ÜÈØ\ÈÃBˆÚY™YˆÕÒSŒÌƒBˆSÑSHXœ˜\O[[ÃBˆÙ[ÙCBˆ›ÚY
-ˆXœ˜\O[[ÃBˆÙ[™YƒBˆ[\]OÛ\ÜÈ•Ù]
-ÛÛœİÚ\Šˆ˜[YJ^ÃBˆÚY™YˆÕÒSŒÌƒBˆ]]ÈQÙ]›ØĞY™\ÜÊXœ˜\K˜[YJNÃBˆÙ[ÙCBˆ]]ÈYŞ[JXœ˜\K˜[YJNÃBˆÙ[™YƒBˆYŠ\
-]›İÈİœ[[YWÙ\œ›ÜŠ’TˆXÛÙ\ˆTH\È[˜]˜Z[X›KˆŠNÜ™]\›ˆ™Z[\œ™]ØØ\İŠ
-NßCBœX›XÎƒBˆ[Ì—İ
-
-š[š]
-J
-K
-
-™^]
-J
-K
-
-˜Y
-J
-K
-
-œ™[[İ™JJ[Ì—İ
-K
-
-[›ØÚÒ[XYÙJJ[Ì—İ
-NÃBˆ[Ì—İ
-
-›ØÚÒ[XYÙJJ[Ì—İZ[İ
-‹Z[Ì—İZ[Ì—İ
-NÃBˆ[Ì—İ
-
-š[™›ÊJ[XYÙR[™›Ê‹[Ì—İ
-K
-
-›ØÚÕ˜XÚÊJ›ÚY
-‹[Ì—İZ[Ì—İZ[Ì—İZ[Ì—İ
-K
-
-[›ØÚÕ˜XÚÊJ[Ì—İZ[Ì—İZ[Ì—İ
-NÃBˆ^XÚ]Ø\ÊÛÛœİœÎœ]	ˆ]
-^ÃBˆÚY™YˆÕÒSŒÌƒBˆXœ˜\OSØYXœ˜\Q^ÊœÎ˜XœÛÛ]J]
-K˜×ÜİŠ
-K[‹ĞQÓP”T–WÔÑPTÒÑÓĞQÑTŸĞQÓP”T–WÔÑPTÒÔÖTÕSLÌŠNÃBˆÙ[ÙCBˆXœ˜\OYÜ[Š]˜×ÜİŠ
-K•Ó“Õß•ÓĞĞS
-NÃBˆÙ[™YƒBˆYŠ[Xœ˜\J]›İÈİœ[[YWÙ\œ›ÜŠØ[››İØYH[™YTˆXÛÙ\‹ˆŠNÃBˆ[š]YÙ]XÛ\J[š]
-OŠĞTÒ[š]ŠNÙ^]YÙ]XÛ\J^]
-OŠĞTÑ^]ŠNØYYÙ]XÛ\JY
-OŠĞTĞY[XYÙHŠNÜ™[[İ™OYÙ]XÛ\J™[[İ™JOŠĞTÔ™[R[XYÙHŠNÛØÚÒ[XYÙOYÙ]XÛ\JØÚÒ[XYÙJOŠĞTÓØÚÒ[XYÙSY[[ÜHŠNİ[›ØÚÒ[XYÙOYÙ]XÛ\J[›ØÚÒ[XYÙJOŠĞTÕ[›ØÚÒ[XYÙHŠNÚ[™›ÏYÙ]XÛ\J[™›ÊOŠĞTÑÙ][XYÙR[™›ÈŠNÛØÚÕ˜XÚÏYÙ]XÛ\JØÚÕ˜XÚÊOŠĞTÓØÚÕ˜XÚÈŠNİ[›ØÚÕ˜XÚÏYÙ]XÛ\J[›ØÚÕ˜XÚÊOŠĞTÕ[›ØÚÕ˜XÚÈŠNÚYŠ[š]
-
-J]›İÈİœ[[YWÙ\œ›ÜŠ’TˆXÛÙ\ˆ[š]X[^˜][Ûˆ˜Z[YˆŠNÃBˆCBˆØ\Ê
-^ÚYŠXœ˜\J^Ù^]
-
-NÃBˆÚY™YˆÕÒSŒÌƒBˆœ™YSXœ˜\JXœ˜\JNÃBˆÙ[ÙCBˆÛÜÙJXœ˜\JNÃBˆÙ[™YƒBˆ_CBˆØ\ÊÛÛœİØ\ÉŠOY[]NĞØ\ÉˆÜ\˜]ÜJÛÛœİØ\ÉŠOY[]NÃBŸNÃBš[›[™HZ[Ì—İ™JÛÛœİZ[İ
-ˆ
-^Ü™]\›ˆZ[Ì—İ
-ÌJOZ[Ì—İ
-ÌWJOMŸZ[Ì—İ
-Ì—JOÌ×NßCBš[›[™HZ[Ì—İXÛÙY
-ÛÛœİZ[İ
-ˆÚ^™Wİ[Š^Ü™]\›ˆ
-
-™J
-IŒMMMMMMMJOJ_
-™J
-Ú[ŠIŒMMMMMMMJNßCBš[›[™HZ[Ì—İÚXÚÜİ[JÛÛœİZ[İ
-ˆÚ^™Wİ]\Ê^İZ[Ì—İ˜[YOLÙ›ÜŠÚ^™WİOLÚO]\ÎÚJÏM
-]˜[YWX™J
-ÚJNÜ™]\›ˆ˜[YIŒMMMMMMMNßCBœİXİ\ÚÈÜİ™XİÜZ[İˆ]\Ï\İ™XİÜZ[İŠLLLŒ
-K˜[Y\İ™XİÜZ[İŠMÍŒ
-NßNÃBš[›[™H\ÚÈXÛÙJØ\Éˆ\Kİ™XİÜZ[İ‰ˆ[XYÙJ^ÃBˆ[Ì—İYX\K˜Y
-
-NÚYŠY
-]›İÈİœ[[YWÙ\œ›ÜŠ’TˆXÛÙ\ˆÛİ[›İ[ØØ]H[ˆ[XYÙKˆŠNÃBˆİXİİX\™ĞØ\ÉˆNÚ[Ì—İYß‘İX\™
-
-^ØK[›ØÚÒ[XYÙJY
-NØKœ™[[İ™JY
-Nß_YİX\™Ø\KYNÃBˆYŠ\K›ØÚÒ[XYÙJY[XYÙK™]J
-KZ[Ì—İ
-[XYÙKœÚ^™J
-JK
-J]›İÈİœ[[YWÙ\œ›ÜŠ•HÙ[XİYš[H\È›İH™XYX›HTˆ[XYÙKˆŠNÒ[XYÙR[™›È[™›ŞßNÚYŠ\Kš[™›Ê	š[™›ËY
-_[™›Ëœ™[X\ÙHOLNMÊ]›İÈİœ[[YWÙ\œ›ÜŠ“Û›HÛØ[HŒKŒHÔÈNMÈ\Èİ\ÜYˆŠNÃBˆ\ÚÈ\ÚÎÃBˆ›ÜŠZ[Ì—İ˜XÚÏLİ˜XÚÏMŒİ˜XÚÊÊÊ^ÃBˆ˜XÚÒ[™›È^ßNİK\OLNÚYŠ\K›ØÚÕ˜XÚÊ	KY˜XÚËÌ‹˜XÚÉL‹LLŸŠJXÛÛ[YNÃBˆİXİ˜XÚÑİX\™ĞØ\ÉˆNÚ[Ì—İYİZ[Ì—İß•˜XÚÑİX\™
-
-^ØK[›ØÚÕ˜XÚÊYÌ‹	LŠNß_]ŞØ\KY˜XÚßNÃBˆYŠ]K˜XÚÛ[ŠXÛÛ[YNÚYŠ]K˜XÚØYŸK˜XÚÛ[ŒL
-ŒL
-]›İÈİœ[[YWÙ\œ›ÜŠ’[˜[YTˆ˜XÚÈY™™\‹ˆŠNÚYŠK˜XÚÛ[LL
-XÛÛ[YNÃBˆİ™XİÜZ[İˆÚ\˜İ[\ŠK˜XÚØY‹K˜XÚØYŠİK˜XÚÛ[ŠNØÚ\˜İ[\‹š[œÙ\
-Ú\˜İ[\‹™[™
-
-KK˜XÚØY‹K˜XÚØYŠÌLL
-NÃBˆ›ÜŠ[œÚYÛ™YÚYLÜÚYÜÚY
-ÊÊ^ÃBˆ]]Èİ™X[OXÚ\˜İ[\ÚYŠÚY
-^Üİ™X[Kœ™\Ú^™JÚ\˜İ[\‹œÚ^™J
-KLJNÙ›ÜŠÚ^™WİOLÚOİ™X[KœÚ^™J
-NÚJÊÊ\İ™X[VÚWO]Z[İ
-
-Z[Ì—İ
-Ú\˜İ[\–ÚWJOÚY
-_
-Ú\˜İ[\–ÚJÌWOŠ\ÚY
-JJNßCBˆ›ÜŠÚ^™WİOLÚOK˜XÚÛ[‰‰šJÌL\İ™X[KœÚ^™J
-NÚJÊÊ^ÃBˆYŠ™Jİ™X[K™]J
-JÚJHOLMJXÛÛ[YNØ]]È\İ™X[K™]J
-JÚJÍİZ[Ì—İXY\YXÛÙY
-
-Nİ[œÚYÛ™YÙXİÜJXY\
-IŒMNÃBˆYŠ
-XY\Œ
-HOLM_
-
-XY\ŒMŠIŒMJHO]˜XÚßÙXİÜLLJXÛÛ[YNÃBˆYŠÚXÚÜİ[J
-HOYXÛÙY
-
-Í
-_ÚXÚÜİ[J
-ÍM‹L
-HOYXÛÙY
-
-Í
-JXÛÛ[YNÃBˆİ˜\œ˜^OZ[İLLˆ^[ØYßNÙ›ÜŠ[œÚYÛ™YLÛLÛŠÊÊ^Ø]]ÈÛÜ™YXÛÙY
-
-ÍMŠÛŠLLŠNÙ›ÜŠ[œÚYÛ™YLØØŠÊÊ\^[ØYÛŠ
-Ø—O]Z[İ
-ÛÜ™ŠXŠ
-JNßCBˆÚ^™WİÏ]˜XÚÊŒLJÜÙXİÜ‹]\ÊLLÚYŠ\ÚË˜[YÜ×I‰ˆ\İ™\]X[
-^[ØY˜™YÚ[Š
-K^[ØY™[™
-
-K\ÚË˜]\Ë˜™YÚ[Š
-JØ]
-J]›İÈİœ[[YWÙ\œ›ÜŠÛÛ™›Xİ[™È˜[YTˆÙXİÜœËˆŠNÜİ˜ÛÜJ^[ØY˜™YÚ[Š
-K^[ØY™[™
-
-K\ÚË˜]\Ë˜™YÚ[Š
-JØ]
-NÙ\ÚË˜[YÜ×OLNÃBˆCBˆCBˆ\™]\›ˆ\ÚÎÃBŸCBš[›[™H›ÚY]ÚY][ÛŠÛÛœİİ™XİÜZ[İ‰ˆ]Úİ™XİÜZ[İ‰ˆX\İ\‹İ™XİÜZ[İ‰ˆ\ÚÊ^ÃBˆYŠ]ÚœÚ^™J
-Oİ›Y[XÛ\
-]Ú™]J
-K‘ÓĞSUH‹
-J]›İÈİœ[[YWÙ\œ›ÜŠ’[˜[YY][Ûˆ]ÚˆŠNÜÚ^™Wİ]NØ]]ÈÛÜ™VÉ—J
-^ÚYŠ]
-Íœ]ÚœÚ^™J
-J]›İÈİœ[[YWÙ\œ›ÜŠ•[˜Ø]YY][Ûˆ]ÚˆŠNİZ[Ì—İLÙ›ÜŠ[œÚYÛ™YOLÚOÚJÊÊ]Ÿ]Z[Ì—İ
-]ÚØ]
-Ê×JO
-J
-NÜ™]\›ˆßNÃBˆ›ÜŠ]]È\İÉ›X\İ\‹	™\ÚßJ^Ø]]ÈÚ^™O]ÛÜ™
-
-KÛİ[]ÛÜ™
-
-NÚYŠÚ^™HOY\İOœÚ^™J
-_Ûİ[ŒŒ
-]›İÈİœ[[YWÙ\œ›ÜŠ’[˜[YY][ÛˆÙ[ÛY]KˆŠNİZ[Ì—İ[™LÙ›ÜŠZ[Ì—İOLÚOÛİ[ÚJÊÊ^Ø]]ÈÙ™œÙ]]ÛÜ™
-
-K[™İ]ÛÜ™
-
-NÚYŠÙ™œÙ][™Ù™œÙ]œÚ^™_[™İœÚ^™K[Ù™œÙ]]
-Û[™İœ]ÚœÚ^™J
-J]›İÈİœ[[YWÙ\œ›ÜŠ’[˜[YY][Ûˆ]Ú˜[™ÙKˆŠNÜİ˜ÛÜJ]Ú˜™YÚ[Š
-JØ]]Ú˜™YÚ[Š
-JØ]
-Û[™İ\İO˜™YÚ[Š
-JÛÙ™œÙ]
-NØ]
-Ï[[™İÙ[™[Ù™œÙ]
-Û[™İß_CBˆYŠ]O\]ÚœÚ^™J
-J]›İÈİœ[[YWÙ\œ›ÜŠ•[™^XİYY][Ûˆ]Ú]KˆŠNÃBŸCB\Ú[™Èš[\Ï\İ™XİÜİœZ\İœİš[™Ëİ™XİÜZ[İÃB‹ËÈš]˜]HÛİ\˜ÙKYÙ[™\˜][Ûˆ[\Üˆ]˜[Y]\ÈHÜšYÚ[˜[[XYÙHY[]Y\È[™B‹ËÈXÛÙ\È[HØØ[K]Ù\È›İ\HH™[X\ÙHY][Ûˆ]ÚÜˆÜš]H]CB‹ËÈ[ÈH›Ü›X[Ø[YH[œİ[][Û‹ˆHX›XÈ[\Ü]™[İÈİ^\ÈİšXİƒBš[›[™Hš[\È™\\™WÛÜšYÚ[˜[
-İ™XİÜZ[İˆKİ™XİÜZ[İˆ‹ÛÛœİœÎœ]	ˆXÛÙ\Š^ÃBˆ]]ÈOQÛØ[\ÚœÚLMŠJKQÛØ[\ÚœÚLMŠŠNÚYŠOOQÛØ[[\Ü^XİYš\–ÌWI‰šOQÛØ[[\Ü^XİYš\–ÌJ^ØKœİØ\
-ŠNÜİœİØ\
-KŠNßCBˆYŠHOQÛØ[[\Ü^XİYš\–Ì_ˆOQÛØ[[\Ü^XİYš\–ÌWJ]›İÈİœ[[YWÙ\œ›ÜŠ’[XYÙH™\šYšXØ][Ûˆ˜Z[YˆÙ[Xİ›İ[›[ÙYšYYÛØ[HŒKŒH
-NNLÊKÔÈNMÈTˆ\ÚÜËˆİ\ˆ™\œÚ[ÛœÈ\™H›İİ\ÜYˆŠNÃBˆØ\È\JXÛÙ\ŠNØ]]ÈOYXÛÙJ\KJKYXÛÙJ\KŠNÜİ™XİÜZ[İˆX\İ\ŠK˜]\Ë˜™YÚ[Š
-JÍŠLL‹K˜]\Ë˜™YÚ[Š
-JÍŠLLŠÌMŒMM
-NÃBˆ™]\›ˆŞÈ›ÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^‹İ›[İ™JX\İ\Š_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜Yˆ‹İ›[İ™JK˜]\Ê_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹œ\X[˜š[ˆ‹İ›[İ™J‹˜]\Ê_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜[Y‹İ›[İ™JK˜[Y
-_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹˜[Y‹İ›[İ™J‹˜[Y
-__NÃBŸCBš[›[™Hš[\È™\\™Jİ™XİÜZ[İˆKİ™XİÜZ[İˆ‹ÛÛœİİ™XİÜZ[İ‰ˆ]ÚÛÛœİœÎœ]	ˆXÛÙ\Š^ÃBˆ]]ÈOQÛØ[\ÚœÚLMŠJKQÛØ[\ÚœÚLMŠŠNÚYŠOOQÛØ[[\Ü^XİYš\–ÌWI‰šOQÛØ[[\Ü^XİYš\–ÌJ^ØKœİØ\
-ŠNÜİœİØ\
-KŠNßCBˆYŠHOQÛØ[[\Ü^XİYš\–Ì_ˆOQÛØ[[\Ü^XİYš\–ÌWJ]›İÈİœ[[YWÙ\œ›ÜŠ’[XYÙH™\šYšXØ][Ûˆ˜Z[YˆÙ[Xİ›İ[›[ÙYšYYÛØ[HŒKŒH
-NNLÊKÔÈNMÈTˆ\ÚÜËˆİ\ˆ™\œÚ[ÛœÈ\™H›İİ\ÜYˆŠNÃBˆØ\È\JXÛÙ\ŠNØ]]ÈOYXÛÙJ\KJKYXÛÙJ\KŠNÜİ™XİÜZ[İˆX\İ\ŠK˜]\Ë˜™YÚ[Š
-JÍŠLL‹K˜]\Ë˜™YÚ[Š
-JÍŠLLŠÌMŒMM
-K[Ù\›“X\İ\[X\İ\‹[Ù\›‘\ÚÏYK˜]\ÎÜ]ÚY][ÛŠ]Ú[Ù\›“X\İ\‹[Ù\›‘\ÚÊNÃBˆš[\Èš[\Ï^ŞÈ›ÜšYÚ[˜[Ù\ÚÌKÛX\İ\‹™^‹İ›[İ™JX\İ\Š_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜Yˆ‹İ›[İ™JK˜]\Ê_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹œ\X[˜š[ˆ‹İ›[İ™J‹˜]\Ê_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌK˜[Y‹İ›[İ™JK˜[Y
-_KÈ›ÜšYÚ[˜[ÜÙXİÜ‹Z[XYÙ\ËÙ\ÚÌ‹˜[Y‹İ›[İ™J‹˜[Y
-_KÈ›[Ù\›‹ÛX\İ\‹™^‹İ›[İ™J[Ù\›“X\İ\Š_KÈ›[Ù\›‹Ù\ÚÌK˜Yˆ‹İ›[İ™J[Ù\›‘\ÚÊ__NÃBˆ›ÜŠ[œÚYÛ™YOLÚOš[\ËœÚ^™J
-NÚJÊÊZYŠÛØ[\ÚœÚLMŠš[\ÖÚWKœÙXÛÛ™
-HOQÛØ[[\Ü^XİY™š[\ÖÚWJ]›İÈİœ[[YWÙ\œ›ÜŠ‘XÛÙYØ[YH]H˜Z[Y™\šYšXØ][ÛÈ›È[œİ[][ÛˆØ\ÈÚ[™ÙYˆŠNÜ™]\›ˆš[\ÎÃBŸCBš[›[™H›ÚY[œİ[
-ÛÛœİš[\Éˆš[\ËÛÛœİœÎœ]	ˆ\İ[˜][ÛŠ^ÃBˆYŠ\İ[˜][Û‹™[\J
-_\İ[˜][ÛOY\İ[˜][Û‹œ›ÛİÜ]
-
-J]›İÈİœ[[YWÙ\œ›ÜŠ’[˜[YØ[YH]H\™XİÜKˆŠNÃBˆYŠœÎ™^\İÊ\İ[˜][ÛŠJ^ÃBˆ›ÜŠ]]Éˆ[N™š[\ÊZYŠYœÎ™^\İÊ\İ[˜][Û‹Ù[K™š\œİ
-_™XY
-\İ[˜][Û‹Ù[K™š\œİ
-HOY[KœÙXÛÛ™
-]›İÈİœ[[YWÙ\œ›ÜŠ‘\İ[˜][ÛˆÛÛZ[œÈY™™\™[Üˆ[˜ÛÛ\]HØ[YH]KˆÚÛÜÙHH™]È[œİ[][Ûˆ\™XİÜKˆŠNÜ™]\›ÃBˆCBˆ]]È[™[™ÏY\İ[˜][ÛÜ[™[™ÊÏH‹œ[™[™ÈÙœÎ˜Ü™X]WÙ\™XİÜšY\Ê[™[™ÊNÃBˆ›ÜŠ]]Éˆ[N™š[\Ê^Ø]]È]\[™[™ËÙ[K™š\œİÙœÎ˜Ü™X]WÙ\™XİÜšY\Ê]œ\™[Ü]
-
-JNÜİ›Ùœİ™X[HŠ]İš[ÜÎ˜š[˜\_İš[ÜÎ[˜ÊNÙ‹Üš]J™Z[\œ™]ØØ\İÛÛœİÚ\ŠŠ[KœÙXÛÛ™™]J
-JK[KœÙXÛÛ™œÚ^™J
-JNÙ‹™›\Ú
-
-NÙ‹˜ÛÜÙJ
-NÚYŠYŠ]›İÈİœ[[YWÙ\œ›ÜŠÛİ[›İÜš]HØ[YH]KˆÚXÚÈ]˜Z[X›HİÜ˜YÙKˆŠNßCBˆœÎœ™[˜[YJ[™[™Ë\İ[˜][ÛŠNÃBŸCBŸCB
+#pragma once
+#include "sha256.hpp"
+#include "import_expected.hpp"
+#include <filesystem>
+#include <fstream>
+#include <stdexcept>
+#include <cstring>
+#include <utility>
+#ifdef _WIN32
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+#include <windows.h>
+#else
+#include <dlfcn.h>
+#endif
+namespace GoalImport {
+namespace fs=std::filesystem;
+inline std::vector<uint8_t> read(const fs::path& p,size_t maximum=8*1024*1024){std::ifstream f(p,std::ios::binary|std::ios::ate);if(!f)throw std::runtime_error("Cannot open selected image or edition patch.");auto n=f.tellg();if(n<0||uint64_t(n)>maximum)throw std::runtime_error("File is too large.");std::vector<uint8_t> b(size_t(n),0);f.seekg(0);f.read(reinterpret_cast<char*>(b.data()),b.size());if(!f)throw std::runtime_error("Incomplete file read.");return b;}
+#pragma pack(push,1)
+struct ImageInfo {uint32_t type,release,revision,mincylinder,maxcylinder,minhead,maxhead,date[7],platform[4];};
+struct TrackInfo {uint32_t type,cylinder,head,sectorcnt,sectorsize;uint8_t* trackbuf;uint32_t tracklen,timelen;uint32_t* timebuf;int32_t overlap;};
+#pragma pack(pop)
+class Caps {
+#ifdef _WIN32
+ HMODULE library=nullptr;
+#else
+ void* library=nullptr;
+#endif
+ template<class T>T get(const char* name){
+#ifdef _WIN32
+ auto p=GetProcAddress(library,name);
+#else
+ auto p=dlsym(library,name);
+#endif
+ if(!p)throw std::runtime_error("IPF decoder API is unavailable.");return reinterpret_cast<T>(p);}
+public:
+ int32_t (*init)(),(*exit)(),(*add)(),(*remove)(int32_t),(*unlockImage)(int32_t);
+ int32_t (*lockImage)(int32_t,uint8_t*,uint32_t,uint32_t);
+ int32_t (*info)(ImageInfo*,int32_t),(*lockTrack)(void*,int32_t,uint32_t,uint32_t,uint32_t),(*unlockTrack)(int32_t,uint32_t,uint32_t);
+ explicit Caps(const fs::path& path){
+#ifdef _WIN32
+ library=LoadLibraryExW(fs::absolute(path).c_str(),nullptr,LOAD_LIBRARY_SEARCH_DLL_LOAD_DIR|LOAD_LIBRARY_SEARCH_SYSTEM32);
+#else
+ library=dlopen(path.c_str(),RTLD_NOW|RTLD_LOCAL);
+#endif
+ if(!library)throw std::runtime_error("Cannot load the bundled IPF decoder.");
+ init=get<decltype(init)>("CAPSInit");exit=get<decltype(exit)>("CAPSExit");add=get<decltype(add)>("CAPSAddImage");remove=get<decltype(remove)>("CAPSRemImage");lockImage=get<decltype(lockImage)>("CAPSLockImageMemory");unlockImage=get<decltype(unlockImage)>("CAPSUnlockImage");info=get<decltype(info)>("CAPSGetImageInfo");lockTrack=get<decltype(lockTrack)>("CAPSLockTrack");unlockTrack=get<decltype(unlockTrack)>("CAPSUnlockTrack");if(init())throw std::runtime_error("IPF decoder initialization failed.");
+ }
+ ~Caps(){if(library){exit();
+#ifdef _WIN32
+ FreeLibrary(library);
+#else
+ dlclose(library);
+#endif
+ }}
+ Caps(const Caps&)=delete;Caps& operator=(const Caps&)=delete;
+};
+inline uint32_t be(const uint8_t* p){return uint32_t(p[0])<<24|uint32_t(p[1])<<16|uint32_t(p[2])<<8|p[3];}
+inline uint32_t decoded(const uint8_t* p,size_t half){return ((be(p)&0x55555555)<<1)|(be(p+half)&0x55555555);}
+inline uint32_t checksum(const uint8_t* p,size_t bytes){uint32_t value=0;for(size_t i=0;i<bytes;i+=4)value^=be(p+i);return value&0x55555555;}
+struct Disk {std::vector<uint8_t> bytes=std::vector<uint8_t>(901120,0),valid=std::vector<uint8_t>(1760,0);};
+inline Disk decode(Caps& api,std::vector<uint8_t>& image){
+ int32_t id=api.add();if(id<0)throw std::runtime_error("IPF decoder could not allocate an image.");
+ struct Guard{Caps& a;int32_t id;~Guard(){a.unlockImage(id);a.remove(id);}}guard{api,id};
+ if(api.lockImage(id,image.data(),uint32_t(image.size()),0))throw std::runtime_error("The selected file is not a readable IPF image.");ImageInfo info{};if(api.info(&info,id)||info.release!=1817)throw std::runtime_error("Only Goal! v1.1 SPS 1817 is supported.");
+ Disk disk;
+ for(uint32_t track=0;track<160;track++){
+  TrackInfo ti{};ti.type=1;if(api.lockTrack(&ti,id,track/2,track%2,512|2))continue;
+  struct TrackGuard{Caps& a;int32_t id;uint32_t t;~TrackGuard(){a.unlockTrack(id,t/2,t%2);}}tg{api,id,track};
+  if(!ti.tracklen)continue;if(!ti.trackbuf||ti.tracklen>1024*1024)throw std::runtime_error("Invalid IPF track buffer.");if(ti.tracklen<1100)continue;
+  std::vector<uint8_t> circular(ti.trackbuf,ti.trackbuf+ti.tracklen);circular.insert(circular.end(),ti.trackbuf,ti.trackbuf+1100);
+  for(unsigned shift=0;shift<8;shift++){
+   auto stream=circular;if(shift){stream.resize(circular.size()-1);for(size_t i=0;i<stream.size();i++)stream[i]=uint8_t((uint32_t(circular[i])<<shift)|(circular[i+1]>>(8-shift)));}
+   for(size_t i=0;i<ti.tracklen&&i+1084<=stream.size();i++){
+    if(be(stream.data()+i)!=0x44894489)continue;auto p=stream.data()+i+4;uint32_t header=decoded(p,4);unsigned sector=(header>>8)&255;
+    if((header>>24)!=255||((header>>16)&255)!=track||sector>=11)continue;
+    if(checksum(p,40)!=decoded(p+40,4)||checksum(p+56,1024)!=decoded(p+48,4))continue;
+    std::array<uint8_t,512> payload{};for(unsigned n=0;n<128;n++){auto word=decoded(p+56+n*4,512);for(unsigned b=0;b<4;b++)payload[n*4+b]=uint8_t(word>>(24-b*8));}
+    size_t s=track*11+sector,at=s*512;if(disk.valid[s]&&!std::equal(payload.begin(),payload.end(),disk.bytes.begin()+at))throw std::runtime_error("Conflicting valid IPF sectors.");std::copy(payload.begin(),payload.end(),disk.bytes.begin()+at);disk.valid[s]=1;
+   }
+  }
+ }return disk;
+}
+inline void patchEdition(const std::vector<uint8_t>& patch,std::vector<uint8_t>& master,std::vector<uint8_t>& disk){
+ if(patch.size()<8||std::memcmp(patch.data(),"GOALPAT1",8))throw std::runtime_error("Invalid edition patch.");size_t at=8;auto word=[&](){if(at+4>patch.size())throw std::runtime_error("Truncated edition patch.");uint32_t v=0;for(unsigned i=0;i<4;i++)v|=uint32_t(patch[at++])<<(i*8);return v;};
+ for(auto dest:{&master,&disk}){auto size=word(),count=word();if(size!=dest->size()||count>200000)throw std::runtime_error("Invalid edition geometry.");uint32_t end=0;for(uint32_t i=0;i<count;i++){auto offset=word(),length=word();if(offset<end||offset>size||length>size-offset||at+length>patch.size())throw std::runtime_error("Invalid edition patch range.");std::copy(patch.begin()+at,patch.begin()+at+length,dest->begin()+offset);at+=length;end=offset+length;}}
+ if(at!=patch.size())throw std::runtime_error("Unexpected edition patch data.");
+}
+using Files=std::vector<std::pair<std::string,std::vector<uint8_t>>>;
+// Private source-generation import. It validates the original image identities and
+// decodes them locally, but does not apply the release edition patch or write data
+// into the normal game installation. The public import path below stays strict.
+inline Files prepare_original(std::vector<uint8_t> a,std::vector<uint8_t> b,const fs::path& decoder){
+ auto ha=GoalHash::sha256(a),hb=GoalHash::sha256(b);if(ha==GoalImportExpected::ipf[1]&&hb==GoalImportExpected::ipf[0]){a.swap(b);std::swap(ha,hb);}
+ if(ha!=GoalImportExpected::ipf[0]||hb!=GoalImportExpected::ipf[1])throw std::runtime_error("Image verification failed. Select both unmodified Goal! v1.1 (1993), SPS 1817 IPF disks. Other versions are not supported.");
+ Caps api(decoder);auto d1=decode(api,a),d2=decode(api,b);std::vector<uint8_t> master(d1.bytes.begin()+6*512,d1.bytes.begin()+6*512+161654);
+ return {{"original/disk1/master.dex",std::move(master)},{"original/sector-images/disk1.adf",std::move(d1.bytes)},{"original/sector-images/disk2.partial.bin",std::move(d2.bytes)},{"original/sector-images/disk1.valid",std::move(d1.valid)},{"original/sector-images/disk2.valid",std::move(d2.valid)}};
+}
+inline Files prepare(std::vector<uint8_t> a,std::vector<uint8_t> b,const std::vector<uint8_t>& patch,const fs::path& decoder){
+ auto ha=GoalHash::sha256(a),hb=GoalHash::sha256(b);if(ha==GoalImportExpected::ipf[1]&&hb==GoalImportExpected::ipf[0]){a.swap(b);std::swap(ha,hb);}
+ if(ha!=GoalImportExpected::ipf[0]||hb!=GoalImportExpected::ipf[1])throw std::runtime_error("Image verification failed. Select both unmodified Goal! v1.1 (1993), SPS 1817 IPF disks. Other versions are not supported.");
+ Caps api(decoder);auto d1=decode(api,a),d2=decode(api,b);std::vector<uint8_t> master(d1.bytes.begin()+6*512,d1.bytes.begin()+6*512+161654),modernMaster=master,modernDisk=d1.bytes;patchEdition(patch,modernMaster,modernDisk);
+ Files files={{"original/disk1/master.dex",std::move(master)},{"original/sector-images/disk1.adf",std::move(d1.bytes)},{"original/sector-images/disk2.partial.bin",std::move(d2.bytes)},{"original/sector-images/disk1.valid",std::move(d1.valid)},{"original/sector-images/disk2.valid",std::move(d2.valid)},{"modern/master.dex",std::move(modernMaster)},{"modern/disk1.adf",std::move(modernDisk)}};
+ for(unsigned i=0;i<files.size();i++)if(GoalHash::sha256(files[i].second)!=GoalImportExpected::files[i])throw std::runtime_error("Decoded game data failed verification; no installation was changed.");return files;
+}
+inline void install(const Files& files,const fs::path& destination){
+ if(destination.empty()||destination==destination.root_path())throw std::runtime_error("Invalid game data directory.");
+ if(fs::exists(destination)){
+  for(auto& entry:files)if(!fs::exists(destination/entry.first)||read(destination/entry.first)!=entry.second)throw std::runtime_error("Destination contains different or incomplete game data. Choose a new installation directory.");return;
+ }
+ auto pending=destination;pending+=".pending";fs::create_directories(pending);
+ for(auto& entry:files){auto path=pending/entry.first;fs::create_directories(path.parent_path());std::ofstream f(path,std::ios::binary|std::ios::trunc);f.write(reinterpret_cast<const char*>(entry.second.data()),entry.second.size());f.flush();f.close();if(!f)throw std::runtime_error("Could not write game data. Check available storage.");}
+ fs::rename(pending,destination);
+}
+}

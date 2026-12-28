@@ -1,17 +1,21 @@
-Ы^љ›bћhҐкЯў№­…в'ЉШљ–,ЮзЪє[C®+ЮІЉ^­«bўz'¶…ЉW’КЛ^љљиѕ'^­цў•з\XЪШYЩHK™Y™[Z^™ЫШ[ГBѓB™љ[[Ы\ЬИY[ќS]љYШ][Ы€ГB€љ[[[ќЫЭ[ќЪ[ќЩ[XЭYГB€љ]]H›ЫЫX[€^\Ф™XYNГB€љ]]H[ќЫЫ™љ\›RЩ^OKLKШ[Щ[Щ^OKLNГB€љ]]H[ќ™]љ[Э\С\™XЭ[Ы‹Щ^Q\™XЭ[Ы‹^\С\™XЭ[ЫЋГB€Y[ќS]љYШ][ЫЉ[ќ[ќљY\К^ЪYЉ[ќљY\ПJ]›ЭИ™]И[YШ[\™Э[Y[ќ^Щ\[ЫЉ
-NШЫЭ[ќY[ќљY\ОЯCB€›ЪY[Э™J[ќ\™XЭ[ЫЉ^ЬЩ[XЭYJЩ[XЭY
-Щ\™XЭ[ЫЉШЫЭ[ќ
-IXЫЭ[ќЯCB€љ]]H›ЫЫX[€]љYШ]J
-^Ъ[ќ\™XЭ[ЫЏZЩ^Q\™XЭ[Ы€OLЪЩ^Q\™XЭ[ЫЋ^\С\™XЭ[ЫЋШ›ЫЫX[€Ъ[™ЩYY\™XЭ[Ы€OL	‰™\™XЭ[Ы€O\™]љ[Э\С\™XЭ[ЫЋЬ™]љ[Э\С\™XЭ[ЫЏY\™XЭ[ЫЋЪYЉЪ[™ЩY
-[[Э™J\™XЭ[ЫЉNЬ™]\›€Ъ[™ЩYЯCB€›ЫЫX[€Щ^J[ќ\™XЭ[Ы‹›ЫЫX[€™\ЬЩY
-^ЪYЉ™\ЬЩY
-ZЩ^Q\™XЭ[ЫЏY\™XЭ[ЫЋЩ[ЩHYЉЩ^Q\™XЭ[ЫЏOY\™XЭ[ЫЉZЩ^Q\™XЭ[ЫЏLЬ™]\›€]љYШ]J
-NЯCB€›ЫЫX[€^\К[ќ\™XЭ[ЫЉ^ГB€YЉX^\Ф™XYJ^ЪYЉ\™XЭ[ЫЏOL
-X^\Ф™XYO]ќYNЬ™]\›€[ЩNЯCB€^\С\™XЭ[ЫЏY\™XЭ[ЫЋЬ™]\›€]љYШ]J
-NГB€CB€›ЪYЫЫ™љ\›QЭЫЉ[ќЩ^J^ЪYЉЫЫ™љ\›RЩ^O
-XЫЫ™љ\›RЩ^OZЩ^NЯCB€›ЫЫX[€ЫЫ™љ\›U\
-[ќЩ^J^ЪYЉЩ^HOXЫЫ™љ\›RЩ^J\™]\›€[ЩNШЫЫ™љ\›RЩ^OKLNЬ™]\›€ќYNЯCB€›ЪYШ[Щ[ЭЫЉ[ќЩ^J^ЪYЉШ[Щ[Щ^O
-XШ[Щ[Щ^OZЩ^NЯCB€›ЫЫX[€Ш[Щ[\
-[ќЩ^J^ЪYЉЩ^HOXШ[Щ[Щ^J\™]\›€[ЩNШШ[Щ[Щ^OKLNЬ™]\›€ќYNЯCB€›ЪY›ШЭ\УЬЭ
+package de.edremix.goal;
 
-^Ш^\Ф™XYOY[ЩNЬ™]љ[Э\С\™XЭ[ЫЏZЩ^Q\™XЭ[ЫЏX^\С\™XЭ[ЫЏLШЫЫ™љ\›RЩ^OXШ[Щ[Щ^OKLNЯCBџCB
+final class MenuNavigation {
+    final int count;int selected;
+    private boolean axisReady;
+    private int confirmKey=-1,cancelKey=-1;
+    private int previousDirection,keyDirection,axisDirection;
+    MenuNavigation(int entries){if(entries<1)throw new IllegalArgumentException();count=entries;}
+    void move(int direction){selected=(selected+direction+count)%count;}
+    private boolean navigate(){int direction=keyDirection!=0?keyDirection:axisDirection;boolean changed=direction!=0&&direction!=previousDirection;previousDirection=direction;if(changed)move(direction);return changed;}
+    boolean key(int direction,boolean pressed){if(pressed)keyDirection=direction;else if(keyDirection==direction)keyDirection=0;return navigate();}
+    boolean axis(int direction){
+        if(!axisReady){if(direction==0)axisReady=true;return false;}
+        axisDirection=direction;return navigate();
+    }
+    void confirmDown(int key){if(confirmKey<0)confirmKey=key;}
+    boolean confirmUp(int key){if(key!=confirmKey)return false;confirmKey=-1;return true;}
+    void cancelDown(int key){if(cancelKey<0)cancelKey=key;}
+    boolean cancelUp(int key){if(key!=cancelKey)return false;cancelKey=-1;return true;}
+    void focusLost(){axisReady=false;previousDirection=keyDirection=axisDirection=0;confirmKey=cancelKey=-1;}
+}

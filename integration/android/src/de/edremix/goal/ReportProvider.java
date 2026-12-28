@@ -1,22 +1,32 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBš[\Ü[™›ÚY˜ÛÛ[ÛÛ[›İšY\ÃBš[\Ü[™›ÚY˜ÛÛ[ÛÛ[˜[Y\ÎÃBš[\Ü[™›ÚY™]X˜\ÙKİ\œÛÜÃBš[\Ü[™›ÚY™]X˜\ÙK“X]š^İ\œÛÜÃBš[\Ü[™›ÚY›™]•\šNÃBš[\Ü[™›ÚY›ÜË”\˜Ù[š[Q\ØÜš\ÜÃBš[\Ü[™›ÚYœ›İšY\‹“Ü[˜X›PÛÛ[[œÎÃBš[\Ü˜]˜Kš[Ë‘š[NÃBš[\Ü˜]˜Kš[Ë‘š[S›İ›İ[™^Ù\[ÛÃBƒBœX›XÈš[˜[Û\ÜÈ™\Ü›İšY\ˆ^[™ÈÛÛ[›İšY\ˆÃBˆš]˜]Hš[H™\Ü
-\šH\šJH›İÜÈš[S›İ›İ[™^Ù\[ÛˆÃBˆYŠH™K™Y™[Z^™ÛØ[œ™\Ü‹™\]X[Ê\šK™Ù]]]Üš]J
-J_H‹Û\İ\™\Üš\‹™\]X[Ê\šK™Ù]]
+package de.edremix.goal;
+import android.content.ContentProvider;
+import android.content.ContentValues;
+import android.database.Cursor;
+import android.database.MatrixCursor;
+import android.net.Uri;
+import android.os.ParcelFileDescriptor;
+import android.provider.OpenableColumns;
+import java.io.File;
+import java.io.FileNotFoundException;
 
-JJ]›İÈ™]Èš[S›İ›İ[™^Ù\[ÛŠ
-NÃBˆš[Hš[O[™]Èš[JÙ]ÛÛ^
-
-K™Ù]ØXÚQ\Š
-K™ÛØ[\™\Üš\ŠNÚYŠYš[Kš\Ñš[J
-J]›İÈ™]Èš[S›İ›İ[™^Ù\[ÛŠ
-NÜ™]\›ˆš[NÃBˆCBˆİ™\œšYHX›XÈ›ÛÛX[ˆÛÜ™X]J
-^Ü™]\›ˆYNßCBˆİ™\œšYHX›XÈİš[™ÈÙ]\J\šH\šJ^Ü™]\›ˆ˜\XØ][Û‹Şš\ßCBˆİ™\œšYHX›XÈ\˜Ù[š[Q\ØÜš\ÜˆÜ[‘š[J\šH\šKİš[™È[ÙJH›İÜÈš[S›İ›İ[™^Ù\[ÛˆÃBˆYŠHœˆ‹™\]X[Ê[ÙJJ]›İÈ™]Èš[S›İ›İ[™^Ù\[ÛŠœ™XYÛ›HŠNÜ™]\›ˆ\˜Ù[š[Q\ØÜš\Ü‹›Ü[Š™\Ü
-\šJK\˜Ù[š[Q\ØÜš\Ü‹“SÑWÔ‘PQÓÓ“JNÃBˆCBˆİ™\œšYHX›XÈİ\œÛÜˆ]Y\J\šH\šKİš[™Ö×H›Ú™Xİ[Û‹İš[™ÈÙ[Xİ[Û‹İš[™Ö×H\™ÜËİš[™ÈÛÜ
-^ÃBˆ^ÃBˆš[Hš[O\™\Ü
-\šJNÔİš[™Ö×HÛÛ[[œÏ\›Ú™Xİ[ÛO[[Û™]Èİš[™Ö×^ÓÜ[˜X›PÛÛ[[œË‘TÔVWÓSQKÜ[˜X›PÛÛ[[œË”ÒV‘_Nœ›Ú™Xİ[ÛÃBˆX]š^İ\œÛÜˆİ\œÛÜ[™]ÈX]š^İ\œÛÜŠÛÛ[[œÊNÓØš™Xİ×H›İÏ[™]ÈØš™XİØÛÛ[[œË›[™İNÃBˆ›ÜŠ[OLÚOÛÛ[[œË›[™İÚJÊÊ^ÚYŠÜ[˜X›PÛÛ[[œË‘TÔVWÓSQK™\]X[ÊÛÛ[[œÖÚWJJ\›İÖÚWOH‘ÛØ[Q™Z\˜™\šXÚš\Ù[ÙHYŠÜ[˜X›PÛÛ[[œË”ÒV‘K™\]X[ÊÛÛ[[œÖÚWJJ\›İÖÚWOYš[K›[™İ
-
-NßXİ\œÛÜ‹˜Y›İÊ›İÊNÜ™]\›ˆİ\œÛÜÃBˆXØ]Ú
-š[S›İ›İ[™^Ù\[ÛˆJ^Ü™]\›ˆ[ßCBˆCBˆİ™\œšYHX›XÈ\šH[œÙ\
-\šHKÛÛ[˜[Y\ÈŠ^İ›İÈ™]È[œİ\ÜYÜ\˜][Û‘^Ù\[ÛŠ
-NßCBˆİ™\œšYHX›XÈ[\]J\šHKÛÛ[˜[Y\È‹İš[™ÈËİš[™Ö×HJ^İ›İÈ™]È[œİ\ÜYÜ\˜][Û‘^Ù\[ÛŠ
-NßCBˆİ™\œšYHX›XÈ[[]J\šHKİš[™ÈËİš[™Ö×HJ^İ›İÈ™]È[œİ\ÜYÜ\˜][Û‘^Ù\[ÛŠ
-NßCBŸCB
+public final class ReportProvider extends ContentProvider {
+    private File report(Uri uri) throws FileNotFoundException {
+        if(!"de.edremix.goal.report".equals(uri.getAuthority())||!"/last-report.zip".equals(uri.getPath()))throw new FileNotFoundException();
+        File file=new File(getContext().getCacheDir(),"goal-report.zip");if(!file.isFile())throw new FileNotFoundException();return file;
+    }
+    @Override public boolean onCreate(){return true;}
+    @Override public String getType(Uri uri){return "application/zip";}
+    @Override public ParcelFileDescriptor openFile(Uri uri,String mode) throws FileNotFoundException {
+        if(!"r".equals(mode))throw new FileNotFoundException("read only");return ParcelFileDescriptor.open(report(uri),ParcelFileDescriptor.MODE_READ_ONLY);
+    }
+    @Override public Cursor query(Uri uri,String[] projection,String selection,String[] args,String sort){
+        try{
+            File file=report(uri);String[] columns=projection==null?new String[]{OpenableColumns.DISPLAY_NAME,OpenableColumns.SIZE}:projection;
+            MatrixCursor cursor=new MatrixCursor(columns);Object[] row=new Object[columns.length];
+            for(int i=0;i<columns.length;i++){if(OpenableColumns.DISPLAY_NAME.equals(columns[i]))row[i]="Goal-Fehlerbericht.zip";else if(OpenableColumns.SIZE.equals(columns[i]))row[i]=file.length();}cursor.addRow(row);return cursor;
+        }catch(FileNotFoundException e){return null;}
+    }
+    @Override public Uri insert(Uri u,ContentValues v){throw new UnsupportedOperationException();}
+    @Override public int update(Uri u,ContentValues v,String s,String[] a){throw new UnsupportedOperationException();}
+    @Override public int delete(Uri u,String s,String[] a){throw new UnsupportedOperationException();}
+}
