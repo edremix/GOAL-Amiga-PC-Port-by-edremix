@@ -1,3 +1,7 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃB™š[˜[Û\ÜÈØ]™TÛİÈÃBˆİ]XÈİš[™È˜[YJ›ÛÛX[ˆ[Ù\›‹[Ûİ
-^ÃBˆYŠÛİÛİMJ]›İÈ™]È[YØ[\™İ[Y[^Ù\[ÛŠ”ÜZXÚ\œ]ˆŠNÃBˆ™]\›ˆ”ÜY[İ[™ŠÊ[Ù\›È‹LŒˆˆˆŠJÊÛİOLÈˆˆ‹HŠÊÛİ
-ÌJJJÈ‹™ÛØ[ÃBˆCBŸCB
+package de.edremix.goal;
+final class SaveSlots {
+ static String name(boolean modern,int slot){
+  if(slot<0||slot>=5)throw new IllegalArgumentException("Speicherplatz");
+  return "Spielstand"+(modern?"-2026":"")+(slot==0?"":"-"+(slot+1))+".goal";
+ }
+}

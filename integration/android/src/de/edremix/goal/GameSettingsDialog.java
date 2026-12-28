@@ -1,157 +1,32 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBš[\Ü[™›ÚY˜\ŠÃBš[\Ü[™›ÚY˜ÛÛ[œ™\ËÛÛÜ”İ]S\İÃBš[\Ü[™›ÚY™Ü˜\XÜËÛÛÜÃBš[\Ü[™›ÚY™Ü˜\XÜË™˜]ØX›K‘Ü˜YY[˜]ØX›NÃBš[\Ü[™›ÚYšY]ËŠÃBš[\Ü[™›ÚYÚYÙ]ŠÃB™š[˜[Û\ÜÈØ[YTÙ][™ÜÑX[ÙÈÃBˆ[\™˜XÙH\İ[™\ˆİ›ÚY\JÙ][™ÜÑ˜Y˜Y
-Nİ›ÚYØ[˜Ù[
-
-NßCBˆš]˜]Hš[˜[Xİ]š]HXİ]š]NÜš]˜]Hš[˜[Ù][™ÜÑ˜Y˜YÜš]˜]Hš[˜[›ÛÛX[ˆ^Z[™ÎÜš]˜]Hš[˜[\İ[™\ˆ\İ[™\ÃBˆš]˜]Hš[˜[[ÛÛPÛÛÜ‹œ™ØŠŒ‹M
-KYÚPÛÛÜ‹œ™ØŠŒÍKKŒÎJK]]YPÛÛÜ‹œ™ØŠMÌ‹NNNJNÃBˆš]˜]Hš[˜[[™X\“^[İ]›ÙNÜš]˜]Hš[˜[]Û–×HXœÏ[™]È]Û–Ì×NÜš]˜]Hš[˜[[™X\“^[İ]×HYÙ\Ï[™]È[™X\“^[İ]Ì×NÜš]˜]Hš[˜[ØÜ›ÛšY]ÈØÜ›ÛÃBˆš]˜]H[
-›Ø]Š^Ü™]\›ˆX]œ›İ[™
-Š˜Xİ]š]K™Ù]™\Ûİ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-K™[œÚ]JNßCBˆš]˜]HÜ˜YY[˜]ØX›Hİ\™˜XÙJ[ÛÛÜŠ^ÑÜ˜YY[˜]ØX›H[™]ÈÜ˜YY[˜]ØX›J
-NÙœÙ]ÛÛÜŠÛÛÜŠNÙœÙ]ÛÜ›™\”˜Y]\Ê
-LŠJNÜ™]\›ˆßCBˆš]˜]H^šY]È^
-[™X\“^[İ]\™[İš[™È˜[YK[Ú^™K[ÛÛÜŠ^Õ^šY]È[™]È^šY]ÊXİ]š]JNİ‹œÙ]^
-˜[YJNİ‹œÙ]^Ú^™JÚ^™JNİ‹œÙ]^ÛÛÜŠÛÛÜŠNİ‹œÙ]Y[™Ê
-ŠK
-ŠJNÜ\™[˜YšY]ÊŠNÜ™]\›ˆßCBˆš]˜]HİÚ]ÚÙÙÛJ[™X\“^[İ]\™[İš[™È]K›ÛÛX[ˆÚXÚÙY˜]˜K][™[˜İ[Û‹ÛÛœİ[Y\›ÛÛX[ˆÚ[™ÙJ^ÔİÚ]Ú[™]ÈİÚ]Ú
-Xİ]š]JNİ‹œÙ]^
-]JNİ‹œÙ]^ÛÛÜŠYÚ
-Nİ‹œÙ]^Ú^™JMŠNİ‹œÙ]Y[™Ê
-L
-K
-L
-JNİ‹œÙ]ÚXÚÙY
-ÚXÚÙY
-Nİ‹œÙ]ÛÚXÚÙYÚ[™ÙS\İ[™\Š
-‹ÛŠKO˜Ú[™ÙK˜XØÙ\
-ÛŠJNÜ\™[˜YšY]ÊŠNÜ™]\›ˆßCBˆš]˜]HÙYZĞ˜\ˆÛY\Š[™X\“^[İ]\™[İš[™È]K[˜[YK[Z[‹[X^˜]˜K][™[˜İ[Û‹’[ÛÛœİ[Y\ˆÚ[™ÙJ^Õ^šY]ÈØ\[Û]^
-\™[]JÈˆŠİ˜[YJÈˆ	H‹MKYÚ
-NÔÙYZĞ˜\ˆ˜\[™]ÈÙYZĞ˜\ŠXİ]š]JNØ˜\‹œÙ]X^
-X^[Z[ŠNØ˜\‹œÙ]›ÙÜ™\ÜÊ˜[YK[Z[ŠNØ˜\‹œÙ]›ÙÜ™\ÜÕ[\İ
-ÛÛÜ”İ]S\İ˜[YSÙŠÛÛ
-JNØ˜\‹œÙ][X•[\İ
-ÛÛÜ”İ]S\İ˜[YSÙŠÛÛ
-JNØ˜\‹œÙ]Y[™Ê
-
-K
-ŠK
-
-K
-LŠJNØ˜\‹œÙ]Û”ÙYZĞ˜\Ú[™ÙS\İ[™\Š™]ÈÙYZĞ˜\‹“Û”ÙYZĞ˜\Ú[™ÙS\İ[™\Š
-^ÜX›XÈ›ÚYÛ”›ÙÜ™\ÜĞÚ[™ÙY
-ÙYZĞ˜\ˆ‹[‹›ÛÛX[ˆ\Ù\Š^ØØ\[Û‹œÙ]^
-]JÈˆŠÊŠÛZ[ŠJÈˆ	HŠNØÚ[™ÙK˜XØÙ\
-ŠÛZ[ŠNß\X›XÈ›ÚYÛ”İ\˜XÚÚ[™ÕİXÚ
-ÙYZĞ˜\ˆŠ^ß\X›XÈ›ÚYÛ”İÜ˜XÚÚ[™ÕİXÚ
-ÙYZĞ˜\ˆŠ^ß_JNÜ\™[˜YšY]Ê˜\ŠNÜ™]\›ˆ˜\ßCBˆØ[YTÙ][™ÜÑX[ÙÊXİ]š]HKÙ][™ÜÑ˜Y›ÛÛX[ˆ[‘Ø[YK\İ[™\ˆ
-^ÃBˆXİ]š]OXNÙ˜YYÜ^Z[™ÏZ[‘Ø[YNÛ\İ[™\[Ø›ÙO[™]È[™X\“^[İ]
-JNØ›ÙKœÙ]ÜšY[][ÛŠ[™X\“^[İ]•‘T•PĞS
-NØ›ÙKœÙ]Y[™Ê
-MŠK
-
-K
-MŠK
-
-JNØ›ÙKœÙ]˜XÚÙÜ›İ[™
-İ\™˜XÙJÛÛÜ‹œ™ØŠLËÍKJJJNÃBˆ[™X\“^[İ]˜]šYØ][Û[™]È[™X\“^[İ]
-JNØ›ÙK˜YšY]Ê˜]šYØ][ÛŠNÔİš[™Ö×H˜[Y\Ï^Èš[‹•Ûˆ	ˆØ[Y\Y‹•İXÚŸNÃBˆ›ÜŠ[OLÚOÎÚJÊÊ^Ùš[˜[[[™^ZNĞ]Ûˆ[™]È]ÛŠJNİXœÖÚWOXØ‹œÙ]^
-˜[Y\ÖÚWJNØ‹œÙ][Ø\Ê˜[ÙJNØ‹œÙ]^Ú^™JM
-NÓ[™X\“^[İ]“^[İ]\˜[\È\˜[\Ï[™]È[™X\“^[İ]“^[İ]\˜[\Ê
-ŠKJNÜ\˜[\ËœÙ]X\™Ú[œÊ
-ŠK
-ŠK
-NÛ˜]šYØ][Û‹˜YšY]Ê‹\˜[\ÊNØ‹œÙ]ÛÛXÚÓ\İ[™\Š‹OœÙ[Xİ
-[™^
-JNßCBˆØÜ›Û[™]ÈØÜ›ÛšY]ÊJNÜØÜ›ÛœÙ]š[šY]ÜÜ
-YJNÓ[™X\“^[İ]ÛÛZ[™\[™]È[™X\“^[İ]
-JNØÛÛZ[™\‹œÙ]ÜšY[][ÛŠ[™X\“^[İ]•‘T•PĞS
-NÜØÜ›Û˜YšY]ÊÛÛZ[™\ŠNÚ[ZYÚSX]›X^
-
-ML
-K
-[
-JK™Ù]™\Ûİ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KšZYÚ^[Ê‹ŠJNØ›ÙK˜YšY]ÊØÜ›Û™]È[™X\“^[İ]“^[İ]\˜[\ÊLKZYÚ
-JNÃBˆ›ÜŠ[OLÚOÎÚJÊÊ^ÜYÙ\ÖÚWO[™]È[™X\“^[İ]
-JNÜYÙ\ÖÚWKœÙ]ÜšY[][ÛŠ[™X\“^[İ]•‘T•PĞS
-NÜYÙ\ÖÚWKœÙ]Y[™Ê
-
-K
-L
-K
-
-K
-ŠJNØÛÛZ[™\‹˜YšY]ÊYÙ\ÖÚWJNßCBˆ[™X\“^[İ]Xİ\™O\YÙ\ÖÌNİ^
-Xİ\™K‘T”ÕSS‘È‹MÛÛ
-Nİ^
-Xİ\™Kš[›Ü›X]‹MKYÚ
-NÔÜ[›™\ˆ\ÜXİ[™]ÈÜ[›™\ŠJNØ\ÜXİœÙ]Y\\Š™]È\œ˜^PY\\İš[™ÏŠK[™›ÚY”‹›^[İ]œÚ[\WÜÜ[›™\—Ù›ÜİÛ—Ú][K™]Èİš[™Ö×^È‘\Ü^H]\Ù°ï[ˆ‹ŒÈ‹ŒMH‹ŒÌH‹“ÜšYÚ[˜[‹ŒŒNHŸJJNØ\ÜXİœÙ]Ù[Xİ[ÛŠX]™›ÛÜ“[Ù
-˜\ÜXİŠJNØ\ÜXİœÙ]Û’][TÙ[XİY\İ[™\Š™]È[™›ÚYÚYÙ]Y\\•šY]Ë“Û’][TÙ[XİY\İ[™\Š
-^ÜX›XÈ›ÚYÛ’][TÙ[XİY
-Y\\•šY]ÏÏˆšY]È‹[ÜÚ][Û‹Û™ÈY
-^Ù˜Y˜\ÜXİ\ÜÚ][Ûß\X›XÈ›ÚYÛ“›İ[™ÔÙ[XİY
-Y\\•šY]ÏÏˆ
-^ß_JNÜXİ\™K˜YšY]Ê\ÜXİ
-NİÙÙÛJXİ\™K’QÜ˜YšZÈ‹šÛ‹O™˜Yš[ÛŠNİÙÙÛJXİ\™K‘Ü°í°çÙ\™HÜY[[™ZYÙH‹šYÛ‹O™˜YšY[ÛŠNÃBˆİÚ]ÚX[\Ï]ÙÙÛJXİ\™K‘]\›ÜKUX[\È‹›[Ù\›‹Û‹O™˜Y›[Ù\›[ÛŠNİX[\ËœÙ][˜X›Y
-\^Z[™ÊNÚYŠ^Z[™Ê]^
-Xİ\™K‘YHX[›œØÚYÙY][Ûˆ0éÜİÚXÚ[Hİ\Y[°ï0é™\›‹ˆ‹L‹]]Y
-NÃBˆ[™X\“^[İ]]Y[Ï\YÙ\ÖÌWNİ^
-]Y[Ë•Óˆ‹MÛÛ
-NÜÛY\Š]Y[Ë“]]İ0éšÙH‹›Û[YKL‹O™˜Y›Û[YO]ŠNİ^
-]Y[Ë‘ĞSQTQ‹MÛÛ
-NÜÛY\Š]Y[Ë”İXÚËUİ›Û™H‹™XY›Û™KMK‹O™˜Y™XY›Û™O]ŠNİ^
-]Y[Ë’0íš\ˆZ[œİ[[‹Ù[›ˆÚXÚÜY[\ˆÚ™HİXÚØ™]ÙYİ[™È™]ÙYÙ[‹ˆ‹L‹]]Y
-NÃBˆZ[İXÚ
-
-NÜÙ[Xİ
-X]™›ÛÜ“[Ù
-X‹ÊJNÃBˆCBˆš]˜]H›ÚYZ[İXÚ
-
-^Ó[™X\“^[İ]İXÚ\YÙ\ÖÌ—NİİXÚœ™[[İ™P[šY]ÜÊ
-Nİ^
-İXÚ•ÕPÒTÕUQT•S‘È‹MÛÛ
-NİÙÙÛJİXÚ•İXÚU\İ[ˆ[™ZYÙ[ˆ‹˜Y˜ÛÛ›ÛËÛ‹O™˜Y˜ÛÛ›ÛÏ[ÛŠNİ^
-İXÚ•\İ[ˆ[ˆ\ˆ›ÜœØÚ]H[HÜÚ][ÛšY\™[ˆšYZ[‹ˆ‹L‹]]Y
-NÕİXÚÙ][™ÜÔ™]šY]È™]šY]Ï[™]ÈİXÚÙ][™ÜÔ™]šY]ÊXİ]š]K˜Y
-NİİXÚ˜YšY]Ê™]šY]Ë™]È[™X\“^[İ]“^[İ]\˜[\ÊLKLŠJNÜÛY\ŠİXÚ•\İ[™Ü°í°çÙH‹˜YœÚ^™KML‹OÙ˜YœÚ^™O]Ü™]šY]Ëš[˜[Y]J
-NßJNÜÛY\ŠİXÚ‘XÚÚÜ˜Y‹˜Y›ÜXÚ]KŒL‹OÙ˜Y›ÜXÚ]O]Ü™]šY]Ëš[˜[Y]J
-NßJNĞ]Ûˆ™\Ù][™]È]ÛŠXİ]š]JNÜ™\Ù]œÙ]^
-•İXÚ\°ïÚÜÙ]™[ˆŠNÜ™\Ù]œÙ][Ø\Ê˜[ÙJNÜ™\Ù]œÙ]^ÛÛÜŠYÚ
-NÜ™\Ù]œÙ]˜XÚÙÜ›İ[™[\İ
-ÛÛÜ”İ]S\İ˜[YSÙŠÛÛÜ‹œ™ØŠÍKÌ‹L
-JJNÜ™\Ù]œÙ]ÛÛXÚÓ\İ[™\Š‹OÙ˜Yœ™\Ù]İXÚ
-
-NØZ[İXÚ
-
-NßJNİİXÚ˜YšY]Ê™\Ù]
-NßCBˆš]˜]H›ÚYÙ[Xİ
-[[™^
-^Ù˜YXZ[™^Ù›ÜŠ[OLÚOÎÚJÊÊ^ÜYÙ\ÖÚWKœÙ]š\ÚXš[]JOOZ[™^ÕšY]Ë•’TÒP“N•šY]Ë‘ÓÓ‘JNİXœÖÚWKœÙ]˜XÚÙÜ›İ[™[\İ
-ÛÛÜ”İ]S\İ˜[YSÙŠOOZ[™^ÙÛÛÛÛÜ‹œ™ØŠÌËKÊJJNİXœÖÚWKœÙ]^ÛÛÜŠOOZ[™^ĞÛÛÜ‹œ™ØŠNKÌKŒÊN›YÚ
-Nß\ØÜ›ÛœÜİ
-
-
-KOœØÜ›ÛœØÜ›ÛÊ
-JNßCBˆ›ÚYÚİÊ
-^Ğ[\X[ÙÈX[ÙÏ[™]È[\X[ÙËZ[\ŠXİ]š]JKœÙ]]J‘Z[œİ[[™Ù[ˆŠKœÙ]šY]Ê›ÙJKœÙ]ÜÚ]]™P]ÛŠ^Z[™ÏÈ°ç™\›™ZY[ˆ	ˆÙZ]\ˆˆ”ÜZXÚ\›ˆ‹
-ÊKO›\İ[™\‹˜\J˜Y
-JKœÙ]™YØ]]™P]ÛŠX˜œ™XÚ[ˆ‹
-ÊKO›\İ[™\‹˜Ø[˜Ù[
-
-JKœÙ]ÛØ[˜Ù[\İ[™\ŠO›\İ[™\‹˜Ø[˜Ù[
-
-JK˜Ü™X]J
-NÙX[ÙËœÙ]Û”ÚİÓ\İ[™\ŠOÕÚ[™İÈÚ[™İÏYX[ÙË™Ù]Ú[™İÊ
-NÚYŠÚ[™İÈO[[
-]Ú[™İËœÙ]^[İ]
-X]›Z[ŠXİ]š]K™Ù]™\Ûİ\˜Ù\Ê
-K™Ù]\Ü^SY]šXÜÊ
-KÚY^[ËY
-
-K
-ÍŒ
-JKÚ[™İÓX[˜YÙ\‹“^[İ]\˜[\Ë•ÔTĞÓÓ•S•
-NÙX[ÙË™Ù]]ÛŠ[\X[ÙË•UÓ—ÔÔÒUU‘JKœÙ]^ÛÛÜŠÛÛ
-NÙX[ÙË™Ù]]ÛŠ[\X[ÙË•UÓ—Ó‘QĞUU‘JKœÙ]^ÛÛÜŠ]]Y
-NßJNÙX[ÙËœÚİÊ
-NßCBŸCB
+package de.edremix.goal;
+import android.app.*;
+import android.content.res.ColorStateList;
+import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
+import android.view.*;
+import android.widget.*;
+final class GameSettingsDialog {
+ interface Listener {void apply(SettingsDraft draft);void cancel();}
+ private final Activity activity;private final SettingsDraft draft;private final boolean playing;private final Listener listener;
+ private final int gold=Color.rgb(240,202,94),light=Color.rgb(235,245,239),muted=Color.rgb(172,198,181);
+ private final LinearLayout body;private final Button[] tabs=new Button[3];private final LinearLayout[] pages=new LinearLayout[3];private final ScrollView scroll;
+ private int dp(float n){return Math.round(n*activity.getResources().getDisplayMetrics().density);}
+ private GradientDrawable surface(int color){GradientDrawable d=new GradientDrawable();d.setColor(color);d.setCornerRadius(dp(12));return d;}
+ private TextView text(LinearLayout parent,String value,int size,int color){TextView v=new TextView(activity);v.setText(value);v.setTextSize(size);v.setTextColor(color);v.setPadding(0,dp(6),0,dp(6));parent.addView(v);return v;}
+ private Switch toggle(LinearLayout parent,String title,boolean checked,java.util.function.Consumer<Boolean> change){Switch v=new Switch(activity);v.setText(title);v.setTextColor(light);v.setTextSize(16);v.setPadding(0,dp(10),0,dp(10));v.setChecked(checked);v.setOnCheckedChangeListener((b,on)->change.accept(on));parent.addView(v);return v;}
+ private SeekBar slider(LinearLayout parent,String title,int value,int min,int max,java.util.function.IntConsumer change){TextView caption=text(parent,title+"  "+value+" %",15,light);SeekBar bar=new SeekBar(activity);bar.setMax(max-min);bar.setProgress(value-min);bar.setProgressTintList(ColorStateList.valueOf(gold));bar.setThumbTintList(ColorStateList.valueOf(gold));bar.setPadding(dp(4),dp(6),dp(4),dp(12));bar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar b,int n,boolean user){caption.setText(title+"  "+(n+min)+" %");change.accept(n+min);}public void onStartTrackingTouch(SeekBar b){}public void onStopTrackingTouch(SeekBar b){}});parent.addView(bar);return bar;}
+ GameSettingsDialog(Activity a,SettingsDraft d,boolean inGame,Listener l){
+  activity=a;draft=d;playing=inGame;listener=l;body=new LinearLayout(a);body.setOrientation(LinearLayout.VERTICAL);body.setPadding(dp(16),dp(8),dp(16),dp(8));body.setBackground(surface(Color.rgb(13,35,25)));
+  LinearLayout navigation=new LinearLayout(a);body.addView(navigation);String[] names={"Bild","Ton & Gamepad","Touch"};
+  for(int i=0;i<3;i++){final int index=i;Button b=new Button(a);tabs[i]=b;b.setText(names[i]);b.setAllCaps(false);b.setTextSize(14);LinearLayout.LayoutParams params=new LinearLayout.LayoutParams(0,dp(46),1);params.setMargins(dp(2),0,dp(2),0);navigation.addView(b,params);b.setOnClickListener(v->select(index));}
+  scroll=new ScrollView(a);scroll.setFillViewport(true);LinearLayout container=new LinearLayout(a);container.setOrientation(LinearLayout.VERTICAL);scroll.addView(container);int height=Math.max(dp(150),(int)(a.getResources().getDisplayMetrics().heightPixels*.48f));body.addView(scroll,new LinearLayout.LayoutParams(-1,height));
+  for(int i=0;i<3;i++){pages[i]=new LinearLayout(a);pages[i].setOrientation(LinearLayout.VERTICAL);pages[i].setPadding(dp(8),dp(10),dp(8),dp(6));container.addView(pages[i]);}
+  LinearLayout picture=pages[0];text(picture,"DARSTELLUNG",14,gold);text(picture,"Bildformat",15,light);Spinner aspect=new Spinner(a);aspect.setAdapter(new ArrayAdapter<String>(a,android.R.layout.simple_spinner_dropdown_item,new String[]{"Display ausfÃ¼llen","4:3","16:9","32:9","Original","21:9"}));aspect.setSelection(Math.floorMod(d.aspect,6));aspect.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){public void onItemSelected(AdapterView<?> p,View v,int position,long id){draft.aspect=position;}public void onNothingSelected(AdapterView<?> p){}});picture.addView(aspect);toggle(picture,"HD-Grafik",d.hd,on->draft.hd=on);toggle(picture,"GrÃ¶ÃŸere Spielanzeige",d.hud,on->draft.hud=on);
+  Switch teams=toggle(picture,"Europa-Teams",d.modern,on->draft.modern=on);teams.setEnabled(!playing);if(playing)text(picture,"Die Mannschaftsedition lÃ¤sst sich im StartmenÃ¼ Ã¤ndern.",12,muted);
+  LinearLayout audio=pages[1];text(audio,"TON",14,gold);slider(audio,"LautstÃ¤rke",d.volume,0,100,v->draft.volume=v);text(audio,"GAMEPAD",14,gold);slider(audio,"Stick-Totzone",d.deadzone,15,40,v->draft.deadzone=v);text(audio,"HÃ¶her einstellen, wenn sich Spieler ohne Stickbewegung bewegen.",12,muted);
+  buildTouch();select(Math.floorMod(d.tab,3));
+ }
+ private void buildTouch(){LinearLayout touch=pages[2];touch.removeAllViews();text(touch,"TOUCH-STEUERUNG",14,gold);toggle(touch,"Touch-Tasten anzeigen",draft.controls,on->draft.controls=on);text(touch,"Tasten in der Vorschau zum Positionieren ziehen.",12,muted);TouchSettingsPreview preview=new TouchSettingsPreview(activity,draft);touch.addView(preview,new LinearLayout.LayoutParams(-1,-2));slider(touch,"TastengrÃ¶ÃŸe",draft.size,80,150,v->{draft.size=v;preview.invalidate();});slider(touch,"Deckkraft",draft.opacity,20,90,v->{draft.opacity=v;preview.invalidate();});Button reset=new Button(activity);reset.setText("Touch zurÃ¼cksetzen");reset.setAllCaps(false);reset.setTextColor(light);reset.setBackgroundTintList(ColorStateList.valueOf(Color.rgb(35,72,50)));reset.setOnClickListener(v->{draft.resetTouch();buildTouch();});touch.addView(reset);}
+ private void select(int index){draft.tab=index;for(int i=0;i<3;i++){pages[i].setVisibility(i==index?View.VISIBLE:View.GONE);tabs[i].setBackgroundTintList(ColorStateList.valueOf(i==index?gold:Color.rgb(33,65,47)));tabs[i].setTextColor(i==index?Color.rgb(19,31,23):light);}scroll.post(()->scroll.scrollTo(0,0));}
+ void show(){AlertDialog dialog=new AlertDialog.Builder(activity).setTitle("Einstellungen").setView(body).setPositiveButton(playing?"Ãœbernehmen & weiter":"Speichern",(d,w)->listener.apply(draft)).setNegativeButton("Abbrechen",(d,w)->listener.cancel()).setOnCancelListener(d->listener.cancel()).create();dialog.setOnShowListener(d->{Window window=dialog.getWindow();if(window!=null)window.setLayout(Math.min(activity.getResources().getDisplayMetrics().widthPixels-dp(24),dp(760)),WindowManager.LayoutParams.WRAP_CONTENT);dialog.getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(gold);dialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(muted);});dialog.show();}
+}

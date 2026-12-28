@@ -1,106 +1,130 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆZ[H[›™YĞTÒ[YÈÛİ\˜ÙH›Üˆ[™›ÚYT“MÚ]İ]Ø[YH\ÜÙ]ËˆˆˆƒB™œ›ÛH×Ù]\™W×È[\Ü[››İ][ÛœÃBƒBš[\Ü\™Ü\œÙCBš[\Ü\ÚXƒBš[\ÜœÛÛƒBš[\ÜÚ][Bš[\ÜİXœ›ØÙ\ÜÃB™œ›ÛH]Xˆ[\Ü]BƒB”SˆH™YØŒLL™˜ŒXL˜LLŒÌLLXÍ™˜X™LLXMˆƒB•‘QWÔSˆH˜ÍÎXÌL™Ù™™YYLÌXÙYŒÙ™NLXŒLMˆƒB”“ÓÕH]
-×Ùš[W×ÊKœ™\ÛÛ™J
-Kœ\™[ÖÌWCBƒBƒB™YˆÚJ]ˆ]
-HOˆİƒBˆH\ÚX‹œÚLMŠ
-CBˆÚ]]›Ü[Šœ˜ˆŠH\Èİ™X[NƒBˆ›Üˆ›ØÚÈ[ˆ]\Š[X™Nˆİ™X[Kœ™XY
-L
-ˆL
-KˆˆŠNƒBˆ\]J›ØÚÊCBˆ™]\›ˆš^YÙ\İ
+"""Build the pinned CAPSImg source for Android ARM64, without game assets."""
+from __future__ import annotations
 
-CBƒBƒB™Yˆ™\šYWİ[œXÚÙYÜÛİ\˜ÙJÛİ\˜ÙNˆ]X[šY™\İÜ]ˆ]
-HOˆ›Û™NƒBˆX[šY™\İHœÛÛ‹›ØYÊX[šY™\İÜ]œ™XYİ^
-[˜ÛÙ[™ÏH]‹NŠJCBˆYˆX[šY™\İ™Ù]
-œÚHŠHOHSˆÜˆX[šY™\İ™Ù]
-[˜Ø]YŠNƒBˆ˜Z\ÙH˜[YQ\œ›ÜŠĞTÒ[YÈÛİ\˜ÙHX[šY™\İ\È›İHÛÛ\]H[›™YÛÛ[Z]™YHŠCBˆ[šY\ÈHÙ[VÈœ]—Nˆ[H›Üˆ[H[ˆX[šY™\İÈ™YH—_CBˆ^XİYÙš[\ÈHÜ]›Üˆ][H[ˆ[šY\Ëš][\Ê
-HYˆ[VÈ\H—HOH˜›ØˆŸCBˆXİX[Ùš[\ÈHÃBˆ]œ™[]]™WİÊÛİ\˜ÙJK˜\×ÜÜÚ^
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+from pathlib import Path
 
-CBˆ›Üˆ][ˆÛİ\˜ÙKœ™ÛØŠŠˆŠCBˆYˆ]š\×Ùš[J
-H[™‹™Ú]ˆ›İ[ˆ]œ™[]]™WİÊÛİ\˜ÙJKœ\ÃBˆCBˆYˆXİX[Ùš[\ÈOH^XİYÙš[\ÎƒBˆ˜Z\ÙH˜[YQ\œ›ÜŠ•[œXÚÙYĞTÒ[YÈš[H\İY™™\œÈœ›ÛHH™\šYšYYÛÛ[Z]™YHŠCBƒBˆYˆ™YWÚ\Ú
-™Yš^ˆİˆHˆŠHOˆ]\ÎƒBˆ˜[Y\ÈHÙ]
+PIN = "ed4cb0912fb1a2a0d5203111c6f6abd50d411b56"
+TREE_PIN = "c781c126df7dfff9ee2430ecef3ff4d984e1b116"
+ROOT = Path(__file__).resolve().parents[1]
 
-CBˆ›Üˆ][ˆ[šY\ÎƒBˆYˆ™Yš^ƒBˆYˆ›İ]œİ\İÚ]
-™Yš^
-È‹ÈŠNƒBˆÛÛ[YCBˆ™\İH]Û[Š™Yš^
-H
-ÈN—CBˆ[ÙNƒBˆ™\İH]Bˆ˜[Y\Ë˜Y
-™\İœÜ]
-‹È‹JVÌJCBˆÚ[™[ˆH×CBˆ›Üˆ˜[YH[ˆ˜[Y\ÎƒBˆ]HˆÜ™Yš^KŞÛ˜[Y_HˆYˆ™Yš^[ÙH˜[YCBˆ[HH[šY\ÖÜ]CBˆYˆ[VÈ\H—HOH™YHƒBˆYÙ\İH™YWÚ\Ú
-]
-CBˆYˆYÙ\İš^
 
-HOH[VÈœÚH—NƒBˆ˜Z\ÙH˜[YQ\œ›ÜŠˆĞTÒ[YÈ™YH\ÚZ\ÛX]ÚˆÜ]HŠCBˆ[ÙNƒBˆÛÛ[H
-Ûİ\˜ÙHÈ]
-]
-JKœ™XYØ]\Ê
-CBˆYÙ\İH\ÚX‹œÚLJˆ˜›Øˆˆ
-ÈİŠ[ŠÛÛ[
-JK™[˜ÛÙJ
-H
-Èˆ—ˆ
-ÈÛÛ[
-K™YÙ\İ
+def sha(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
 
-CBˆYˆYÙ\İš^
 
-HOH[VÈœÚH—NƒBˆ˜Z\ÙH˜[YQ\œ›ÜŠˆĞTÒ[YÈÛİ\˜ÙH\ÚZ\ÛX]ÚˆÜ]HŠCBˆ[ÙHH›Ü›X]
-[
-[VÈ›[ÙH—K
-K›ÈŠK™[˜ÛÙJ
-CBˆİY™š^H‹ÈˆYˆ[VÈ\H—HOH™YHˆ[ÙHˆƒBˆÛÜÛ˜[YHH
-˜[YH
-ÈİY™š^
-K™[˜ÛÙJ
-CBˆÚ[™[‹˜\[™
+def verify_unpacked_source(source: Path, manifest_path: Path) -> None:
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("sha") != PIN or manifest.get("truncated"):
+        raise ValueError("CAPSImg source manifest is not the complete pinned commit tree")
+    entries = {entry["path"]: entry for entry in manifest["tree"]}
+    expected_files = {path for path, entry in entries.items() if entry["type"] == "blob"}
+    actual_files = {
+        path.relative_to(source).as_posix()
+        for path in source.rglob("*")
+        if path.is_file() and ".git" not in path.relative_to(source).parts
+    }
+    if actual_files != expected_files:
+        raise ValueError("Unpacked CAPSImg file list differs from the verified commit tree")
 
-ÛÜÛ˜[YK[ÙH
-Èˆˆˆ
-È˜[YK™[˜ÛÙJ
-H
-Èˆ—ˆ
-ÈYÙ\İ
-JCBˆ›ÙHHˆˆ‹š›Ú[Š][H›ÜˆË][H[ˆÛÜY
-Ú[™[‹Ù^O[[X™HZ\ˆZ\–ÌJJCBˆ™]\›ˆ\ÚX‹œÚLJˆ™YHˆ
-ÈİŠ[Š›ÙJJK™[˜ÛÙJ
-H
-Èˆ—ˆ
-È›ÙJK™YÙ\İ
+    def tree_hash(prefix: str = "") -> bytes:
+        names = set()
+        for path in entries:
+            if prefix:
+                if not path.startswith(prefix + "/"):
+                    continue
+                rest = path[len(prefix) + 1:]
+            else:
+                rest = path
+            names.add(rest.split("/", 1)[0])
+        children = []
+        for name in names:
+            path = f"{prefix}/{name}" if prefix else name
+            entry = entries[path]
+            if entry["type"] == "tree":
+                digest = tree_hash(path)
+                if digest.hex() != entry["sha"]:
+                    raise ValueError(f"CAPSImg tree hash mismatch: {path}")
+            else:
+                content = (source / Path(path)).read_bytes()
+                digest = hashlib.sha1(b"blob " + str(len(content)).encode() + b"\0" + content).digest()
+                if digest.hex() != entry["sha"]:
+                    raise ValueError(f"CAPSImg source hash mismatch: {path}")
+            mode = format(int(entry["mode"], 8), "o").encode()
+            suffix = "/" if entry["type"] == "tree" else ""
+            sort_name = (name + suffix).encode()
+            children.append((sort_name, mode + b" " + name.encode() + b"\0" + digest))
+        body = b"".join(item for _, item in sorted(children, key=lambda pair: pair[0]))
+        return hashlib.sha1(b"tree " + str(len(body)).encode() + b"\0" + body).digest()
 
-CBƒBˆYˆ™YWÚ\Ú
+    if tree_hash().hex() != TREE_PIN:
+        raise ValueError("Unpacked CAPSImg source does not match the pinned Git tree")
 
-Kš^
 
-HOH‘QWÔSƒBˆ˜Z\ÙH˜[YQ\œ›ÜŠ•[œXÚÙYĞTÒ[YÈÛİ\˜ÙHÙ\È›İX]ÚH[›™YÚ]™YHŠCBƒBƒB™YˆXZ[Š
-HOˆ[ƒBˆH\™Ü\œÙK\™İ[Y[\œÙ\Š\ØÜš\[ÛW×ÙØ××ÊCBˆ˜YØ\™İ[Y[
-‹K\Ûİ\˜ÙH‹\OT]™\]Z\™YUYK[H™Ú]ÚXÚÛİ]]HĞTÒ[YÈ[ˆŠCBˆ˜YØ\™İ[Y[
-‹K\Ûİ\˜ÙK[X[šY™\İ‹\OT]Y˜][T“ÓÕÈ\™Ü\KØØ\Ú[YË]™YKšœÛÛˆ‹Bˆ[H™\šYšYYÚ]™YHX[šY™\İ›Üˆ[ˆ[œXÚÙYÛİ\˜ÙH\˜Ú]™HŠCBˆ˜YØ\™İ[Y[
-‹K[™È‹\OT]™\]Z\™YUYJCBˆ˜YØ\™İ[Y[
-‹K[İ]‹\OT]™\]Z\™YUYK[Hœš]˜]Hİ]]\™XİÜHŠCBˆHHœ\œÙWØ\™ÜÊ
-CBˆÚ]Ù\ˆHKœÛİ\˜ÙHÈ‹™Ú]ƒBˆYˆÚ]Ù\‹™^\İÊ
-NƒBˆ™]ˆHİXœ›ØÙ\ÜËœ[ŠÈ™Ú]‹‹PÈ‹İŠKœÛİ\˜ÙJKœ™]‹\\œÙH‹’PQ—KBˆÚXÚÏUYKØ\\™WÛİ]]UYK^UYJKœİİ]œİš\
+def main() -> int:
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--source", type=Path, required=True, help="git checkout at the CAPSImg pin")
+    p.add_argument("--source-manifest", type=Path, default=ROOT / "third_party/capsimg-tree.json",
+                   help="verified Git tree manifest for an unpacked source archive")
+    p.add_argument("--ndk", type=Path, required=True)
+    p.add_argument("--out", type=Path, required=True, help="private output directory")
+    a = p.parse_args()
+    git_dir = a.source / ".git"
+    if git_dir.exists():
+        rev = subprocess.run(["git", "-C", str(a.source), "rev-parse", "HEAD"],
+                             check=True, capture_output=True, text=True).stdout.strip()
+        if rev != PIN:
+            p.error(f"CAPSImg checkout must be {PIN}, found {rev}")
+    else:
+        try:
+            verify_unpacked_source(a.source, a.source_manifest)
+        except (OSError, ValueError, KeyError) as error:
+            p.error(str(error))
+        rev = PIN
+    toolchain = a.ndk / "toolchains/llvm/prebuilt/windows-x86_64"
+    compiler = toolchain / "bin/clang++.exe"
+    if not compiler.is_file():
+        p.error("NDK r30 Windows clang++ was not found")
+    a.out.mkdir(parents=True, exist_ok=True)
+    (a.out / "config.h").write_text("#define HAVE_FSEEKO 1\n#define HAVE_FTELLO 1\n", encoding="ascii")
+    parts = ["CAPSImg", "Codec", "Core", "Device", "LibIPF"]
+    include = [f"-I{a.out}"] + [f"-I{a.source / part}" for part in parts]
+    common = [str(compiler), "--target=aarch64-linux-android24",
+              "--sysroot=" + str(toolchain / "sysroot"), "-std=c++11", "-O2", "-fPIC",
+              "-fexceptions", "-Wno-deprecated", "-Wno-c++11-narrowing", *include]
+    sources = [file for part in ["CAPSImg", "Codec", "Core"]
+               for file in sorted((a.source / part).glob("*.cpp"))
+               if file.name not in {"dllmain.cpp", "CAPSImg.cpp"}]
+    objects = []
+    for source in sources:
+        obj = a.out / (source.stem + ".o")
+        subprocess.run(common + ["-c", str(source), "-o", str(obj)], check=True)
+        objects.append(str(obj))
+    library = a.out / "libcapsimage.so"
+    subprocess.run(common + ["-shared", "-static-libstdc++", *objects,
+                    "-Wl,--no-undefined", "-Wl,-z,max-page-size=16384",
+                    "-Wl,-z,common-page-size=16384", "-o", str(library)], check=True)
+    archive = a.out / "capsimg-source.zip"
+    with __import__("zipfile").ZipFile(archive, "w", __import__("zipfile").ZIP_DEFLATED) as z:
+        for source in a.source.rglob("*"):
+            if source.is_file() and ".git" not in source.relative_to(a.source).parts:
+                z.write(source, source.relative_to(a.source))
+    shutil.copy2(a.source / "LICENCE.txt", a.out / "LICENCE.txt")
+    report = {"source_commit": rev, "library": library.name, "sha256": sha(library),
+              "source_archive_sha256": sha(archive), "abi": "arm64-v8a",
+              "android_api": 24, "page_alignment": 16384}
+    (a.out / "build-report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, indent=2))
+    return 0
 
-CBˆYˆ™]ˆOHSƒBˆ™\œ›ÜŠˆĞTÒ[YÈÚXÚÛİ]]\İ™HÔSŸK›İ[™Ü™]ŸHŠCBˆ[ÙNƒBˆNƒBˆ™\šYWİ[œXÚÙYÜÛİ\˜ÙJKœÛİ\˜ÙKKœÛİ\˜ÙWÛX[šY™\İ
-CBˆ^Ù\
-ÔÑ\œ›Ü‹˜[YQ\œ›Ü‹Ù^Q\œ›ÜŠH\È\œ›ÜƒBˆ™\œ›ÜŠİŠ\œ›ÜŠJCBˆ™]ˆHSƒBˆÛÛÚZ[ˆHK›™ÈÈÛÛÚZ[œËÛ›KÜ™XZ[İÚ[™İÜË^—ÍƒBˆÛÛ\[\ˆHÛÛÚZ[ˆÈ˜š[‹ØÛ[™ÊÊË™^HƒBˆYˆ›İÛÛ\[\‹š\×Ùš[J
-NƒBˆ™\œ›ÜŠ“‘ÈŒÌÚ[™İÜÈÛ[™ÊÊÈØ\È›İ›İ[™ŠCBˆK›İ]›ZÙ\Š\™[ÏUYK^\İÛÚÏUYJCBˆ
-K›İ]È˜ÛÛ™šYËšŠKÜš]Wİ^
-ˆÙYš[™HU‘WÑ”ÑQRÓÈWˆÙYš[™HU‘WÑ•SÈWˆ‹[˜ÛÙ[™ÏH˜\ØÚZHŠCBˆ\ÈHÈĞTÒ[YÈ‹ÛÙXÈ‹ÛÜ™H‹‘]šXÙH‹“X’Tˆ—CBˆ[˜ÛYHHÙˆ‹R^ØK›İ]H—H
-ÈÙˆ‹R^ØKœÛİ\˜ÙHÈ\Hˆ›Üˆ\[ˆ\×CBˆÛÛ[[ÛˆHÜİŠÛÛ\[\ŠK‹K]\™Ù]XX\˜Ú[[^X[™›ÚY‹Bˆ‹K\Ş\Ü›ÛİHˆ
-ÈİŠÛÛÚZ[ˆÈœŞ\Ü›ÛİŠK‹\İXÊÊÌLH‹‹SÌˆ‹‹Y”PÈ‹Bˆ‹Y™^Ù\[ÛœÈ‹‹UÛ›ËY\™XØ]Y‹‹UÛ›ËXÊÊÌLK[˜\œ›İÚ[™È‹
-š[˜ÛYWCBˆÛİ\˜Ù\ÈHÙš[H›Üˆ\[ˆÈĞTÒ[YÈ‹ÛÙXÈ‹ÛÜ™H—CBˆ›Üˆš[H[ˆÛÜY
 
-KœÛİ\˜ÙHÈ\
-K™ÛØŠŠ‹˜ÜŠJCBˆYˆš[K›˜[YH›İ[ˆÈ™XZ[‹˜Ü‹ĞTÒ[YË˜ÜŸWCBˆØš™XİÈH×CBˆ›ÜˆÛİ\˜ÙH[ˆÛİ\˜Ù\ÎƒBˆØšˆHK›İ]È
-Ûİ\˜ÙKœİ[H
-È‹›ÈŠCBˆİXœ›ØÙ\ÜËœ[ŠÛÛ[[Ûˆ
-ÈÈ‹XÈ‹İŠÛİ\˜ÙJK‹[È‹İŠØšŠWKÚXÚÏUYJCBˆØš™XİË˜\[™
-İŠØšŠJCBˆXœ˜\HHK›İ]È›X˜Ø\Ú[XYÙKœÛÈƒBˆİXœ›ØÙ\ÜËœ[ŠÛÛ[[Ûˆ
-ÈÈ‹\Ú\™Y‹‹\İ]XË[XœİÊÊÈ‹
-›Øš™XİËBˆ‹UÛK[›Ë][™Yš[™Y‹‹UÛ^‹X^\YÙK\Ú^™OLMŒÎ‹Bˆ‹UÛ^‹ÛÛ[[Û‹\YÙK\Ú^™OLMŒÎ‹‹[È‹İŠXœ˜\JWKÚXÚÏUYJCBˆ\˜Ú]™HHK›İ]È˜Ø\Ú[YË\Ûİ\˜ÙKš\ƒBˆÚ]×Ú[\Ü×Êš\š[HŠK–š\š[J\˜Ú]™KÈ‹×Ú[\Ü×Êš\š[HŠK–’TÑQ“UQ
-H\ÈƒBˆ›ÜˆÛİ\˜ÙH[ˆKœÛİ\˜ÙKœ™ÛØŠŠˆŠNƒBˆYˆÛİ\˜ÙKš\×Ùš[J
-H[™‹™Ú]ˆ›İ[ˆÛİ\˜ÙKœ™[]]™WİÊKœÛİ\˜ÙJKœ\ÎƒBˆ‹Üš]JÛİ\˜ÙKÛİ\˜ÙKœ™[]]™WİÊKœÛİ\˜ÙJJCBˆÚ][˜ÛÜLŠKœÛİ\˜ÙHÈ“PÑSÑK‹K›İ]È“PÑSÑKŠCBˆ™\ÜHÈœÛİ\˜ÙWØÛÛ[Z]ˆ™]‹›Xœ˜\HˆXœ˜\K›˜[YKœÚLMˆˆÚJXœ˜\JKBˆœÛİ\˜ÙWØ\˜Ú]™WÜÚLMˆˆÚJ\˜Ú]™JK˜XšHˆ˜\›M]H‹Bˆ˜[™›ÚYØ\HˆœYÙWØ[YÛ›Y[ˆMŒÎCBˆ
-K›İ]È˜Z[\™\ÜšœÛÛˆŠKÜš]Wİ^
-œÛÛ‹™[\Ê™\Ü[™[LŠH
-È—ˆ‹[˜ÛÙ[™ÏH]‹NŠCBˆš[
-œÛÛ‹™[\Ê™\Ü[™[LŠJCBˆ™]\›ˆBƒBƒBšYˆ×Û˜[YW×ÈOH—×ÛXZ[—×ÈƒBˆ˜Z\ÙHŞ\İ[Q^]
-XZ[Š
-JCB
+if __name__ == "__main__":
+    raise SystemExit(main())

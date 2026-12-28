@@ -1,19 +1,33 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBƒB‹ËÈ™YH™]\ØX›HY™™\œÎˆ›ÙXÙ\‹[Üİ™XÙ[[™[™Èœ˜[YKÛÛœİ[Y\‹ƒB‹ËÈX›\Ú[™È™]™\ˆØZ]È›Üˆ\Ü^KÒÛÜšÎÈÛ›HØœÛÛ]HXİ\™\È\™H›ÜYƒB™š[˜[Û\ÜÈ]\İšY[Ñœ˜[Y\ÈÃBˆš]˜]Hš[˜[[×V×HY™™\œÎÃBˆš]˜]H[Üš][™ÏKLK™XYOKLK™XY[™ÏKLNÃBˆš]˜]H›ÛÛX[ˆÛÜÙYÃBˆš]˜]HÛ™È›ÜYÃBˆ]\İšY[Ñœ˜[Y\Ê[^[Ê^ØY™™\œÏ[™]È[×V×^Û™]È[Ü^[×K™]È[Ü^[×K™]È[Ü^[×_NßCBˆŞ[˜Ú›Ûš^™Y[×H™YÚ[•Üš]J
-^ÃBˆYŠÛÜÙY
-\™]\›ˆ[ÃBˆYŠÜš][™ÈOKLJ]›İÈ™]È[YØ[İ]Q^Ù\[ÛŠ‘œ˜[YH[™XYH™Z[™ÈÜš][ˆŠNÃBˆ›ÜŠ[OLÚOÎÚJÊÊZYŠHO\™XYI‰šHO\™XY[™Ê^İÜš][™ÏZNÜ™]\›ˆY™™\œÖÚWNßCBˆ›İÈ™]È[YØ[İ]Q^Ù\[ÛŠ‘œ˜[YHY™™\ˆİÛ™\œÚ\ŠNÃBˆCBˆŞ[˜Ú›Ûš^™Y›ÚYX›\Ú
-[×Hœ˜[YJ^ÃBˆYŠÜš][™ÏY™™\œÖİÜš][™×HOYœ˜[YJ]›İÈ™]È[YØ[İ]Q^Ù\[ÛŠ‘›Ü™ZYÛˆœ˜[YHŠNÃBˆYŠXÛÜÙY
-^ÚYŠ™XYOL
-Y›ÜY
-ÊÎÜ™XYO]Üš][™ÎÛ›İYP[
+package de.edremix.goal;
 
-Nß]Üš][™ÏKLNÃBˆCBˆŞ[˜Ú›Ûš^™Y[×HZÙJ
-]›İÜÈ[\œ\Y^Ù\[ÛÃBˆYŠ™XY[™ÈOKLJ]›İÈ™]È[YØ[İ]Q^Ù\[ÛŠ‘œ˜[YHİ[™Z[™È\Ü^YYŠNÃBˆÚ[JXÛÜÙY	‰œ™XYO
-]ØZ]
-
-NÃBˆYŠÛÜÙY
-\™]\›ˆ[ÃBˆ™XY[™Ï\™XYNÜ™XYOKLNÜ™]\›ˆY™™\œÖÜ™XY[™×NÃBˆCBˆŞ[˜Ú›Ûš^™Y›ÚY™[X\ÙJ[×Hœ˜[YJ^ÃBˆYŠ™XY[™ÏY™™\œÖÜ™XY[™×HOYœ˜[YJ]›İÈ™]È[YØ[İ]Q^Ù\[ÛŠ‘›Ü™ZYÛˆ\Ü^YYœ˜[YHŠNÃBˆ™XY[™ÏKLNÃBˆCBˆŞ[˜Ú›Ûš^™YÛ™È›ÜY
-
-^Ü™]\›ˆ›ÜYßCBˆŞ[˜Ú›Ûš^™Y›ÚYÛÜÙJ
-^ØÛÜÙY]YNÜ™XYOKLNÛ›İYP[
-
-NßCBŸCB
+// Three reusable buffers: producer, most recent pending frame, consumer.
+// Publishing never waits for display/HD work; only obsolete pictures are dropped.
+final class LatestVideoFrames {
+    private final int[][] buffers;
+    private int writing=-1,ready=-1,reading=-1;
+    private boolean closed;
+    private long dropped;
+    LatestVideoFrames(int pixels){buffers=new int[][]{new int[pixels],new int[pixels],new int[pixels]};}
+    synchronized int[] beginWrite(){
+        if(closed)return null;
+        if(writing!=-1)throw new IllegalStateException("Frame already being written");
+        for(int i=0;i<3;i++)if(i!=ready&&i!=reading){writing=i;return buffers[i];}
+        throw new IllegalStateException("Frame buffer ownership");
+    }
+    synchronized void publish(int[] frame){
+        if(writing<0||buffers[writing]!=frame)throw new IllegalStateException("Foreign frame");
+        if(!closed){if(ready>=0)dropped++;ready=writing;notifyAll();}writing=-1;
+    }
+    synchronized int[] take()throws InterruptedException{
+        if(reading!=-1)throw new IllegalStateException("Frame still being displayed");
+        while(!closed&&ready<0)wait();
+        if(closed)return null;
+        reading=ready;ready=-1;return buffers[reading];
+    }
+    synchronized void release(int[] frame){
+        if(reading<0||buffers[reading]!=frame)throw new IllegalStateException("Foreign displayed frame");
+        reading=-1;
+    }
+    synchronized long dropped(){return dropped;}
+    synchronized void close(){closed=true;ready=-1;notifyAll();}
+}

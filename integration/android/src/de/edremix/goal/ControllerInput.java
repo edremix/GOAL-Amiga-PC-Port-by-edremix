@@ -1,28 +1,22 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBƒB‹ËÈ\™Xİ[ÛœÈ™[XZ[ˆ[™\[™[[[Hš[˜[[ZYØH]XY˜]\™H[˜ÛÙ[™ËƒB™š[˜[Û\ÜÈÛÛ›Û\’[œ]ÃBˆİ]XÈ›Û][H›Ø]XY›Û™OKŒÃBˆİ]XÈš[˜[[Q•LK’QÒL‹TMÕÓNÃBˆİ]XÈ[^\Ê›Ø]˜[YK›Ø]›]
-^ÃBˆ›Ø]XYSX]›X^
-XY›Û™K›]
-NÃBˆ™]\›ˆ˜[YHYXYÈLHˆ˜[YHˆXYÈHˆÃBˆCBˆİ]XÈ[\™Xİ[ÛœÊ›Ø]›Ø]K›Ø]›]›Ø]›]K›Ø]]›Ø]]J^ÃBˆ[X^\Ê]
-KX^\Ê]K
-NÃBˆYŠOL
-ZX^\Ê›]
-NÚYŠOL
-]X^\ÊK›]JNÃBˆ™]\›ˆ
-ÓQ•šŒÔ’QÒŒ
-_
-ÕTŒÑÕÓŒ
-NÃBˆCBˆİ]XÈ[[˜ÛÙJ[\™Xİ[ÛœÊ^ÃBˆ›ÛÛX[ˆJ\™Xİ[ÛœÉ“Q•
-HOLJ\™Xİ[ÛœÉ”’QÒ
-HOLÃBˆ›ÛÛX[ˆOJ\™Xİ[ÛœÉ•T
-HOLJ\™Xİ[ÛœÉ‘ÕÓŠHOLÃBˆYŠ	‰œŠ[\Y˜[ÙNÚYŠI‰™
-]OYY˜[ÙNÃBˆ™]\›ˆ
-ÍLLŒ
-_
+package de.edremix.goal;
 
-W›
-OÌMŒ
-_
-ÌŒ
-_
-
-œŠOÌNŒ
-NÃBˆCBŸCB
+// Directions remain independent until the final Amiga quadrature encoding.
+final class ControllerInput {
+    static volatile float deadzone=.24f;
+    static final int LEFT=1,RIGHT=2,UP=4,DOWN=8;
+    static int axis(float value,float flat){
+        float dead=Math.max(deadzone,flat);
+        return value < -dead ? -1 : value > dead ? 1 : 0;
+    }
+    static int directions(float x,float y,float flatX,float flatY,float hatX,float hatY){
+        int h=axis(hatX,0),v=axis(hatY,0);
+        if(h==0)h=axis(x,flatX);if(v==0)v=axis(y,flatY);
+        return (h<0?LEFT:h>0?RIGHT:0)|(v<0?UP:v>0?DOWN:0);
+    }
+    static int encode(int directions){
+        boolean l=(directions&LEFT)!=0,r=(directions&RIGHT)!=0;
+        boolean u=(directions&UP)!=0,d=(directions&DOWN)!=0;
+        if(l&&r)l=r=false;if(u&&d)u=d=false;
+        return (l?512:0)|((u^l)?256:0)|(r?2:0)|((d^r)?1:0);
+    }
+}

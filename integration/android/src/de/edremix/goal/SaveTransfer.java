@@ -1,17 +1,20 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBš[\Ü˜]˜Kš[ËŠÃBƒB™š[˜[Û\ÜÈØ]™U˜[œÙ™\ˆÃBˆİ]XÈš[˜[Û™ÈPVĞ–UTÏLN
-ŒL
-ŒLÃBˆİ]XÈÛ™ÈÛÜJ[œ]İ™X[H[œ]İ]]İ™X[Hİ]]
-H›İÜÈSÑ^Ù\[ÛˆÜ™]\›ˆÛÜJ[œ]İ]]PVĞ–UTÊNßCBˆİ]XÈÛ™ÈÛÜJ[œ]İ™X[H[œ]İ]]İ™X[Hİ]]Û™È[Z]
-H›İÜÈSÑ^Ù\[ÛˆÃBˆYŠ[œ]O[[İ]]O[[
-]›İÈ™]ÈSÑ^Ù\[ÛŠ‘]ZHÛÛ›HšXÚÙ[ÙY™›™]Ù\™[‹ˆŠNÃBˆ]V×HY™™\[™]È]VÌÌÍNÛÛ™Èİ[LÃBˆÚ[JYJ^ÃBˆ[Z[œ]œ™XY
-Y™™\ŠNÃBˆYŠ
-Xœ™XZÎÃBˆYŠOL
-^Ú[˜[YOZ[œ]œ™XY
+package de.edremix.goal;
+import java.io.*;
 
-NÚYŠ˜[YO
-Xœ™XZÎØY™™\–ÌOJ]J]˜[YNÛLNßCBˆYŠ›[Z]]İ[
-]›İÈ™]ÈSÑ^Ù\[ÛŠ‘]ZH\İÜ›Ù\ÜÙ\ˆ[ÈZ[ˆÛØ[TÜY[İ[™ˆŠNÃBˆİ]]Üš]JY™™\‹ŠNİİ[
-Ï[ÃBˆCBˆYŠİ[OL
-]›İÈ™]ÈSÑ^Ù\[ÛŠ‘YH]ZH\İY\‹ˆŠNÃBˆİ]]™›\Ú
-
-NÜ™]\›ˆİ[ÃBˆCBŸCB
+final class SaveTransfer {
+    static final long MAX_BYTES=18L*1024*1024;
+    static long copy(InputStream input,OutputStream output) throws IOException {return copy(input,output,MAX_BYTES);}
+    static long copy(InputStream input,OutputStream output,long limit) throws IOException {
+        if(input==null||output==null)throw new IOException("Datei konnte nicht geoeffnet werden.");
+        byte[] buffer=new byte[32768];long total=0;
+        while(true){
+            int n=input.read(buffer);
+            if(n<0)break;
+            if(n==0){int value=input.read();if(value<0)break;buffer[0]=(byte)value;n=1;}
+            if(n>limit-total)throw new IOException("Datei ist groesser als ein Goal-Spielstand.");
+            output.write(buffer,0,n);total+=n;
+        }
+        if(total==0)throw new IOException("Die Datei ist leer.");
+        output.flush();return total;
+    }
+}

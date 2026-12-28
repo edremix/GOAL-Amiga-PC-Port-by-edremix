@@ -1,49 +1,29 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÚ[˜ÛYHœİ™X[OƒBˆÚ[˜ÛYH[Üİ™X[OƒBˆÚ[˜ÛYH]\˜]ÜƒBˆÚ[˜ÛYH™XİÜƒBƒBœİ]XÈİ™XİÜZ[İˆ™XY
-ÛÛœİÚ\Šˆ]Ú^™Wİ^XİYL
-^ÃBˆİšYœİ™X[HŠ]İš[ÜÎ˜š[˜\JNÚYŠYŠ]›İÈİœ[[YWÙ\œ›ÜŠİœİš[™ÊØ[››İÜ[ˆŠJÜ]
-NÃBˆİ™XİÜZ[İˆ]\Ê
-İš\İ™X[XY—Ú]\˜]ÜÚ\ŠŠJKßJNÃBˆYŠ‹˜˜Y
+#include <fstream>
+#include <iostream>
+#include <iterator>
+#include <vector>
 
-_
-Y^XİYØ]\Ë™[\J
-N˜]\ËœÚ^™J
-HOY^XİY
-J]›İÈİœ[[YWÙ\œ›ÜŠİœİš[™Ê•[™^XİYš[HÚ^™NˆŠJÜ]
-NÃBˆ™]\›ˆ]\ÎÃBŸCBœİ]XÈ›ÚY]ÌŠİ™XİÜZ[İ‰ˆİ]Z[Ì—İ˜[YJ^Ù›ÜŠ[œÚYÛ™YLÛÛŠÊÊ[İ]œ\ÚØ˜XÚÊZ[İ
-˜[YOŠŠ
-JJNßCBœİ]XÈ›ÚY\[™Ù[Jİ™XİÜZ[İ‰ˆİ]ÛÛœİİ™XİÜZ[İ‰ˆÜšYÚ[˜[ÛÛœİİ™XİÜZ[İ‰ˆ\]Y
-^ÃBˆYŠÜšYÚ[˜[œÚ^™J
-HO]\]YœÚ^™J
-J]›İÈİœ[[YWÙ\œ›ÜŠ’[XYÙHÚ^™\ÈY™™\‹ˆŠNÃBˆ]ÌŠİ]Z[Ì—İ
-ÜšYÚ[˜[œÚ^™J
-JJNİZ[Ì—İÛİ[LÃBˆ›ÜŠÚ^™WİLÜÜšYÚ[˜[œÚ^™J
-NÊ^ÚYŠÜšYÚ[˜[ÜOO]\]YÜJ^ÊÊÜØÛÛ[YNßJÊØÛİ[İÚ[JÜšYÚ[˜[œÚ^™J
-I‰›ÜšYÚ[˜[ÜHO]\]YÜJJÊÜßCBˆ]ÌŠİ]Ûİ[
-NÃBˆ›ÜŠÚ^™WİLÜÜšYÚ[˜[œÚ^™J
-NÊ^ÚYŠÜšYÚ[˜[ÜOO]\]YÜJ^ÊÊÜØÛÛ[YNß\Ú^™Wİ™YÚ[\İÚ[JÜšYÚ[˜[œÚ^™J
-I‰›ÜšYÚ[˜[ÜHO]\]YÜJJÊÜÜ]ÌŠİ]Z[Ì—İ
-™YÚ[ŠJNÜ]ÌŠİ]Z[Ì—İ
-X™YÚ[ŠJNÛİ]š[œÙ\
-İ]™[™
-
-K\]Y˜™YÚ[Š
-JØ™YÚ[‹\]Y˜™YÚ[Š
-JÜ
-NßCBŸCBš[XZ[Š[\™ØËÚ\ŠŠˆ\™İŠ^ÃBˆYŠ\™ØÈOMŠ^Üİ˜Ù\œ•\ØYÙNˆXZÙKQÛØ[QY][Û‹T]Ú™^HÜšYÚ[˜[[X\İ\‹™^ÜšYÚ[˜[Y\ÚÌK˜Yˆ[Ù\›‹[X\İ\‹™^[Ù\›‹Y\ÚÌK˜YˆY][Û‹œ]ÚˆÜ™]\›ˆßCBˆ^ÃBˆ]]ÈÜšYÚ[˜[ÛX\İ\\™XY
-\™İ–ÌWKMŒMM
-KÜšYÚ[˜[Ù\ÚÏ\™XY
-\™İ–Ì—KLLLŒ
-NÃBˆ]]È[Ù\›—ÛX\İ\\™XY
-\™İ–Ì×KMŒMM
-K[Ù\›—Ù\ÚÏ\™XY
-\™İ–ÍKLLLŒ
-NÃBˆİ™XİÜZ[İˆ]ÚÉÑÉË	ÓÉË	ĞIË	Ó	Ë	Ô	Ë	ĞIË	Õ	Ë	ÌIßNØ\[™Ù[J]ÚÜšYÚ[˜[ÛX\İ\‹[Ù\›—ÛX\İ\ŠNØ\[™Ù[J]ÚÜšYÚ[˜[Ù\ÚË[Ù\›—Ù\ÚÊNÃBˆİ›Ùœİ™X[Hİ]
-\™İ–ÍWKİš[ÜÎ˜š[˜\_İš[ÜÎ[˜ÊNÛİ]Üš]J™Z[\œ™]ØØ\İÛÛœİÚ\ŠŠ]Ú™]J
-JKİœİ™X[\Ú^™J]ÚœÚ^™J
-JJNÚYŠ[İ]
-]›İÈİœ[[YWÙ\œ›ÜŠØ[››İÜš]H]Úİ]]ˆŠNÃBˆİ˜Ûİ]•Ü›İHØØ[Y][Ûˆ]Ú
-]ÚœÚ^™J
-Oˆ]\ÊKˆÙY\]İ]ÚYHH™\ÜÚ]ÜK—ˆÜ™]\›ˆÃBˆXØ]Ú
-ÛÛœİİ™^Ù\[Û‰ˆJ^Üİ˜Ù\œKÚ]
-
-O—ˆÜ™]\›ˆÎßCBŸCB
+static std::vector<uint8_t> read(const char* path,size_t expected=0){
+ std::ifstream f(path,std::ios::binary);if(!f)throw std::runtime_error(std::string("Cannot open: ")+path);
+ std::vector<uint8_t> bytes((std::istreambuf_iterator<char>(f)),{});
+ if(f.bad()||(!expected?bytes.empty():bytes.size()!=expected))throw std::runtime_error(std::string("Unexpected file size: ")+path);
+ return bytes;
+}
+static void put32(std::vector<uint8_t>& out,uint32_t value){for(unsigned n=0;n<4;n++)out.push_back(uint8_t(value>>(n*8)));}
+static void append_delta(std::vector<uint8_t>& out,const std::vector<uint8_t>& original,const std::vector<uint8_t>& updated){
+ if(original.size()!=updated.size())throw std::runtime_error("Image sizes differ.");
+ put32(out,uint32_t(original.size()));uint32_t count=0;
+ for(size_t p=0;p<original.size();){if(original[p]==updated[p]){++p;continue;}++count;while(p<original.size()&&original[p]!=updated[p])++p;}
+ put32(out,count);
+ for(size_t p=0;p<original.size();){if(original[p]==updated[p]){++p;continue;}size_t begin=p;while(p<original.size()&&original[p]!=updated[p])++p;put32(out,uint32_t(begin));put32(out,uint32_t(p-begin));out.insert(out.end(),updated.begin()+begin,updated.begin()+p);}
+}
+int main(int argc,char** argv){
+ if(argc!=6){std::cerr<<"Usage: Make-Goal-Edition-Patch.exe original-master.dex original-disk1.adf modern-master.dex modern-disk1.adf edition.patch\n";return 2;}
+ try{
+  auto original_master=read(argv[1],161654),original_disk=read(argv[2],901120);
+  auto modern_master=read(argv[3],161654),modern_disk=read(argv[4],901120);
+  std::vector<uint8_t> patch{'G','O','A','L','P','A','T','1'};append_delta(patch,original_master,modern_master);append_delta(patch,original_disk,modern_disk);
+  std::ofstream out(argv[5],std::ios::binary|std::ios::trunc);out.write(reinterpret_cast<const char*>(patch.data()),std::streamsize(patch.size()));if(!out)throw std::runtime_error("Cannot write patch output.");
+  std::cout<<"Wrote local edition patch ("<<patch.size()<<" bytes). Keep it outside the repository.\n";return 0;
+ }catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 3;}
+}

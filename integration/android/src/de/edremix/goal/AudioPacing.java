@@ -1,10 +1,21 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç\XÚØYÙHK™Y™[Z^™ÛØ[ÃBƒB‹ËÈ^X˜XÚÈXY\È[ˆ[œÚYÛ™YÌ‹Xš]İ\™[ËYœ˜[YHÛİ[\‹›İHÚÜÛİ[ƒB™š[˜[Û\ÜÈ]Y[ÔXÚ[™ÈÃBˆİ]XÈš[˜[[UOML’QSÑ”SQTÏN‹’QSÔÒÔ•ÏLMÍÃBˆİ]XÈš[˜[[•Q‘‘T—Ñ’QSÏLL’SQWÑ’QSÏMNÃBˆš]˜]HÛ™È\İXY^YYœ˜[Y\ËÜš][”ÚÜË\™Ù]œ˜[Y\ÏJÛ™ÊT’SQWÑ’QSÊ‘’QSÑ”SQTÎÃBˆ›ÚYÙ]\™Ù]œ˜[Y\Ê[œ˜[Y\Ê^ÚYŠœ˜[Y\ÏJ]›İÈ™]È[YØ[\™İ[Y[^Ù\[ÛŠ˜Y™™\ˆ\™Ù]ŠNİ\™Ù]œ˜[Y\ÏYœ˜[Y\ÎßCBˆÛ™È]Y]YYœ˜[Y\Ê[^X˜XÚÒXY
-^ÃBˆÛ™ÈXY\^X˜XÚÒXY	Œ™™™™™™™“ÃBˆ^YYœ˜[Y\ÊÏJXY[\İXY
-IŒ™™™™™™™“Û\İXYZXYÃBˆ™]\›ˆX]›X^
-Üš][”ÚÜËÌ‹\^YYœ˜[Y\ÊNÃBˆCBˆ›ÚYİX›Z]Y
-[ÚÜÊ^ÚYŠÚÜÏ
-]›İÈ™]È[YØ[\™İ[Y[^Ù\[ÛŠœØ[\\ÈŠNİÜš][”ÚÜÊÏ\ÚÜÎßCBˆ›ÛÛX[ˆš[YY
+package de.edremix.goal;
 
-^Ü™]\›ˆÜš][”ÚÜËÌ]\™Ù]œ˜[Y\ÎßCBˆÛ™ÈØZ]˜[›ÜÊ[^X˜XÚÒXY
-^ÃBˆÛ™È^Ù\ÜÏ\]Y]YYœ˜[Y\Ê^X˜XÚÒXY
-K]\™Ù]œ˜[Y\ÎÃBˆËÈ™XÚXÚÈœ™\]Y[HÛÈ]\ÙKÜİ\™˜XÙHÜÜÈØ[ˆİÜ›Û\KƒBˆ™]\›ˆ^Ù\ÜÏLÌ“X]›Z[ŠL^Ù\ÜÊŒLÔUJNÃBˆCBŸCB
+// Playback head is an unsigned 32-bit stereo-frame counter, not a short count.
+final class AudioPacing {
+    static final int RATE=44100,FIELD_FRAMES=882,FIELD_SHORTS=1764;
+    static final int BUFFER_FIELDS=10,PRIME_FIELDS=5;
+    private long lastHead,playedFrames,writtenShorts,targetFrames=(long)PRIME_FIELDS*FIELD_FRAMES;
+    void setTargetFrames(int frames){if(frames<1)throw new IllegalArgumentException("buffer target");targetFrames=frames;}
+    long queuedFrames(int playbackHead){
+        long head=playbackHead&0xffffffffL;
+        playedFrames+=(head-lastHead)&0xffffffffL;lastHead=head;
+        return Math.max(0,writtenShorts/2-playedFrames);
+    }
+    void submitted(int shorts){if(shorts<0)throw new IllegalArgumentException("samples");writtenShorts+=shorts;}
+    boolean primed(){return writtenShorts/2>=targetFrames;}
+    long waitNanos(int playbackHead){
+        long excess=queuedFrames(playbackHead)-targetFrames;
+        // Recheck frequently so pause/surface loss can stop promptly.
+        return excess<=0?0:Math.min(10000000L,excess*1000000000L/RATE);
+    }
+}
