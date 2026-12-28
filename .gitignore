@@ -5,3 +5,13 @@
 *.keystore
 *.idsig
 With-ROM/
+__pycache__/
+*.py[cod]
+# Locally generated private game translation, code maps, snapshots and objects.
+full.cpp
+full.obj
+video.obj
+audio.obj
+*.bytes.json
+*-pcs.json
+*.ram.bin

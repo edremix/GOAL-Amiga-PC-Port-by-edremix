@@ -9,12 +9,6 @@ The 1.0.9 Windows executable and Android ARM64 app link the official SDK and rep
 | `win_clean_sheet` | Clean Sheet | 10 |
 | `win_cup` | Cup Champion | 25 |
 | `win_league` | League Champion | 50 |
-| `win_cup` | Cup Champion | 25 |
-| `win_league` | League Champion | 50 |
-| `win_cup` | Cup Champion | 25 |
-| `win_league` | League Champion | 50 |
-| `win_cup` | Cup Champion | 25 |
-| `win_league` | League Champion | 50 |
 
 The first three are fresh regular matches with exactly one human-controlled team against the computer. Press movement/fire during the match. Wins require both halves to have been observed and the original regular finish path; a draw, loss, surrender or halftime is not a win. Regulation/extra-time score decides these awards; a penalty-shootout victory on a tied match is not covered yet. CPU-only games, two-human matches, practice and penalties-only modes are excluded. Headless checks and external input scripts never send achievement events. The built-in menu automation only navigates to a new match and does not itself earn anything.
 

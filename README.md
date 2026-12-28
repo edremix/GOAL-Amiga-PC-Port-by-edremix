@@ -59,3 +59,8 @@ The gallery includes 4:3, 16:9, 21:9 and 32:9 output plus an original-graphics c
 ![GOAL! HD in 16:9](Screenshots/Match-HD-16x9.png)
 
 ![GOAL! HD in 32:9](Screenshots/Action-HD-32x9.png)
+
+
+## Source builds
+
+Project-owned frontend, importer, host integration and build/code-generation sources are documented in [Build from source](Documentation/Build-from-source.md). The game images, decoded game data, RAM captures, PC maps and generated game kernel remain local to each builder.
