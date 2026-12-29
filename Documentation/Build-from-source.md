@@ -70,10 +70,11 @@ python tools/build_windows.py `
   --sdk D:\deps\RecompAchievements `
   --sdk-lib D:\deps\RecompAchievements\build\Release\rl_achievements.lib `
   --capsimg D:\goal-private\decoder\capsimg.dll `
+  --edition-patch D:\goal-private\modern\edition.patch `
   --out D:\goal-private\build\windows
 ```
 
-The script compiles the public Windows frontend and host models, links the local generated translation and pinned SDK, and writes a build report with input hashes. The decoder is copied beside the executable. Package locally imported user data only into a private test/install folder; do not commit it.
+The script compiles the public Windows frontend and host models, links the local generated translation and pinned SDK, copies the decoder beside the executable, and places `edition.patch` in `modern\edition.patch` so first-run IPF import can build the local European edition. The build report records input hashes. Keep the patch and imported user data local; do not commit them.
 
 ## Android ARM64 build
 

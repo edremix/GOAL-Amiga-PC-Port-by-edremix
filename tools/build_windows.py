@@ -29,11 +29,14 @@ def main() -> int:
     p.add_argument("--sdk-lib", type=Path, required=True,
                    help="Release x64 static-runtime rl_achievements.lib")
     p.add_argument("--capsimg", type=Path, required=True,
-                   help="local x64 CAPSImg DLL; source-to-binary mapping is recorded separately")
+                   help="local x64 CAPSImg DLL; package origin is recorded separately")
+    p.add_argument("--edition-patch", type=Path, required=True,
+                   help="private locally generated modern/edition.patch; never commit this file")
     p.add_argument("--out", type=Path, required=True)
     a = p.parse_args()
-    if not a.kernel_source.is_file() or not a.sdk_lib.is_file() or not a.capsimg.is_file():
-        p.error("kernel source, SDK library and decoder must all be local files")
+    if (not a.kernel_source.is_file() or not a.sdk_lib.is_file() or
+            not a.capsimg.is_file() or not a.edition_patch.is_file()):
+        p.error("kernel source, SDK library, decoder and edition patch must all be local files")
     rev = subprocess.run(["git", "-C", str(a.sdk), "rev-parse", "HEAD"],
                          check=True, capture_output=True, text=True).stdout.strip()
     if rev != SDK_COMMIT:
@@ -55,13 +58,17 @@ def main() -> int:
     subprocess.run(command, check=True)
     decoder = a.out / "capsimg.dll"
     shutil.copy2(a.capsimg, decoder)
+    modern = a.out / "modern"
+    modern.mkdir(exist_ok=True)
+    shutil.copy2(a.edition_patch, modern / "edition.patch")
     report = {
         "platform": "windows-x64",
         "version": "1.0.10",
         "frontend_commit": "repository source selected by the caller",
         "kernel_source_sha256": sha(a.kernel_source),
         "decoder_sha256": sha(decoder),
-        "decoder_source_commit": "not proven for the shipped Windows DLL; see Documentation/Build-from-source.md",
+        "decoder_source_commit": "source commit/build recipe unverified; package origin verified against FS-UAE CAPSImg 5.1.3",
+        "edition_patch_sha256": sha(modern / "edition.patch"),
         "recomp_achievements_sdk_commit": rev,
         "binary": exe.name,
     }
