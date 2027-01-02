@@ -54,7 +54,8 @@
     "args": [
       "--quick-start",
       "--data={data}"
-    ]
+    ],
+    "opens": "game"
   },
   "prepare": {
     "program": [
