@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "game": "",
+  "game": "goal-amiga-pc-port-by-edremix",
   "source": "events",
-  "console": "",
-  "versions": "1.0.9",
+  "console": "amiga",
+  "versions": "1.0.9, 1.0.10",
   "achievements": [
     {
       "id": 1,
