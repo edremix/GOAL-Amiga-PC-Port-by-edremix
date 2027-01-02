@@ -6,7 +6,7 @@ if a.windows_only==bool(a.android_apk):p.error('provide --android-apk or --windo
 required=['Goal-Original-Spiel.exe','capsimg.dll','modern/edition.patch','defaults/Datenpaket.csv','modern/rosters.json','modern/referees.json','Goal-App-Icon.ico','third-party/capsimg-source.zip','third-party/CAPSImg-LICENCE.txt']
 if (a.windows_dir/'third-party/RecompAchievements-LICENSE.txt').exists():required+=['third-party/RecompAchievements-LICENSE.txt','third-party/RecompAchievements-source.zip','third-party/rcheevos-LICENSE.txt','third-party/cJSON-LICENSE.txt']
 for name in required:assert(a.windows_dir/name).is_file(),name
-profile=json.loads((repo/'recomplauncher.json').read_text(encoding='utf-8'));assert profile['start']['program']==['Goal-Original-Spiel.exe']and profile['prepare']['program']==['Goal-Original-Spiel.exe'];assert profile['repo']=='edremix/GOAL-Amiga-PC-Port-by-edremix'
+profile=json.loads((repo/'recomplauncher.json').read_text(encoding='utf-8'));assert profile['start']['program']==['Goal-Original-Spiel.exe']and profile['prepare']['program']==['Goal-Original-Spiel.exe'];assert profile['start'].get('opens')=='game';assert profile['repo']=='edremix/GOAL-Amiga-PC-Port-by-edremix'
 windows=a.output/f'GOAL-v{a.version}-windows-x64.zip'
 with zipfile.ZipFile(windows,'w',zipfile.ZIP_DEFLATED,compresslevel=6)as z:
  for name in required:z.write(a.windows_dir/name,name)
