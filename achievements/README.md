@@ -1,6 +1,6 @@
 # GOAL! Recomp Achievements — Windows and Android preview
 
-The 1.0.9 Windows executable and Android ARM64 app link the official SDK and report five stable events. Windows 1.0.7 introduced the first three; 1.0.8 added Android support.
+The Windows 1.0.10 executable and Android ARM64 app 1.0.9 link the official SDK and report the same five stable events. Windows 1.0.7 introduced the first three; 1.0.8 added Android support. Windows 1.0.10 is the display/launcher update promoted from Preview 2; its achievement observer matches the 1.0.9 source.
 
 | Event | Proposed achievement | Points |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ The first three are fresh regular matches with exactly one human-controlled team
 
 Loading or resuming a saved match invalidates that match for the current match awards and sends `save_loaded` plus `casual("save_state")`. A later fresh match in that session remains Casual. A loaded kickoff snapshot is treated the same way. Custom European data packs send `casual("custom_data")`. No historical achievements are inferred from a loaded score. Gameplay, original memory and save formats are unchanged.
 
-## Cup and league rules in 1.0.9
+## Cup and league rules
 
 Exactly one human entrant is required in the competition, against computer teams. Cup Champion observes the original final winner routine, including single-leg finals, aggregate scores, away-goal rules, replays and shootouts. Play both halves of the deciding final fixture and use movement/fire yourself. A second-leg draw or defeat may still win the cup on aggregate. An unresolved draw, elimination, earlier round or simulated final does not qualify.
 
@@ -26,16 +26,16 @@ The host regression suite executes the original translated cup comparison, cup s
 
 ## Public activation is pending
 
-`goal-events.draft.json` is a submission/test draft, **not an approved public set**. Its `game` field is deliberately empty: the catalog query did not find this repository and an ID must not be invented. Claim/submit the recomp at https://recomplauncher.com/dev, then use its assigned ID in the list and the Achievements/List Builder page. The SDK may omit the optional game ID in its handshake and uses the launcher's session identity. The hosted list must be assigned, reviewed and enabled before public unlocks can be promised. No custom leaderboard is included. The two championship achievements have the standard `win` type, proposing Beaten after either championship once the hosted set is approved. This is not a claim that public Beaten/account synchronization is already active.
+`goal-events.draft.json` is a submission/test draft, **not an approved public set**. It now uses the assigned RecompLauncher game ID `goal-amiga-pc-port-by-edremix` and exact tested app versions `1.0.9, 1.0.10` (Android 1.0.9; Windows 1.0.10). Its proposed console value is `amiga`, which the current documented list format does not accept. We have asked the Recomp Achievements maintainers whether to add Amiga or allow a console-free events list. Keep the public list disabled until the schema accepts it and the hosted draft validates. The game page currently has a generic list that does not represent this five-event set; it must be replaced after validation. No custom leaderboard is included.
 
-Keep the event names and numeric achievement IDs stable after approval. Descriptions/points are a proposed original set, not copied from another achievement service. This five-event draft is limited to 1.0.9; extend that only after checking future builds. No `retroachievements` flag is added to the launcher manifest: this is Recomp Achievements, not RetroAchievements.
+Keep the event names and numeric achievement IDs stable after approval. Descriptions/points are a proposed original set, not copied from another achievement service. Versions are limited to the exact builds checked above; extend them only after checking future builds. No `retroachievements` flag is added to the launcher manifest: this is Recomp Achievements, not RetroAchievements.
 
 ## Test locally without an account
 
 From the extracted Windows preview folder in Command Prompt:
 
 ```bat
-set RL_ACH_TEST=achievements\goal-events.draft.json
+set RL_ACH_TEST=achievements\\goal-events.draft.json
 set RL_ACH_TEST_LOG=achievement-test.log
 Goal-Original-Spiel.exe --quick-start
 ```
